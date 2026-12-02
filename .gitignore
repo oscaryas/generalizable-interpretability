@@ -29,3 +29,6 @@ scripts
 skills
 /replications/
 /logs/
+
+# remote-kernels notebooks (local run logs)
+/remote-kernels/

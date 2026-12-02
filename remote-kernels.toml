@@ -1,0 +1,25 @@
+# remote-kernels configuration (vast.ai). Full option reference:
+# <plugin cache>/remote-kernels-*/skills/setup/scripts/bootstrap.sh config-template --runtime vast
+default-runtime = "vast"
+name = "generalizable-interpretability"
+
+# Forwarded to the machine from .env / .env.local (needed for gated Llama weights and the HF bucket).
+inherit-env = ["HF_TOKEN"]
+
+notebook-dir = "remote-kernels"
+
+[env]
+HF_HUB_ENABLE_HF_TRANSFER = "1"
+
+[vast]
+cleanup = "stop"   # a lost connection stops (disk kept) instead of deleting
+finalize-command-timeout-secs = 1800
+gpu-name = ["L40S", "A100 SXM4", "A100 PCIE", "H100 SXM", "H100 PCIE"]
+disk-gb = 250
+max-dph = 2.0
+onstart = ["curl -LsSf https://astral.sh/uv/install.sh | sh"]
+selection-guidance = "Pick the cheapest verified host with reliability >= 0.98 and at least 500 Mbps download."
+
+[vast.query]
+inet_down = { gte = 500.0 }
+reliability = { gte = 0.98 }

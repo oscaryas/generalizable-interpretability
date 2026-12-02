@@ -1,0 +1,1277 @@
+family,model_key,dataset,layer,pooling,probe,n_layers,rel_depth,test_accuracy,val_accuracy
+extension,gemma-3-12b-it,emotion,0,attention,logistic-regression,48,0.0,0.7925,0.8041666666666667
+extension,gemma-3-12b-it,emotion,0,concat-mean-max-min,logistic-regression,48,0.0,0.813,0.8125
+extension,gemma-3-12b-it,emotion,0,last-token,logistic-regression,48,0.0,0.4075,0.41
+extension,gemma-3-12b-it,emotion,0,mean,logistic-regression,48,0.0,0.7915,0.8016666666666666
+extension,gemma-3-12b-it,emotion,1,attention,logistic-regression,48,0.02127659574468085,0.5345,0.5491666666666667
+extension,gemma-3-12b-it,emotion,1,concat-mean-max-min,logistic-regression,48,0.02127659574468085,0.5745,0.5758333333333333
+extension,gemma-3-12b-it,emotion,1,last-token,logistic-regression,48,0.02127659574468085,0.429,0.4066666666666667
+extension,gemma-3-12b-it,emotion,1,mean,logistic-regression,48,0.02127659574468085,0.6015,0.6091666666666666
+extension,gemma-3-12b-it,emotion,2,attention,logistic-regression,48,0.0425531914893617,0.531,0.525
+extension,gemma-3-12b-it,emotion,2,concat-mean-max-min,logistic-regression,48,0.0425531914893617,0.5785,0.5758333333333333
+extension,gemma-3-12b-it,emotion,2,last-token,logistic-regression,48,0.0425531914893617,0.444,0.4541666666666666
+extension,gemma-3-12b-it,emotion,2,mean,logistic-regression,48,0.0425531914893617,0.5955,0.605
+extension,gemma-3-12b-it,emotion,3,attention,logistic-regression,48,0.06382978723404255,0.37,0.3816666666666666
+extension,gemma-3-12b-it,emotion,3,concat-mean-max-min,logistic-regression,48,0.06382978723404255,0.5635,0.5666666666666667
+extension,gemma-3-12b-it,emotion,3,last-token,logistic-regression,48,0.06382978723404255,0.4565,0.4425
+extension,gemma-3-12b-it,emotion,3,mean,logistic-regression,48,0.06382978723404255,0.5745,0.6058333333333333
+extension,gemma-3-12b-it,emotion,4,attention,logistic-regression,48,0.0851063829787234,0.3675,0.355
+extension,gemma-3-12b-it,emotion,4,concat-mean-max-min,logistic-regression,48,0.0851063829787234,0.5765,0.5658333333333333
+extension,gemma-3-12b-it,emotion,4,last-token,logistic-regression,48,0.0851063829787234,0.4835,0.4466666666666666
+extension,gemma-3-12b-it,emotion,4,mean,logistic-regression,48,0.0851063829787234,0.5975,0.6316666666666667
+extension,gemma-3-12b-it,emotion,5,attention,logistic-regression,48,0.10638297872340426,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,5,concat-mean-max-min,logistic-regression,48,0.10638297872340426,0.5995,0.59
+extension,gemma-3-12b-it,emotion,5,last-token,logistic-regression,48,0.10638297872340426,0.48,0.4683333333333333
+extension,gemma-3-12b-it,emotion,5,mean,logistic-regression,48,0.10638297872340426,0.552,0.5833333333333334
+extension,gemma-3-12b-it,emotion,6,attention,logistic-regression,48,0.1276595744680851,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,6,last-token,logistic-regression,48,0.1276595744680851,0.485,0.4741666666666667
+extension,gemma-3-12b-it,emotion,6,mean,logistic-regression,48,0.1276595744680851,0.56,0.5983333333333334
+extension,gemma-3-12b-it,emotion,7,attention,logistic-regression,48,0.14893617021276595,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,7,last-token,logistic-regression,48,0.14893617021276595,0.482,0.4875
+extension,gemma-3-12b-it,emotion,7,mean,logistic-regression,48,0.14893617021276595,0.5565,0.5783333333333334
+extension,gemma-3-12b-it,emotion,8,attention,logistic-regression,48,0.1702127659574468,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,8,concat-mean-max-min,logistic-regression,48,0.1702127659574468,0.645,0.66
+extension,gemma-3-12b-it,emotion,8,last-token,logistic-regression,48,0.1702127659574468,0.501,0.4916666666666666
+extension,gemma-3-12b-it,emotion,8,mean,logistic-regression,48,0.1702127659574468,0.5825,0.6216666666666667
+extension,gemma-3-12b-it,emotion,12,attention,logistic-regression,48,0.2553191489361702,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,12,last-token,logistic-regression,48,0.2553191489361702,0.484,0.4641666666666666
+extension,gemma-3-12b-it,emotion,12,mean,logistic-regression,48,0.2553191489361702,0.628,0.6516666666666666
+extension,gemma-3-12b-it,emotion,16,attention,logistic-regression,48,0.3404255319148936,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,16,concat-mean-max-min,logistic-regression,48,0.3404255319148936,0.6665,0.6758333333333333
+extension,gemma-3-12b-it,emotion,16,last-token,logistic-regression,48,0.3404255319148936,0.5035,0.4933333333333333
+extension,gemma-3-12b-it,emotion,16,mean,logistic-regression,48,0.3404255319148936,0.6355,0.6383333333333333
+extension,gemma-3-12b-it,emotion,20,attention,logistic-regression,48,0.425531914893617,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,20,last-token,logistic-regression,48,0.425531914893617,0.499,0.52
+extension,gemma-3-12b-it,emotion,20,mean,logistic-regression,48,0.425531914893617,0.618,0.6258333333333334
+extension,gemma-3-12b-it,emotion,24,attention,logistic-regression,48,0.5106382978723404,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,24,concat-mean-max-min,logistic-regression,48,0.5106382978723404,0.649,0.6525
+extension,gemma-3-12b-it,emotion,24,last-token,logistic-regression,48,0.5106382978723404,0.519,0.4916666666666666
+extension,gemma-3-12b-it,emotion,24,mean,logistic-regression,48,0.5106382978723404,0.603,0.6208333333333333
+extension,gemma-3-12b-it,emotion,28,attention,logistic-regression,48,0.5957446808510638,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,28,last-token,logistic-regression,48,0.5957446808510638,0.496,0.4858333333333333
+extension,gemma-3-12b-it,emotion,28,mean,logistic-regression,48,0.5957446808510638,0.6225,0.6183333333333333
+extension,gemma-3-12b-it,emotion,32,attention,logistic-regression,48,0.6808510638297872,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,32,concat-mean-max-min,logistic-regression,48,0.6808510638297872,0.662,0.6758333333333333
+extension,gemma-3-12b-it,emotion,32,last-token,logistic-regression,48,0.6808510638297872,0.495,0.4983333333333333
+extension,gemma-3-12b-it,emotion,32,mean,logistic-regression,48,0.6808510638297872,0.643,0.6308333333333334
+extension,gemma-3-12b-it,emotion,36,attention,logistic-regression,48,0.7659574468085106,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,36,last-token,logistic-regression,48,0.7659574468085106,0.4875,0.4825
+extension,gemma-3-12b-it,emotion,36,mean,logistic-regression,48,0.7659574468085106,0.63,0.6458333333333334
+extension,gemma-3-12b-it,emotion,40,attention,logistic-regression,48,0.851063829787234,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,40,concat-mean-max-min,logistic-regression,48,0.851063829787234,0.6405,0.6391666666666667
+extension,gemma-3-12b-it,emotion,40,last-token,logistic-regression,48,0.851063829787234,0.5125,0.4933333333333333
+extension,gemma-3-12b-it,emotion,40,mean,logistic-regression,48,0.851063829787234,0.6335,0.6366666666666667
+extension,gemma-3-12b-it,emotion,44,attention,logistic-regression,48,0.9361702127659575,0.3475,0.3283333333333333
+extension,gemma-3-12b-it,emotion,44,last-token,logistic-regression,48,0.9361702127659575,0.506,0.5216666666666666
+extension,gemma-3-12b-it,emotion,44,mean,logistic-regression,48,0.9361702127659575,0.63,0.6441666666666667
+extension,gemma-3-12b-it,imdb,0,attention,logistic-regression,48,0.0,0.8712,0.8712
+extension,gemma-3-12b-it,imdb,0,concat-mean-max-min,logistic-regression,48,0.0,0.85136,0.8592
+extension,gemma-3-12b-it,imdb,0,last-token,logistic-regression,48,0.0,0.54096,0.5544
+extension,gemma-3-12b-it,imdb,0,mean,logistic-regression,48,0.0,0.8704,0.872
+extension,gemma-3-12b-it,imdb,1,attention,logistic-regression,48,0.02127659574468085,0.8344,0.8328
+extension,gemma-3-12b-it,imdb,1,concat-mean-max-min,logistic-regression,48,0.02127659574468085,0.83008,0.828
+extension,gemma-3-12b-it,imdb,1,last-token,logistic-regression,48,0.02127659574468085,0.64592,0.652
+extension,gemma-3-12b-it,imdb,1,mean,logistic-regression,48,0.02127659574468085,0.85824,0.8472
+extension,gemma-3-12b-it,imdb,2,attention,logistic-regression,48,0.0425531914893617,0.83248,0.8304
+extension,gemma-3-12b-it,imdb,2,concat-mean-max-min,logistic-regression,48,0.0425531914893617,0.82512,0.8376
+extension,gemma-3-12b-it,imdb,2,last-token,logistic-regression,48,0.0425531914893617,0.73584,0.7376
+extension,gemma-3-12b-it,imdb,2,mean,logistic-regression,48,0.0425531914893617,0.8504,0.8552
+extension,gemma-3-12b-it,imdb,3,attention,logistic-regression,48,0.06382978723404255,0.68336,0.732
+extension,gemma-3-12b-it,imdb,3,concat-mean-max-min,logistic-regression,48,0.06382978723404255,0.80656,0.8064
+extension,gemma-3-12b-it,imdb,3,last-token,logistic-regression,48,0.06382978723404255,0.72112,0.7408
+extension,gemma-3-12b-it,imdb,3,mean,logistic-regression,48,0.06382978723404255,0.84912,0.8552
+extension,gemma-3-12b-it,imdb,4,attention,logistic-regression,48,0.0851063829787234,0.66448,0.6744
+extension,gemma-3-12b-it,imdb,4,concat-mean-max-min,logistic-regression,48,0.0851063829787234,0.81472,0.812
+extension,gemma-3-12b-it,imdb,4,last-token,logistic-regression,48,0.0851063829787234,0.7336,0.7376
+extension,gemma-3-12b-it,imdb,4,mean,logistic-regression,48,0.0851063829787234,0.86192,0.8656
+extension,gemma-3-12b-it,imdb,5,attention,logistic-regression,48,0.10638297872340426,0.54736,0.4936
+extension,gemma-3-12b-it,imdb,5,concat-mean-max-min,logistic-regression,48,0.10638297872340426,0.82848,0.8352
+extension,gemma-3-12b-it,imdb,5,last-token,logistic-regression,48,0.10638297872340426,0.75024,0.7536
+extension,gemma-3-12b-it,imdb,5,mean,logistic-regression,48,0.10638297872340426,0.86384,0.8648
+extension,gemma-3-12b-it,imdb,6,attention,logistic-regression,48,0.1276595744680851,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,6,last-token,logistic-regression,48,0.1276595744680851,0.78368,0.7888
+extension,gemma-3-12b-it,imdb,6,mean,logistic-regression,48,0.1276595744680851,0.86528,0.8576
+extension,gemma-3-12b-it,imdb,7,attention,logistic-regression,48,0.14893617021276595,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,7,last-token,logistic-regression,48,0.14893617021276595,0.77584,0.7816
+extension,gemma-3-12b-it,imdb,7,mean,logistic-regression,48,0.14893617021276595,0.868,0.8656
+extension,gemma-3-12b-it,imdb,8,attention,logistic-regression,48,0.1702127659574468,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,8,concat-mean-max-min,logistic-regression,48,0.1702127659574468,0.84272,0.852
+extension,gemma-3-12b-it,imdb,8,last-token,logistic-regression,48,0.1702127659574468,0.78048,0.7936
+extension,gemma-3-12b-it,imdb,8,mean,logistic-regression,48,0.1702127659574468,0.88384,0.8784
+extension,gemma-3-12b-it,imdb,12,attention,logistic-regression,48,0.2553191489361702,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,12,last-token,logistic-regression,48,0.2553191489361702,0.83456,0.8408
+extension,gemma-3-12b-it,imdb,12,mean,logistic-regression,48,0.2553191489361702,0.91824,0.9104
+extension,gemma-3-12b-it,imdb,16,attention,logistic-regression,48,0.3404255319148936,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,16,concat-mean-max-min,logistic-regression,48,0.3404255319148936,0.92128,0.9256
+extension,gemma-3-12b-it,imdb,16,last-token,logistic-regression,48,0.3404255319148936,0.8752,0.8768
+extension,gemma-3-12b-it,imdb,16,mean,logistic-regression,48,0.3404255319148936,0.94048,0.9352
+extension,gemma-3-12b-it,imdb,20,attention,logistic-regression,48,0.425531914893617,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,20,last-token,logistic-regression,48,0.425531914893617,0.88592,0.896
+extension,gemma-3-12b-it,imdb,20,mean,logistic-regression,48,0.425531914893617,0.94256,0.9416
+extension,gemma-3-12b-it,imdb,24,attention,logistic-regression,48,0.5106382978723404,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,24,concat-mean-max-min,logistic-regression,48,0.5106382978723404,0.94624,0.9464
+extension,gemma-3-12b-it,imdb,24,last-token,logistic-regression,48,0.5106382978723404,0.9072,0.9016
+extension,gemma-3-12b-it,imdb,24,mean,logistic-regression,48,0.5106382978723404,0.93968,0.944
+extension,gemma-3-12b-it,imdb,28,attention,logistic-regression,48,0.5957446808510638,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,28,last-token,logistic-regression,48,0.5957446808510638,0.89056,0.9064
+extension,gemma-3-12b-it,imdb,28,mean,logistic-regression,48,0.5957446808510638,0.93344,0.9256
+extension,gemma-3-12b-it,imdb,32,attention,logistic-regression,48,0.6808510638297872,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,32,concat-mean-max-min,logistic-regression,48,0.6808510638297872,0.94304,0.948
+extension,gemma-3-12b-it,imdb,32,last-token,logistic-regression,48,0.6808510638297872,0.87728,0.872
+extension,gemma-3-12b-it,imdb,32,mean,logistic-regression,48,0.6808510638297872,0.93008,0.9256
+extension,gemma-3-12b-it,imdb,36,attention,logistic-regression,48,0.7659574468085106,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,36,last-token,logistic-regression,48,0.7659574468085106,0.86928,0.8456
+extension,gemma-3-12b-it,imdb,36,mean,logistic-regression,48,0.7659574468085106,0.9304,0.9304
+extension,gemma-3-12b-it,imdb,40,attention,logistic-regression,48,0.851063829787234,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,40,concat-mean-max-min,logistic-regression,48,0.851063829787234,0.9384,0.94
+extension,gemma-3-12b-it,imdb,40,last-token,logistic-regression,48,0.851063829787234,0.86432,0.8584
+extension,gemma-3-12b-it,imdb,40,mean,logistic-regression,48,0.851063829787234,0.92416,0.9312
+extension,gemma-3-12b-it,imdb,44,attention,logistic-regression,48,0.9361702127659575,0.50064,0.4936
+extension,gemma-3-12b-it,imdb,44,last-token,logistic-regression,48,0.9361702127659575,0.87184,0.8688
+extension,gemma-3-12b-it,imdb,44,mean,logistic-regression,48,0.9361702127659575,0.92464,0.9208
+extension,gemma-3-12b-it,rotten_tomatoes,0,attention,logistic-regression,48,0.0,0.8076923076923077,0.8048065650644783
+extension,gemma-3-12b-it,rotten_tomatoes,0,concat-mean-max-min,logistic-regression,48,0.0,0.7833020637898687,0.7807737397420867
+extension,gemma-3-12b-it,rotten_tomatoes,0,last-token,logistic-regression,48,0.0,0.5131332082551595,0.5093786635404455
+extension,gemma-3-12b-it,rotten_tomatoes,0,mean,logistic-regression,48,0.0,0.8030018761726079,0.8053927315357562
+extension,gemma-3-12b-it,rotten_tomatoes,1,attention,logistic-regression,48,0.02127659574468085,0.7514071294559099,0.7444314185228605
+extension,gemma-3-12b-it,rotten_tomatoes,1,concat-mean-max-min,logistic-regression,48,0.02127659574468085,0.7701688555347092,0.7678780773739742
+extension,gemma-3-12b-it,rotten_tomatoes,1,last-token,logistic-regression,48,0.02127659574468085,0.6829268292682927,0.6822977725674091
+extension,gemma-3-12b-it,rotten_tomatoes,1,mean,logistic-regression,48,0.02127659574468085,0.7589118198874296,0.7743259085580305
+extension,gemma-3-12b-it,rotten_tomatoes,2,attention,logistic-regression,48,0.0425531914893617,0.7373358348968105,0.7420867526377491
+extension,gemma-3-12b-it,rotten_tomatoes,2,concat-mean-max-min,logistic-regression,48,0.0425531914893617,0.7626641651031895,0.7502930832356389
+extension,gemma-3-12b-it,rotten_tomatoes,2,last-token,logistic-regression,48,0.0425531914893617,0.7110694183864915,0.7186400937866354
+extension,gemma-3-12b-it,rotten_tomatoes,2,mean,logistic-regression,48,0.0425531914893617,0.7645403377110694,0.7690504103165299
+extension,gemma-3-12b-it,rotten_tomatoes,3,attention,logistic-regression,48,0.06382978723404255,0.5975609756097561,0.5984759671746777
+extension,gemma-3-12b-it,rotten_tomatoes,3,concat-mean-max-min,logistic-regression,48,0.06382978723404255,0.7363977485928705,0.7268464243845252
+extension,gemma-3-12b-it,rotten_tomatoes,3,last-token,logistic-regression,48,0.06382978723404255,0.7101313320825516,0.7186400937866354
+extension,gemma-3-12b-it,rotten_tomatoes,3,mean,logistic-regression,48,0.06382978723404255,0.774859287054409,0.764947245017585
+extension,gemma-3-12b-it,rotten_tomatoes,4,attention,logistic-regression,48,0.0851063829787234,0.5628517823639775,0.6031652989449003
+extension,gemma-3-12b-it,rotten_tomatoes,4,concat-mean-max-min,logistic-regression,48,0.0851063829787234,0.7682926829268293,0.7373974208675264
+extension,gemma-3-12b-it,rotten_tomatoes,4,last-token,logistic-regression,48,0.0851063829787234,0.7692307692307693,0.7303634232121923
+extension,gemma-3-12b-it,rotten_tomatoes,4,mean,logistic-regression,48,0.0851063829787234,0.7851782363977486,0.7754982415005862
+extension,gemma-3-12b-it,rotten_tomatoes,5,attention,logistic-regression,48,0.10638297872340426,0.5150093808630394,0.5650644783118406
+extension,gemma-3-12b-it,rotten_tomatoes,5,concat-mean-max-min,logistic-regression,48,0.10638297872340426,0.7636022514071295,0.7631887456037515
+extension,gemma-3-12b-it,rotten_tomatoes,5,last-token,logistic-regression,48,0.10638297872340426,0.773921200750469,0.761430246189918
+extension,gemma-3-12b-it,rotten_tomatoes,5,mean,logistic-regression,48,0.10638297872340426,0.774859287054409,0.7913247362250879
+extension,gemma-3-12b-it,rotten_tomatoes,6,attention,logistic-regression,48,0.1276595744680851,0.5093808630393997,0.5064478311840562
+extension,gemma-3-12b-it,rotten_tomatoes,6,last-token,logistic-regression,48,0.1276595744680851,0.7776735459662288,0.7842907385697538
+extension,gemma-3-12b-it,rotten_tomatoes,6,mean,logistic-regression,48,0.1276595744680851,0.7898686679174484,0.7813599062133646
+extension,gemma-3-12b-it,rotten_tomatoes,7,attention,logistic-regression,48,0.14893617021276595,0.5093808630393997,0.5064478311840562
+extension,gemma-3-12b-it,rotten_tomatoes,7,last-token,logistic-regression,48,0.14893617021276595,0.7908067542213884,0.7754982415005862
+extension,gemma-3-12b-it,rotten_tomatoes,7,mean,logistic-regression,48,0.14893617021276595,0.8095684803001876,0.8036342321219226
+extension,gemma-3-12b-it,rotten_tomatoes,8,attention,logistic-regression,48,0.1702127659574468,0.5093808630393997,0.5064478311840562
+extension,gemma-3-12b-it,rotten_tomatoes,8,concat-mean-max-min,logistic-regression,48,0.1702127659574468,0.8048780487804879,0.783704572098476
+extension,gemma-3-12b-it,rotten_tomatoes,8,last-token,logistic-regression,48,0.1702127659574468,0.797373358348968,0.8065650644783119
+extension,gemma-3-12b-it,rotten_tomatoes,8,mean,logistic-regression,48,0.1702127659574468,0.8245778611632271,0.8235638921453693
+extension,gemma-3-12b-it,rotten_tomatoes,12,attention,logistic-regression,48,0.2553191489361702,0.5093808630393997,0.4970691676436108
+extension,gemma-3-12b-it,rotten_tomatoes,12,last-token,logistic-regression,48,0.2553191489361702,0.850844277673546,0.8534583821805393
+extension,gemma-3-12b-it,rotten_tomatoes,12,mean,logistic-regression,48,0.2553191489361702,0.8555347091932458,0.8704572098475967
+extension,gemma-3-12b-it,rotten_tomatoes,16,attention,logistic-regression,48,0.3404255319148936,0.5093808630393997,0.4970691676436108
+extension,gemma-3-12b-it,rotten_tomatoes,16,concat-mean-max-min,logistic-regression,48,0.3404255319148936,0.8555347091932458,0.8763188745603752
+extension,gemma-3-12b-it,rotten_tomatoes,16,last-token,logistic-regression,48,0.3404255319148936,0.8677298311444653,0.8862837045720985
+extension,gemma-3-12b-it,rotten_tomatoes,16,mean,logistic-regression,48,0.3404255319148936,0.900562851782364,0.9161781946072683
+extension,gemma-3-12b-it,rotten_tomatoes,20,attention,logistic-regression,48,0.425531914893617,0.5093808630393997,0.5064478311840562
+extension,gemma-3-12b-it,rotten_tomatoes,20,last-token,logistic-regression,48,0.425531914893617,0.8855534709193246,0.9085580304806564
+extension,gemma-3-12b-it,rotten_tomatoes,20,mean,logistic-regression,48,0.425531914893617,0.899624765478424,0.91852286049238
+extension,gemma-3-12b-it,rotten_tomatoes,24,attention,logistic-regression,48,0.5106382978723404,0.5093808630393997,0.5064478311840562
+extension,gemma-3-12b-it,rotten_tomatoes,24,concat-mean-max-min,logistic-regression,48,0.5106382978723404,0.8855534709193246,0.9097303634232122
+extension,gemma-3-12b-it,rotten_tomatoes,24,last-token,logistic-regression,48,0.5106382978723404,0.8855534709193246,0.9085580304806564
+extension,gemma-3-12b-it,rotten_tomatoes,24,mean,logistic-regression,48,0.5106382978723404,0.9071294559099438,0.9120750293083236
+extension,gemma-3-12b-it,rotten_tomatoes,28,attention,logistic-regression,48,0.5957446808510638,0.5093808630393997,0.5064478311840562
+extension,gemma-3-12b-it,rotten_tomatoes,28,last-token,logistic-regression,48,0.5957446808510638,0.8968105065666041,0.9085580304806564
+extension,gemma-3-12b-it,rotten_tomatoes,28,mean,logistic-regression,48,0.5957446808510638,0.8893058161350844,0.8997655334114889
+extension,gemma-3-12b-it,rotten_tomatoes,32,attention,logistic-regression,48,0.6808510638297872,0.5093808630393997,0.5064478311840562
+extension,gemma-3-12b-it,rotten_tomatoes,32,concat-mean-max-min,logistic-regression,48,0.6808510638297872,0.8902439024390244,0.888042203985932
+extension,gemma-3-12b-it,rotten_tomatoes,32,last-token,logistic-regression,48,0.6808510638297872,0.8827392120075047,0.8962485345838218
+extension,gemma-3-12b-it,rotten_tomatoes,32,mean,logistic-regression,48,0.6808510638297872,0.875234521575985,0.8862837045720985
+extension,gemma-3-12b-it,rotten_tomatoes,36,attention,logistic-regression,48,0.7659574468085106,0.5093808630393997,0.5064478311840562
+extension,gemma-3-12b-it,rotten_tomatoes,36,last-token,logistic-regression,48,0.7659574468085106,0.8714821763602252,0.9085580304806564
+extension,gemma-3-12b-it,rotten_tomatoes,36,mean,logistic-regression,48,0.7659574468085106,0.8527204502814258,0.8798358733880423
+extension,gemma-3-12b-it,rotten_tomatoes,40,attention,logistic-regression,48,0.851063829787234,0.5093808630393997,0.5064478311840562
+extension,gemma-3-12b-it,rotten_tomatoes,40,concat-mean-max-min,logistic-regression,48,0.851063829787234,0.8555347091932458,0.8810082063305978
+extension,gemma-3-12b-it,rotten_tomatoes,40,last-token,logistic-regression,48,0.851063829787234,0.8911819887429644,0.9079718640093788
+extension,gemma-3-12b-it,rotten_tomatoes,40,mean,logistic-regression,48,0.851063829787234,0.8649155722326454,0.8815943728018757
+extension,gemma-3-12b-it,rotten_tomatoes,44,attention,logistic-regression,48,0.9361702127659575,0.5093808630393997,0.5064478311840562
+extension,gemma-3-12b-it,rotten_tomatoes,44,last-token,logistic-regression,48,0.9361702127659575,0.8930581613508443,0.8903868698710434
+extension,gemma-3-12b-it,rotten_tomatoes,44,mean,logistic-regression,48,0.9361702127659575,0.8564727954971857,0.8751465416178195
+extension,gemma-3-12b-it,sst2,0,attention,logistic-regression,48,0.0,0.8451400329489291,0.8352601156069365
+extension,gemma-3-12b-it,sst2,0,concat-mean-max-min,logistic-regression,48,0.0,0.8226249313563976,0.8171965317919075
+extension,gemma-3-12b-it,sst2,0,last-token,logistic-regression,48,0.0,0.5019220208676551,0.5245664739884393
+extension,gemma-3-12b-it,sst2,0,mean,logistic-regression,48,0.0,0.8467874794069192,0.833092485549133
+extension,gemma-3-12b-it,sst2,1,attention,logistic-regression,48,0.02127659574468085,0.800109829763866,0.7933526011560693
+extension,gemma-3-12b-it,sst2,1,concat-mean-max-min,logistic-regression,48,0.02127659574468085,0.8017572762218561,0.8114161849710982
+extension,gemma-3-12b-it,sst2,1,last-token,logistic-regression,48,0.02127659574468085,0.7029104887424492,0.7160404624277457
+extension,gemma-3-12b-it,sst2,1,mean,logistic-regression,48,0.02127659574468085,0.8110928061504667,0.8229768786127167
+extension,gemma-3-12b-it,sst2,2,attention,logistic-regression,48,0.0425531914893617,0.800109829763866,0.7911849710982659
+extension,gemma-3-12b-it,sst2,2,concat-mean-max-min,logistic-regression,48,0.0425531914893617,0.8165842943437671,0.8092485549132948
+extension,gemma-3-12b-it,sst2,2,last-token,logistic-regression,48,0.0425531914893617,0.7314662273476112,0.7658959537572254
+extension,gemma-3-12b-it,sst2,2,mean,logistic-regression,48,0.0425531914893617,0.8165842943437671,0.819364161849711
+extension,gemma-3-12b-it,sst2,3,attention,logistic-regression,48,0.06382978723404255,0.6381109280615047,0.6127167630057804
+extension,gemma-3-12b-it,sst2,3,concat-mean-max-min,logistic-regression,48,0.06382978723404255,0.7682591982427238,0.7630057803468208
+extension,gemma-3-12b-it,sst2,3,last-token,logistic-regression,48,0.06382978723404255,0.7353102690829215,0.7572254335260116
+extension,gemma-3-12b-it,sst2,3,mean,logistic-regression,48,0.06382978723404255,0.8121911037891268,0.8106936416184971
+extension,gemma-3-12b-it,sst2,4,attention,logistic-regression,48,0.0851063829787234,0.6128500823723229,0.5997109826589595
+extension,gemma-3-12b-it,sst2,4,concat-mean-max-min,logistic-regression,48,0.0851063829787234,0.7786930258099946,0.7651734104046243
+extension,gemma-3-12b-it,sst2,4,last-token,logistic-regression,48,0.0851063829787234,0.7484898407468424,0.7752890173410405
+extension,gemma-3-12b-it,sst2,4,mean,logistic-regression,48,0.0851063829787234,0.8237232289950577,0.8200867052023122
+extension,gemma-3-12b-it,sst2,5,attention,logistic-regression,48,0.10638297872340426,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,5,concat-mean-max-min,logistic-regression,48,0.10638297872340426,0.8039538714991763,0.7825144508670521
+extension,gemma-3-12b-it,sst2,5,last-token,logistic-regression,48,0.10638297872340426,0.7781438769906645,0.7890173410404624
+extension,gemma-3-12b-it,sst2,5,mean,logistic-regression,48,0.10638297872340426,0.828116419549698,0.8121387283236994
+extension,gemma-3-12b-it,sst2,6,attention,logistic-regression,48,0.1276595744680851,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,6,last-token,logistic-regression,48,0.1276595744680851,0.827567270730368,0.8114161849710982
+extension,gemma-3-12b-it,sst2,6,mean,logistic-regression,48,0.1276595744680851,0.8347062053816584,0.8251445086705202
+extension,gemma-3-12b-it,sst2,7,attention,logistic-regression,48,0.14893617021276595,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,7,last-token,logistic-regression,48,0.14893617021276595,0.8259198242723779,0.8208092485549133
+extension,gemma-3-12b-it,sst2,7,mean,logistic-regression,48,0.14893617021276595,0.8407468423942889,0.8395953757225434
+extension,gemma-3-12b-it,sst2,8,attention,logistic-regression,48,0.1702127659574468,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,8,concat-mean-max-min,logistic-regression,48,0.1702127659574468,0.8330587589236683,0.8114161849710982
+extension,gemma-3-12b-it,sst2,8,last-token,logistic-regression,48,0.1702127659574468,0.8478857770455793,0.8489884393063584
+extension,gemma-3-12b-it,sst2,8,mean,logistic-regression,48,0.1702127659574468,0.8676551345414607,0.8489884393063584
+extension,gemma-3-12b-it,sst2,12,attention,logistic-regression,48,0.2553191489361702,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,12,last-token,logistic-regression,48,0.2553191489361702,0.8874244920373421,0.8945086705202312
+extension,gemma-3-12b-it,sst2,12,mean,logistic-regression,48,0.2553191489361702,0.9082921471718836,0.9060693641618496
+extension,gemma-3-12b-it,sst2,16,attention,logistic-regression,48,0.3404255319148936,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,16,concat-mean-max-min,logistic-regression,48,0.3404255319148936,0.9247666117517848,0.916184971098266
+extension,gemma-3-12b-it,sst2,16,last-token,logistic-regression,48,0.3404255319148936,0.9209225700164744,0.9255780346820808
+extension,gemma-3-12b-it,sst2,16,mean,logistic-regression,48,0.3404255319148936,0.9401427786930258,0.934971098265896
+extension,gemma-3-12b-it,sst2,20,attention,logistic-regression,48,0.425531914893617,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,20,last-token,logistic-regression,48,0.425531914893617,0.9390444810543658,0.9241329479768786
+extension,gemma-3-12b-it,sst2,20,mean,logistic-regression,48,0.425531914893617,0.9461834157056562,0.9385838150289018
+extension,gemma-3-12b-it,sst2,24,attention,logistic-regression,48,0.5106382978723404,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,24,concat-mean-max-min,logistic-regression,48,0.5106382978723404,0.941241076331686,0.930635838150289
+extension,gemma-3-12b-it,sst2,24,last-token,logistic-regression,48,0.5106382978723404,0.944535969247666,0.9335260115606936
+extension,gemma-3-12b-it,sst2,24,mean,logistic-regression,48,0.5106382978723404,0.9395936298736958,0.9328034682080923
+extension,gemma-3-12b-it,sst2,28,attention,logistic-regression,48,0.5957446808510638,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,28,last-token,logistic-regression,48,0.5957446808510638,0.9390444810543658,0.9364161849710982
+extension,gemma-3-12b-it,sst2,28,mean,logistic-regression,48,0.5957446808510638,0.9319055464030752,0.9299132947976878
+extension,gemma-3-12b-it,sst2,32,attention,logistic-regression,48,0.6808510638297872,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,32,concat-mean-max-min,logistic-regression,48,0.6808510638297872,0.9176276771004942,0.9234104046242776
+extension,gemma-3-12b-it,sst2,32,last-token,logistic-regression,48,0.6808510638297872,0.9373970345963756,0.9385838150289018
+extension,gemma-3-12b-it,sst2,32,mean,logistic-regression,48,0.6808510638297872,0.9264140582097748,0.9284682080924856
+extension,gemma-3-12b-it,sst2,36,attention,logistic-regression,48,0.7659574468085106,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,36,last-token,logistic-regression,48,0.7659574468085106,0.9297089511257552,0.9356936416184972
+extension,gemma-3-12b-it,sst2,36,mean,logistic-regression,48,0.7659574468085106,0.9198242723778144,0.9147398843930636
+extension,gemma-3-12b-it,sst2,40,attention,logistic-regression,48,0.851063829787234,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,40,concat-mean-max-min,logistic-regression,48,0.851063829787234,0.9115870400878638,0.8930635838150289
+extension,gemma-3-12b-it,sst2,40,last-token,logistic-regression,48,0.851063829787234,0.9297089511257552,0.930635838150289
+extension,gemma-3-12b-it,sst2,40,mean,logistic-regression,48,0.851063829787234,0.913234486545854,0.9082369942196532
+extension,gemma-3-12b-it,sst2,44,attention,logistic-regression,48,0.9361702127659575,0.4991762767710049,0.5151734104046243
+extension,gemma-3-12b-it,sst2,44,last-token,logistic-regression,48,0.9361702127659575,0.9335529928610652,0.9320809248554912
+extension,gemma-3-12b-it,sst2,44,mean,logistic-regression,48,0.9361702127659575,0.9104887424492036,0.9154624277456648
+extension,gemma-3-4b-it,emotion,0,attention,logistic-regression,34,0.0,0.7815,0.7825
+extension,gemma-3-4b-it,emotion,0,concat-mean-max-min,logistic-regression,34,0.0,0.7985,0.7883333333333333
+extension,gemma-3-4b-it,emotion,0,last-token,logistic-regression,34,0.0,0.4065,0.4075
+extension,gemma-3-4b-it,emotion,0,mean,logistic-regression,34,0.0,0.783,0.7875
+extension,gemma-3-4b-it,emotion,1,attention,logistic-regression,34,0.030303030303030304,0.494,0.4958333333333333
+extension,gemma-3-4b-it,emotion,1,concat-mean-max-min,logistic-regression,34,0.030303030303030304,0.6205,0.6283333333333333
+extension,gemma-3-4b-it,emotion,1,last-token,logistic-regression,34,0.030303030303030304,0.4145,0.4041666666666667
+extension,gemma-3-4b-it,emotion,1,mean,logistic-regression,34,0.030303030303030304,0.631,0.6441666666666667
+extension,gemma-3-4b-it,emotion,2,attention,logistic-regression,34,0.06060606060606061,0.4835,0.4858333333333333
+extension,gemma-3-4b-it,emotion,2,concat-mean-max-min,logistic-regression,34,0.06060606060606061,0.6275,0.6325
+extension,gemma-3-4b-it,emotion,2,last-token,logistic-regression,34,0.06060606060606061,0.4615,0.4408333333333333
+extension,gemma-3-4b-it,emotion,2,mean,logistic-regression,34,0.06060606060606061,0.6445,0.6608333333333334
+extension,gemma-3-4b-it,emotion,3,attention,logistic-regression,34,0.09090909090909091,0.441,0.4241666666666667
+extension,gemma-3-4b-it,emotion,3,concat-mean-max-min,logistic-regression,34,0.09090909090909091,0.628,0.6333333333333333
+extension,gemma-3-4b-it,emotion,3,last-token,logistic-regression,34,0.09090909090909091,0.464,0.4408333333333333
+extension,gemma-3-4b-it,emotion,3,mean,logistic-regression,34,0.09090909090909091,0.6225,0.6291666666666667
+extension,gemma-3-4b-it,emotion,4,attention,logistic-regression,34,0.12121212121212122,0.3565,0.3675
+extension,gemma-3-4b-it,emotion,4,concat-mean-max-min,logistic-regression,34,0.12121212121212122,0.6225,0.6358333333333334
+extension,gemma-3-4b-it,emotion,4,last-token,logistic-regression,34,0.12121212121212122,0.4525,0.45
+extension,gemma-3-4b-it,emotion,4,mean,logistic-regression,34,0.12121212121212122,0.636,0.6583333333333333
+extension,gemma-3-4b-it,emotion,5,attention,logistic-regression,34,0.15151515151515152,0.3475,0.3283333333333333
+extension,gemma-3-4b-it,emotion,5,concat-mean-max-min,logistic-regression,34,0.15151515151515152,0.643,0.6333333333333333
+extension,gemma-3-4b-it,emotion,5,last-token,logistic-regression,34,0.15151515151515152,0.481,0.4683333333333333
+extension,gemma-3-4b-it,emotion,5,mean,logistic-regression,34,0.15151515151515152,0.614,0.6258333333333334
+extension,gemma-3-4b-it,emotion,6,attention,logistic-regression,34,0.18181818181818182,0.3475,0.3283333333333333
+extension,gemma-3-4b-it,emotion,6,last-token,logistic-regression,34,0.18181818181818182,0.4625,0.4583333333333333
+extension,gemma-3-4b-it,emotion,6,mean,logistic-regression,34,0.18181818181818182,0.575,0.5966666666666667
+extension,gemma-3-4b-it,emotion,7,attention,logistic-regression,34,0.21212121212121213,0.3475,0.3283333333333333
+extension,gemma-3-4b-it,emotion,7,last-token,logistic-regression,34,0.21212121212121213,0.503,0.4633333333333333
+extension,gemma-3-4b-it,emotion,7,mean,logistic-regression,34,0.21212121212121213,0.5795,0.6233333333333333
+extension,gemma-3-4b-it,emotion,8,attention,logistic-regression,34,0.24242424242424243,0.3475,0.3283333333333333
+extension,gemma-3-4b-it,emotion,8,concat-mean-max-min,logistic-regression,34,0.24242424242424243,0.6495,0.65
+extension,gemma-3-4b-it,emotion,8,last-token,logistic-regression,34,0.24242424242424243,0.4885,0.4666666666666667
+extension,gemma-3-4b-it,emotion,8,mean,logistic-regression,34,0.24242424242424243,0.623,0.6166666666666667
+extension,gemma-3-4b-it,emotion,12,attention,logistic-regression,34,0.36363636363636365,0.3475,0.3283333333333333
+extension,gemma-3-4b-it,emotion,12,last-token,logistic-regression,34,0.36363636363636365,0.483,0.4783333333333333
+extension,gemma-3-4b-it,emotion,12,mean,logistic-regression,34,0.36363636363636365,0.5965,0.6075
+extension,gemma-3-4b-it,emotion,16,attention,logistic-regression,34,0.48484848484848486,0.3475,0.3283333333333333
+extension,gemma-3-4b-it,emotion,16,concat-mean-max-min,logistic-regression,34,0.48484848484848486,0.693,0.6716666666666666
+extension,gemma-3-4b-it,emotion,16,last-token,logistic-regression,34,0.48484848484848486,0.4935,0.4683333333333333
+extension,gemma-3-4b-it,emotion,16,mean,logistic-regression,34,0.48484848484848486,0.5935,0.6108333333333333
+extension,gemma-3-4b-it,emotion,20,attention,logistic-regression,34,0.6060606060606061,0.3475,0.3283333333333333
+extension,gemma-3-4b-it,emotion,20,last-token,logistic-regression,34,0.6060606060606061,0.476,0.4716666666666667
+extension,gemma-3-4b-it,emotion,20,mean,logistic-regression,34,0.6060606060606061,0.611,0.6083333333333333
+extension,gemma-3-4b-it,emotion,24,attention,logistic-regression,34,0.7272727272727273,0.3475,0.3283333333333333
+extension,gemma-3-4b-it,emotion,24,concat-mean-max-min,logistic-regression,34,0.7272727272727273,0.6915,0.67
+extension,gemma-3-4b-it,emotion,24,last-token,logistic-regression,34,0.7272727272727273,0.448,0.4425
+extension,gemma-3-4b-it,emotion,24,mean,logistic-regression,34,0.7272727272727273,0.612,0.6191666666666666
+extension,gemma-3-4b-it,emotion,28,attention,logistic-regression,34,0.8484848484848485,0.3475,0.3283333333333333
+extension,gemma-3-4b-it,emotion,28,last-token,logistic-regression,34,0.8484848484848485,0.501,0.4708333333333333
+extension,gemma-3-4b-it,emotion,28,mean,logistic-regression,34,0.8484848484848485,0.634,0.6366666666666667
+extension,gemma-3-4b-it,emotion,32,attention,logistic-regression,34,0.9696969696969697,0.3475,0.3283333333333333
+extension,gemma-3-4b-it,emotion,32,concat-mean-max-min,logistic-regression,34,0.9696969696969697,0.6075,0.615
+extension,gemma-3-4b-it,emotion,32,last-token,logistic-regression,34,0.9696969696969697,0.523,0.4866666666666667
+extension,gemma-3-4b-it,emotion,32,mean,logistic-regression,34,0.9696969696969697,0.629,0.6283333333333333
+extension,gemma-3-4b-it,imdb,0,attention,logistic-regression,34,0.0,0.8672,0.872
+extension,gemma-3-4b-it,imdb,0,concat-mean-max-min,logistic-regression,34,0.0,0.8456,0.8384
+extension,gemma-3-4b-it,imdb,0,last-token,logistic-regression,34,0.0,0.5464,0.5544
+extension,gemma-3-4b-it,imdb,0,mean,logistic-regression,34,0.0,0.86736,0.8712
+extension,gemma-3-4b-it,imdb,1,attention,logistic-regression,34,0.030303030303030304,0.80944,0.8192
+extension,gemma-3-4b-it,imdb,1,concat-mean-max-min,logistic-regression,34,0.030303030303030304,0.81792,0.8136
+extension,gemma-3-4b-it,imdb,1,last-token,logistic-regression,34,0.030303030303030304,0.64512,0.6488
+extension,gemma-3-4b-it,imdb,1,mean,logistic-regression,34,0.030303030303030304,0.856,0.8616
+extension,gemma-3-4b-it,imdb,2,attention,logistic-regression,34,0.06060606060606061,0.8152,0.8304
+extension,gemma-3-4b-it,imdb,2,concat-mean-max-min,logistic-regression,34,0.06060606060606061,0.82256,0.8192
+extension,gemma-3-4b-it,imdb,2,last-token,logistic-regression,34,0.06060606060606061,0.74976,0.7448
+extension,gemma-3-4b-it,imdb,2,mean,logistic-regression,34,0.06060606060606061,0.86,0.86
+extension,gemma-3-4b-it,imdb,3,attention,logistic-regression,34,0.09090909090909091,0.81616,0.8296
+extension,gemma-3-4b-it,imdb,3,concat-mean-max-min,logistic-regression,34,0.09090909090909091,0.82304,0.8064
+extension,gemma-3-4b-it,imdb,3,last-token,logistic-regression,34,0.09090909090909091,0.7288,0.7504
+extension,gemma-3-4b-it,imdb,3,mean,logistic-regression,34,0.09090909090909091,0.85808,0.8552
+extension,gemma-3-4b-it,imdb,4,attention,logistic-regression,34,0.12121212121212122,0.82752,0.8112
+extension,gemma-3-4b-it,imdb,4,concat-mean-max-min,logistic-regression,34,0.12121212121212122,0.8368,0.8224
+extension,gemma-3-4b-it,imdb,4,last-token,logistic-regression,34,0.12121212121212122,0.72832,0.7272
+extension,gemma-3-4b-it,imdb,4,mean,logistic-regression,34,0.12121212121212122,0.88208,0.8768
+extension,gemma-3-4b-it,imdb,5,attention,logistic-regression,34,0.15151515151515152,0.5,0.4936
+extension,gemma-3-4b-it,imdb,5,concat-mean-max-min,logistic-regression,34,0.15151515151515152,0.85152,0.8272
+extension,gemma-3-4b-it,imdb,5,last-token,logistic-regression,34,0.15151515151515152,0.78704,0.8008
+extension,gemma-3-4b-it,imdb,5,mean,logistic-regression,34,0.15151515151515152,0.88432,0.88
+extension,gemma-3-4b-it,imdb,6,attention,logistic-regression,34,0.18181818181818182,0.5,0.4936
+extension,gemma-3-4b-it,imdb,6,last-token,logistic-regression,34,0.18181818181818182,0.79536,0.7832
+extension,gemma-3-4b-it,imdb,6,mean,logistic-regression,34,0.18181818181818182,0.88752,0.8944
+extension,gemma-3-4b-it,imdb,7,attention,logistic-regression,34,0.21212121212121213,0.5,0.4936
+extension,gemma-3-4b-it,imdb,7,last-token,logistic-regression,34,0.21212121212121213,0.8136,0.796
+extension,gemma-3-4b-it,imdb,7,mean,logistic-regression,34,0.21212121212121213,0.90048,0.8944
+extension,gemma-3-4b-it,imdb,8,attention,logistic-regression,34,0.24242424242424243,0.5,0.4936
+extension,gemma-3-4b-it,imdb,8,concat-mean-max-min,logistic-regression,34,0.24242424242424243,0.86944,0.8672
+extension,gemma-3-4b-it,imdb,8,last-token,logistic-regression,34,0.24242424242424243,0.83312,0.8256
+extension,gemma-3-4b-it,imdb,8,mean,logistic-regression,34,0.24242424242424243,0.9096,0.9056
+extension,gemma-3-4b-it,imdb,12,attention,logistic-regression,34,0.36363636363636365,0.5,0.4936
+extension,gemma-3-4b-it,imdb,12,last-token,logistic-regression,34,0.36363636363636365,0.86864,0.864
+extension,gemma-3-4b-it,imdb,12,mean,logistic-regression,34,0.36363636363636365,0.93328,0.9304
+extension,gemma-3-4b-it,imdb,16,attention,logistic-regression,34,0.48484848484848486,0.5,0.4936
+extension,gemma-3-4b-it,imdb,16,concat-mean-max-min,logistic-regression,34,0.48484848484848486,0.93168,0.9392
+extension,gemma-3-4b-it,imdb,16,last-token,logistic-regression,34,0.48484848484848486,0.87712,0.8808
+extension,gemma-3-4b-it,imdb,16,mean,logistic-regression,34,0.48484848484848486,0.93616,0.9328
+extension,gemma-3-4b-it,imdb,20,attention,logistic-regression,34,0.6060606060606061,0.5,0.4936
+extension,gemma-3-4b-it,imdb,20,last-token,logistic-regression,34,0.6060606060606061,0.86992,0.8784
+extension,gemma-3-4b-it,imdb,20,mean,logistic-regression,34,0.6060606060606061,0.9256,0.9144
+extension,gemma-3-4b-it,imdb,24,attention,logistic-regression,34,0.7272727272727273,0.5,0.4936
+extension,gemma-3-4b-it,imdb,24,concat-mean-max-min,logistic-regression,34,0.7272727272727273,0.92384,0.9312
+extension,gemma-3-4b-it,imdb,24,last-token,logistic-regression,34,0.7272727272727273,0.84032,0.8376
+extension,gemma-3-4b-it,imdb,24,mean,logistic-regression,34,0.7272727272727273,0.92368,0.9256
+extension,gemma-3-4b-it,imdb,28,attention,logistic-regression,34,0.8484848484848485,0.5,0.4936
+extension,gemma-3-4b-it,imdb,28,last-token,logistic-regression,34,0.8484848484848485,0.84464,0.8472
+extension,gemma-3-4b-it,imdb,28,mean,logistic-regression,34,0.8484848484848485,0.91792,0.912
+extension,gemma-3-4b-it,imdb,32,attention,logistic-regression,34,0.9696969696969697,0.5,0.4936
+extension,gemma-3-4b-it,imdb,32,concat-mean-max-min,logistic-regression,34,0.9696969696969697,0.92096,0.9232
+extension,gemma-3-4b-it,imdb,32,last-token,logistic-regression,34,0.9696969696969697,0.84784,0.8448
+extension,gemma-3-4b-it,imdb,32,mean,logistic-regression,34,0.9696969696969697,0.90976,0.9064
+extension,gemma-3-4b-it,rotten_tomatoes,0,attention,logistic-regression,34,0.0,0.7842401500938087,0.7989449003516998
+extension,gemma-3-4b-it,rotten_tomatoes,0,concat-mean-max-min,logistic-regression,34,0.0,0.773921200750469,0.7766705744431418
+extension,gemma-3-4b-it,rotten_tomatoes,0,last-token,logistic-regression,34,0.0,0.5140712945590994,0.5087924970691676
+extension,gemma-3-4b-it,rotten_tomatoes,0,mean,logistic-regression,34,0.0,0.7833020637898687,0.8001172332942555
+extension,gemma-3-4b-it,rotten_tomatoes,1,attention,logistic-regression,34,0.030303030303030304,0.725140712945591,0.7479484173505275
+extension,gemma-3-4b-it,rotten_tomatoes,1,concat-mean-max-min,logistic-regression,34,0.030303030303030304,0.7636022514071295,0.7620164126611958
+extension,gemma-3-4b-it,rotten_tomatoes,1,last-token,logistic-regression,34,0.030303030303030304,0.7101313320825516,0.694021101992966
+extension,gemma-3-4b-it,rotten_tomatoes,1,mean,logistic-regression,34,0.030303030303030304,0.7936210131332082,0.7930832356389215
+extension,gemma-3-4b-it,rotten_tomatoes,2,attention,logistic-regression,34,0.06060606060606061,0.7345215759849906,0.7555685814771395
+extension,gemma-3-4b-it,rotten_tomatoes,2,concat-mean-max-min,logistic-regression,34,0.06060606060606061,0.7682926829268293,0.7532239155920282
+extension,gemma-3-4b-it,rotten_tomatoes,2,last-token,logistic-regression,34,0.06060606060606061,0.7551594746716698,0.738569753810082
+extension,gemma-3-4b-it,rotten_tomatoes,2,mean,logistic-regression,34,0.06060606060606061,0.7814258911819888,0.7860492379835874
+extension,gemma-3-4b-it,rotten_tomatoes,3,attention,logistic-regression,34,0.09090909090909091,0.7401500938086304,0.7479484173505275
+extension,gemma-3-4b-it,rotten_tomatoes,3,concat-mean-max-min,logistic-regression,34,0.09090909090909091,0.7645403377110694,0.7579132473622509
+extension,gemma-3-4b-it,rotten_tomatoes,3,last-token,logistic-regression,34,0.09090909090909091,0.7607879924953096,0.7491207502930832
+extension,gemma-3-4b-it,rotten_tomatoes,3,mean,logistic-regression,34,0.09090909090909091,0.7776735459662288,0.7848769050410317
+extension,gemma-3-4b-it,rotten_tomatoes,4,attention,logistic-regression,34,0.12121212121212122,0.7091932457786116,0.716295427901524
+extension,gemma-3-4b-it,rotten_tomatoes,4,concat-mean-max-min,logistic-regression,34,0.12121212121212122,0.7851782363977486,0.7713950762016413
+extension,gemma-3-4b-it,rotten_tomatoes,4,last-token,logistic-regression,34,0.12121212121212122,0.7795497185741088,0.7883939038686987
+extension,gemma-3-4b-it,rotten_tomatoes,4,mean,logistic-regression,34,0.12121212121212122,0.7842401500938087,0.809495896834701
+extension,gemma-3-4b-it,rotten_tomatoes,5,attention,logistic-regression,34,0.15151515151515152,0.5,0.4970691676436108
+extension,gemma-3-4b-it,rotten_tomatoes,5,concat-mean-max-min,logistic-regression,34,0.15151515151515152,0.7889305816135085,0.7766705744431418
+extension,gemma-3-4b-it,rotten_tomatoes,5,last-token,logistic-regression,34,0.15151515151515152,0.8039399624765479,0.8024618991793669
+extension,gemma-3-4b-it,rotten_tomatoes,5,mean,logistic-regression,34,0.15151515151515152,0.8170731707317073,0.8182883939038686
+extension,gemma-3-4b-it,rotten_tomatoes,6,attention,logistic-regression,34,0.18181818181818182,0.5,0.4970691676436108
+extension,gemma-3-4b-it,rotten_tomatoes,6,last-token,logistic-regression,34,0.18181818181818182,0.8095684803001876,0.8083235638921453
+extension,gemma-3-4b-it,rotten_tomatoes,6,mean,logistic-regression,34,0.18181818181818182,0.8123827392120075,0.8317702227432591
+extension,gemma-3-4b-it,rotten_tomatoes,7,attention,logistic-regression,34,0.21212121212121213,0.5,0.4970691676436108
+extension,gemma-3-4b-it,rotten_tomatoes,7,last-token,logistic-regression,34,0.21212121212121213,0.8086303939962477,0.8417350527549824
+extension,gemma-3-4b-it,rotten_tomatoes,7,mean,logistic-regression,34,0.21212121212121213,0.8170731707317073,0.8417350527549824
+extension,gemma-3-4b-it,rotten_tomatoes,8,attention,logistic-regression,34,0.24242424242424243,0.5,0.4970691676436108
+extension,gemma-3-4b-it,rotten_tomatoes,8,concat-mean-max-min,logistic-regression,34,0.24242424242424243,0.8039399624765479,0.8182883939038686
+extension,gemma-3-4b-it,rotten_tomatoes,8,last-token,logistic-regression,34,0.24242424242424243,0.8395872420262664,0.847010550996483
+extension,gemma-3-4b-it,rotten_tomatoes,8,mean,logistic-regression,34,0.24242424242424243,0.8330206378986866,0.8563892145369285
+extension,gemma-3-4b-it,rotten_tomatoes,12,attention,logistic-regression,34,0.36363636363636365,0.5,0.4970691676436108
+extension,gemma-3-4b-it,rotten_tomatoes,12,last-token,logistic-regression,34,0.36363636363636365,0.848968105065666,0.8651817116060961
+extension,gemma-3-4b-it,rotten_tomatoes,12,mean,logistic-regression,34,0.36363636363636365,0.873358348968105,0.8939038686987104
+extension,gemma-3-4b-it,rotten_tomatoes,16,attention,logistic-regression,34,0.48484848484848486,0.5,0.4970691676436108
+extension,gemma-3-4b-it,rotten_tomatoes,16,concat-mean-max-min,logistic-regression,34,0.48484848484848486,0.8649155722326454,0.8821805392731535
+extension,gemma-3-4b-it,rotten_tomatoes,16,last-token,logistic-regression,34,0.48484848484848486,0.8555347091932458,0.8810082063305978
+extension,gemma-3-4b-it,rotten_tomatoes,16,mean,logistic-regression,34,0.48484848484848486,0.8883677298311444,0.9097303634232122
+extension,gemma-3-4b-it,rotten_tomatoes,20,attention,logistic-regression,34,0.6060606060606061,0.5,0.4970691676436108
+extension,gemma-3-4b-it,rotten_tomatoes,20,last-token,logistic-regression,34,0.6060606060606061,0.8677298311444653,0.8874560375146542
+extension,gemma-3-4b-it,rotten_tomatoes,20,mean,logistic-regression,34,0.6060606060606061,0.8799249530956847,0.8980070339976554
+extension,gemma-3-4b-it,rotten_tomatoes,24,attention,logistic-regression,34,0.7272727272727273,0.5,0.4970691676436108
+extension,gemma-3-4b-it,rotten_tomatoes,24,concat-mean-max-min,logistic-regression,34,0.7272727272727273,0.8264540337711069,0.8481828839390387
+extension,gemma-3-4b-it,rotten_tomatoes,24,last-token,logistic-regression,34,0.7272727272727273,0.8555347091932458,0.8833528722157092
+extension,gemma-3-4b-it,rotten_tomatoes,24,mean,logistic-regression,34,0.7272727272727273,0.8677298311444653,0.8757327080890973
+extension,gemma-3-4b-it,rotten_tomatoes,28,attention,logistic-regression,34,0.8484848484848485,0.5,0.4970691676436108
+extension,gemma-3-4b-it,rotten_tomatoes,28,last-token,logistic-regression,34,0.8484848484848485,0.8649155722326454,0.8628370457209847
+extension,gemma-3-4b-it,rotten_tomatoes,28,mean,logistic-regression,34,0.8484848484848485,0.8395872420262664,0.8516998827667057
+extension,gemma-3-4b-it,rotten_tomatoes,32,attention,logistic-regression,34,0.9696969696969697,0.5,0.4970691676436108
+extension,gemma-3-4b-it,rotten_tomatoes,32,concat-mean-max-min,logistic-regression,34,0.9696969696969697,0.8067542213883677,0.8235638921453693
+extension,gemma-3-4b-it,rotten_tomatoes,32,last-token,logistic-regression,34,0.9696969696969697,0.8602251407129456,0.8745603751465416
+extension,gemma-3-4b-it,rotten_tomatoes,32,mean,logistic-regression,34,0.9696969696969697,0.849906191369606,0.8364595545134819
+extension,gemma-3-4b-it,sst2,0,attention,logistic-regression,34,0.0,0.8396485447556288,0.8359826589595376
+extension,gemma-3-4b-it,sst2,0,concat-mean-max-min,logistic-regression,34,0.0,0.8187808896210873,0.8034682080924855
+extension,gemma-3-4b-it,sst2,0,last-token,logistic-regression,34,0.0,0.5030203185063152,0.5252890173410405
+extension,gemma-3-4b-it,sst2,0,mean,logistic-regression,34,0.0,0.8401976935749588,0.8338150289017341
+extension,gemma-3-4b-it,sst2,1,attention,logistic-regression,34,0.030303030303030304,0.7759472817133443,0.7846820809248555
+extension,gemma-3-4b-it,sst2,1,concat-mean-max-min,logistic-regression,34,0.030303030303030304,0.7946183415705657,0.8013005780346821
+extension,gemma-3-4b-it,sst2,1,last-token,logistic-regression,34,0.030303030303030304,0.729269632070291,0.7369942196531792
+extension,gemma-3-4b-it,sst2,1,mean,logistic-regression,34,0.030303030303030304,0.8248215266337178,0.8302023121387283
+extension,gemma-3-4b-it,sst2,2,attention,logistic-regression,34,0.06060606060606061,0.7803404722679846,0.7882947976878613
+extension,gemma-3-4b-it,sst2,2,concat-mean-max-min,logistic-regression,34,0.06060606060606061,0.8072487644151565,0.7911849710982659
+extension,gemma-3-4b-it,sst2,2,last-token,logistic-regression,34,0.06060606060606061,0.7732015376166941,0.7760115606936416
+extension,gemma-3-4b-it,sst2,2,mean,logistic-regression,34,0.06060606060606061,0.8237232289950577,0.8345375722543352
+extension,gemma-3-4b-it,sst2,3,attention,logistic-regression,34,0.09090909090909091,0.7737506864360242,0.7817919075144508
+extension,gemma-3-4b-it,sst2,3,concat-mean-max-min,logistic-regression,34,0.09090909090909091,0.7990115321252059,0.7897398843930635
+extension,gemma-3-4b-it,sst2,3,last-token,logistic-regression,34,0.09090909090909091,0.7814387699066447,0.7796242774566474
+extension,gemma-3-4b-it,sst2,3,mean,logistic-regression,34,0.09090909090909091,0.8336079077429983,0.8338150289017341
+extension,gemma-3-4b-it,sst2,4,attention,logistic-regression,34,0.12121212121212122,0.7512355848434926,0.7456647398843931
+extension,gemma-3-4b-it,sst2,4,concat-mean-max-min,logistic-regression,34,0.12121212121212122,0.8061504667764964,0.8157514450867052
+extension,gemma-3-4b-it,sst2,4,last-token,logistic-regression,34,0.12121212121212122,0.8083470620538166,0.8078034682080925
+extension,gemma-3-4b-it,sst2,4,mean,logistic-regression,34,0.12121212121212122,0.85722130697419,0.8591040462427746
+extension,gemma-3-4b-it,sst2,5,attention,logistic-regression,34,0.15151515151515152,0.4991762767710049,0.5151734104046243
+extension,gemma-3-4b-it,sst2,5,concat-mean-max-min,logistic-regression,34,0.15151515151515152,0.8176825919824272,0.8352601156069365
+extension,gemma-3-4b-it,sst2,5,last-token,logistic-regression,34,0.15151515151515152,0.8390993959362988,0.8482658959537572
+extension,gemma-3-4b-it,sst2,5,mean,logistic-regression,34,0.15151515151515152,0.8643602416254805,0.8663294797687862
+extension,gemma-3-4b-it,sst2,6,attention,logistic-regression,34,0.18181818181818182,0.4991762767710049,0.5151734104046243
+extension,gemma-3-4b-it,sst2,6,last-token,logistic-regression,34,0.18181818181818182,0.842394288852279,0.8562138728323699
+extension,gemma-3-4b-it,sst2,6,mean,logistic-regression,34,0.18181818181818182,0.8725974739154311,0.8786127167630058
+extension,gemma-3-4b-it,sst2,7,attention,logistic-regression,34,0.21212121212121213,0.4991762767710049,0.5151734104046243
+extension,gemma-3-4b-it,sst2,7,last-token,logistic-regression,34,0.21212121212121213,0.871499176276771,0.8728323699421965
+extension,gemma-3-4b-it,sst2,7,mean,logistic-regression,34,0.21212121212121213,0.8835804503020318,0.8851156069364162
+extension,gemma-3-4b-it,sst2,8,attention,logistic-regression,34,0.24242424242424243,0.4991762767710049,0.5151734104046243
+extension,gemma-3-4b-it,sst2,8,concat-mean-max-min,logistic-regression,34,0.24242424242424243,0.8687534321801208,0.8598265895953757
+extension,gemma-3-4b-it,sst2,8,last-token,logistic-regression,34,0.24242424242424243,0.8725974739154311,0.8945086705202312
+extension,gemma-3-4b-it,sst2,8,mean,logistic-regression,34,0.24242424242424243,0.8885227896760022,0.9017341040462428
+extension,gemma-3-4b-it,sst2,12,attention,logistic-regression,34,0.36363636363636365,0.4991762767710049,0.5151734104046243
+extension,gemma-3-4b-it,sst2,12,last-token,logistic-regression,34,0.36363636363636365,0.9055464030752334,0.9140173410404624
+extension,gemma-3-4b-it,sst2,12,mean,logistic-regression,34,0.36363636363636365,0.928610653487095,0.9299132947976878
+extension,gemma-3-4b-it,sst2,16,attention,logistic-regression,34,0.48484848484848486,0.4991762767710049,0.5151734104046243
+extension,gemma-3-4b-it,sst2,16,concat-mean-max-min,logistic-regression,34,0.48484848484848486,0.9253157605711148,0.9270231213872832
+extension,gemma-3-4b-it,sst2,16,last-token,logistic-regression,34,0.48484848484848486,0.912685337726524,0.9176300578034682
+extension,gemma-3-4b-it,sst2,16,mean,logistic-regression,34,0.48484848484848486,0.940691927512356,0.9393063583815028
+extension,gemma-3-4b-it,sst2,20,attention,logistic-regression,34,0.6060606060606061,0.4991762767710049,0.5151734104046243
+extension,gemma-3-4b-it,sst2,20,last-token,logistic-regression,34,0.6060606060606061,0.9236683141131248,0.9104046242774566
+extension,gemma-3-4b-it,sst2,20,mean,logistic-regression,34,0.6060606060606061,0.9297089511257552,0.9291907514450868
+extension,gemma-3-4b-it,sst2,24,attention,logistic-regression,34,0.7272727272727273,0.4991762767710049,0.5151734104046243
+extension,gemma-3-4b-it,sst2,24,concat-mean-max-min,logistic-regression,34,0.7272727272727273,0.8984074684239429,0.9002890173410405
+extension,gemma-3-4b-it,sst2,24,last-token,logistic-regression,34,0.7272727272727273,0.9071938495332236,0.91257225433526
+extension,gemma-3-4b-it,sst2,24,mean,logistic-regression,34,0.7272727272727273,0.9115870400878638,0.9096820809248556
+extension,gemma-3-4b-it,sst2,28,attention,logistic-regression,34,0.8484848484848485,0.4991762767710049,0.5151734104046243
+extension,gemma-3-4b-it,sst2,28,last-token,logistic-regression,34,0.8484848484848485,0.9093904448105437,0.911127167630058
+extension,gemma-3-4b-it,sst2,28,mean,logistic-regression,34,0.8484848484848485,0.8989566172432729,0.9082369942196532
+extension,gemma-3-4b-it,sst2,32,attention,logistic-regression,34,0.9696969696969697,0.4991762767710049,0.5151734104046243
+extension,gemma-3-4b-it,sst2,32,concat-mean-max-min,logistic-regression,34,0.9696969696969697,0.871499176276771,0.8815028901734104
+extension,gemma-3-4b-it,sst2,32,last-token,logistic-regression,34,0.9696969696969697,0.9093904448105437,0.9082369942196532
+extension,gemma-3-4b-it,sst2,32,mean,logistic-regression,34,0.9696969696969697,0.8929159802306426,0.8901734104046243
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,0,last-token,logistic-regression,32,0.0,0.3475,0.3283333333333333
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,0,mean,logistic-regression,32,0.0,0.462,0.4283333333333333
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,1,last-token,logistic-regression,32,0.03225806451612903,0.617,0.6058333333333333
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,1,mean,logistic-regression,32,0.03225806451612903,0.6285,0.6166666666666667
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,2,last-token,logistic-regression,32,0.06451612903225806,0.633,0.6216666666666667
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,2,mean,logistic-regression,32,0.06451612903225806,0.6545,0.6533333333333333
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,3,last-token,logistic-regression,32,0.0967741935483871,0.6475,0.6258333333333334
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,3,mean,logistic-regression,32,0.0967741935483871,0.689,0.6558333333333334
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,4,last-token,logistic-regression,32,0.12903225806451613,0.6795,0.6608333333333334
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,4,mean,logistic-regression,32,0.12903225806451613,0.7135,0.7058333333333333
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,8,last-token,logistic-regression,32,0.25806451612903225,0.6745,0.6525
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,8,mean,logistic-regression,32,0.25806451612903225,0.6865,0.6525
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,9,last-token,logistic-regression,32,0.2903225806451613,0.6495,0.6483333333333333
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,9,mean,logistic-regression,32,0.2903225806451613,0.6605,0.6641666666666667
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,11,last-token,logistic-regression,32,0.3548387096774194,0.642,0.6283333333333333
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,11,mean,logistic-regression,32,0.3548387096774194,0.6605,0.6383333333333333
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,12,last-token,logistic-regression,32,0.3870967741935484,0.64,0.6233333333333333
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,12,mean,logistic-regression,32,0.3870967741935484,0.6565,0.6375
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,14,last-token,logistic-regression,32,0.45161290322580644,0.629,0.6208333333333333
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,14,mean,logistic-regression,32,0.45161290322580644,0.6525,0.6391666666666667
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,16,last-token,logistic-regression,32,0.5161290322580645,0.6225,0.6275
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,16,mean,logistic-regression,32,0.5161290322580645,0.6235,0.6258333333333334
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,24,last-token,logistic-regression,32,0.7741935483870968,0.615,0.6091666666666666
+llama (bf16 rerun),llama-3.1-8b-instruct,emotion,24,mean,logistic-regression,32,0.7741935483870968,0.6545,0.6341666666666667
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,0,last-token,logistic-regression,32,0.0,0.54224,0.5488
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,0,mean,logistic-regression,32,0.0,0.8248,0.804
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,1,last-token,logistic-regression,32,0.03225806451612903,0.71536,0.7032
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,1,mean,logistic-regression,32,0.03225806451612903,0.85424,0.8536
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,2,last-token,logistic-regression,32,0.06451612903225806,0.73424,0.7136
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,2,mean,logistic-regression,32,0.06451612903225806,0.88224,0.876
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,3,last-token,logistic-regression,32,0.0967741935483871,0.76736,0.7504
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,3,mean,logistic-regression,32,0.0967741935483871,0.89536,0.8936
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,4,last-token,logistic-regression,32,0.12903225806451613,0.82144,0.7968
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,4,mean,logistic-regression,32,0.12903225806451613,0.9128,0.9176
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,8,last-token,logistic-regression,32,0.25806451612903225,0.89424,0.8872
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,8,mean,logistic-regression,32,0.25806451612903225,0.94352,0.9448
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,9,last-token,logistic-regression,32,0.2903225806451613,0.90672,0.8928
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,9,mean,logistic-regression,32,0.2903225806451613,0.94768,0.9512
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,11,last-token,logistic-regression,32,0.3548387096774194,0.92432,0.9112
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,11,mean,logistic-regression,32,0.3548387096774194,0.95008,0.9528
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,12,last-token,logistic-regression,32,0.3870967741935484,0.9232,0.9184
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,12,mean,logistic-regression,32,0.3870967741935484,0.95248,0.9536
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,14,last-token,logistic-regression,32,0.45161290322580644,0.92544,0.9256
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,14,mean,logistic-regression,32,0.45161290322580644,0.95552,0.9544
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,16,last-token,logistic-regression,32,0.5161290322580645,0.9096,0.9064
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,16,mean,logistic-regression,32,0.5161290322580645,0.9568,0.9512
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,24,last-token,logistic-regression,32,0.7741935483870968,0.88528,0.8816
+llama (bf16 rerun),llama-3.1-8b-instruct,imdb,24,mean,logistic-regression,32,0.7741935483870968,0.95056,0.944
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,0,last-token,logistic-regression,32,0.0,0.5,0.4970691676436108
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,0,mean,logistic-regression,32,0.0,0.5,0.7069167643610785
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,1,last-token,logistic-regression,32,0.03225806451612903,0.7410881801125704,0.7309495896834701
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,1,mean,logistic-regression,32,0.03225806451612903,0.7467166979362101,0.7450175849941383
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,2,last-token,logistic-regression,32,0.06451612903225806,0.7504690431519699,0.7485345838218054
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,2,mean,logistic-regression,32,0.06451612903225806,0.776735459662289,0.7731535756154748
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,3,last-token,logistic-regression,32,0.0967741935483871,0.7823639774859287,0.7690504103165299
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,3,mean,logistic-regression,32,0.0967741935483871,0.801125703564728,0.8024618991793669
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,4,last-token,logistic-regression,32,0.12903225806451613,0.8273921200750469,0.8223915592028136
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,4,mean,logistic-regression,32,0.12903225806451613,0.848968105065666,0.8499413833528722
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,8,last-token,logistic-regression,32,0.25806451612903225,0.8827392120075047,0.8868698710433763
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,8,mean,logistic-regression,32,0.25806451612903225,0.8799249530956847,0.9056271981242672
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,9,last-token,logistic-regression,32,0.2903225806451613,0.8893058161350844,0.9015240328253225
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,9,mean,logistic-regression,32,0.2903225806451613,0.8977485928705441,0.9085580304806564
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,11,last-token,logistic-regression,32,0.3548387096774194,0.8968105065666041,0.9138335287221572
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,11,mean,logistic-regression,32,0.3548387096774194,0.8977485928705441,0.91852286049238
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,12,last-token,logistic-regression,32,0.3870967741935484,0.8986866791744841,0.9214536928487692
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,12,mean,logistic-regression,32,0.3870967741935484,0.902439024390244,0.9267291910902696
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,14,last-token,logistic-regression,32,0.45161290322580644,0.9165103189493432,0.9243845252051582
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,14,mean,logistic-regression,32,0.45161290322580644,0.9080675422138836,0.924970691676436
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,16,last-token,logistic-regression,32,0.5161290322580645,0.9118198874296436,0.9226260257913248
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,16,mean,logistic-regression,32,0.5161290322580645,0.9136960600375236,0.9273153575615476
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,24,last-token,logistic-regression,32,0.7741935483870968,0.903377110694184,0.9120750293083236
+llama (bf16 rerun),llama-3.1-8b-instruct,rotten_tomatoes,24,mean,logistic-regression,32,0.7741935483870968,0.900562851782364,0.917936694021102
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,0,last-token,logistic-regression,32,0.0,0.4991762767710049,0.5151734104046243
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,0,mean,logistic-regression,32,0.0,0.4991762767710049,0.5151734104046243
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,1,last-token,logistic-regression,32,0.03225806451612903,0.7869302580999451,0.796242774566474
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,1,mean,logistic-regression,32,0.03225806451612903,0.7984623833058759,0.8027456647398844
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,2,last-token,logistic-regression,32,0.06451612903225806,0.7891268533772653,0.8020231213872833
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,2,mean,logistic-regression,32,0.06451612903225806,0.8209774848984075,0.8121387283236994
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,3,last-token,logistic-regression,32,0.0967741935483871,0.8253706754530478,0.8208092485549133
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,3,mean,logistic-regression,32,0.0967741935483871,0.8550247116968699,0.8497109826589595
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,4,last-token,logistic-regression,32,0.12903225806451613,0.8621636463481603,0.8591040462427746
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,4,mean,logistic-regression,32,0.12903225806451613,0.8918176825919825,0.888728323699422
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,8,last-token,logistic-regression,32,0.25806451612903225,0.9253157605711148,0.9197976878612716
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,8,mean,logistic-regression,32,0.25806451612903225,0.9401427786930258,0.9320809248554912
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,9,last-token,logistic-regression,32,0.2903225806451613,0.945085118066996,0.9320809248554912
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,9,mean,logistic-regression,32,0.2903225806451613,0.9527732015376168,0.9364161849710982
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,11,last-token,logistic-regression,32,0.3548387096774194,0.9472817133443164,0.9371387283236994
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,11,mean,logistic-regression,32,0.3548387096774194,0.9500274574409664,0.9378612716763006
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,12,last-token,logistic-regression,32,0.3870967741935484,0.9494783086216364,0.9356936416184972
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,12,mean,logistic-regression,32,0.3870967741935484,0.9544206479956068,0.9414739884393064
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,14,last-token,logistic-regression,32,0.45161290322580644,0.9522240527182868,0.9450867052023122
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,14,mean,logistic-regression,32,0.45161290322580644,0.956068094453597,0.9436416184971098
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,16,last-token,logistic-regression,32,0.5161290322580645,0.9505766062602964,0.9465317919075144
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,16,mean,logistic-regression,32,0.5161290322580645,0.9533223503569468,0.9421965317919077
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,24,last-token,logistic-regression,32,0.7741935483870968,0.9395936298736958,0.9248554913294798
+llama (bf16 rerun),llama-3.1-8b-instruct,sst2,24,mean,logistic-regression,32,0.7741935483870968,0.9461834157056562,0.9364161849710982
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,0,attention,logistic-regression,16,0.0,0.5225,0.5058333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,0,concat-mean-max-min,logistic-regression,16,0.0,0.7555,0.7533333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,0,last-token,logistic-regression,16,0.0,0.3475,0.3283333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,0,max,logistic-regression,16,0.0,0.6995,0.695
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,0,mean,logistic-regression,16,0.0,0.5225,0.5058333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,0,min,logistic-regression,16,0.0,0.7055,0.7058333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,1,attention,logistic-regression,16,0.06666666666666667,0.606,0.6041666666666666
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,1,concat-mean-max-min,logistic-regression,16,0.06666666666666667,0.778,0.7683333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,1,last-token,logistic-regression,16,0.06666666666666667,0.5335,0.5283333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,1,max,logistic-regression,16,0.06666666666666667,0.7125,0.7175
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,1,mean,logistic-regression,16,0.06666666666666667,0.5985,0.6025
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,1,min,logistic-regression,16,0.06666666666666667,0.7225,0.7316666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,2,attention,logistic-regression,16,0.13333333333333333,0.6535,0.6516666666666666
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,2,concat-mean-max-min,logistic-regression,16,0.13333333333333333,0.645,0.6766666666666666
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,2,last-token,logistic-regression,16,0.13333333333333333,0.5975,0.5916666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,2,max,logistic-regression,16,0.13333333333333333,0.652,0.6408333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,2,mean,logistic-regression,16,0.13333333333333333,0.645,0.6441666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,2,min,logistic-regression,16,0.13333333333333333,0.6075,0.6241666666666666
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,3,attention,logistic-regression,16,0.2,0.6765,0.67
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,3,concat-mean-max-min,logistic-regression,16,0.2,0.654,0.6558333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,3,last-token,logistic-regression,16,0.2,0.6075,0.6166666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,3,max,logistic-regression,16,0.2,0.616,0.6408333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,3,mean,logistic-regression,16,0.2,0.667,0.6716666666666666
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,3,min,logistic-regression,16,0.2,0.6225,0.6291666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,4,attention,logistic-regression,16,0.26666666666666666,0.702,0.69
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,4,concat-mean-max-min,logistic-regression,16,0.26666666666666666,0.691,0.7091666666666666
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,4,last-token,logistic-regression,16,0.26666666666666666,0.652,0.6525
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,4,max,logistic-regression,16,0.26666666666666666,0.68,0.6833333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,4,mean,logistic-regression,16,0.26666666666666666,0.6975,0.6916666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,4,min,logistic-regression,16,0.26666666666666666,0.6665,0.6791666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,5,attention,logistic-regression,16,0.3333333333333333,0.6825,0.66
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,5,concat-mean-max-min,logistic-regression,16,0.3333333333333333,0.679,0.68
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,5,last-token,logistic-regression,16,0.3333333333333333,0.651,0.65
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,5,max,logistic-regression,16,0.3333333333333333,0.648,0.6683333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,5,mean,logistic-regression,16,0.3333333333333333,0.681,0.6591666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,5,min,logistic-regression,16,0.3333333333333333,0.67,0.6541666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,6,attention,logistic-regression,16,0.4,0.6885,0.6533333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,6,concat-mean-max-min,logistic-regression,16,0.4,0.664,0.6875
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,6,last-token,logistic-regression,16,0.4,0.655,0.6558333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,6,max,logistic-regression,16,0.4,0.6495,0.6491666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,6,mean,logistic-regression,16,0.4,0.688,0.6525
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,6,min,logistic-regression,16,0.4,0.659,0.6491666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,7,attention,logistic-regression,16,0.4666666666666667,0.6795,0.6783333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,7,concat-mean-max-min,logistic-regression,16,0.4666666666666667,0.67,0.68
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,7,last-token,logistic-regression,16,0.4666666666666667,0.659,0.665
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,7,max,logistic-regression,16,0.4666666666666667,0.665,0.6558333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,7,mean,logistic-regression,16,0.4666666666666667,0.68,0.6758333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,7,min,logistic-regression,16,0.4666666666666667,0.648,0.6558333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,8,attention,logistic-regression,16,0.5333333333333333,0.6775,0.6508333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,8,concat-mean-max-min,logistic-regression,16,0.5333333333333333,0.675,0.67
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,8,last-token,logistic-regression,16,0.5333333333333333,0.6565,0.6575
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,8,max,logistic-regression,16,0.5333333333333333,0.6565,0.6341666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,8,mean,logistic-regression,16,0.5333333333333333,0.6775,0.6516666666666666
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,8,min,logistic-regression,16,0.5333333333333333,0.6315,0.6458333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,9,attention,logistic-regression,16,0.6,0.677,0.6516666666666666
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,9,concat-mean-max-min,logistic-regression,16,0.6,0.6925,0.6741666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,9,last-token,logistic-regression,16,0.6,0.6685,0.6541666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,9,max,logistic-regression,16,0.6,0.6555,0.6541666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,9,mean,logistic-regression,16,0.6,0.6765,0.65
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,9,min,logistic-regression,16,0.6,0.64,0.63
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,10,attention,logistic-regression,16,0.6666666666666666,0.671,0.6383333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,10,concat-mean-max-min,logistic-regression,16,0.6666666666666666,0.685,0.6633333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,10,last-token,logistic-regression,16,0.6666666666666666,0.6525,0.6425
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,10,max,logistic-regression,16,0.6666666666666666,0.658,0.6325
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,10,mean,logistic-regression,16,0.6666666666666666,0.6695,0.6383333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,10,min,logistic-regression,16,0.6666666666666666,0.655,0.6416666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,11,attention,logistic-regression,16,0.7333333333333333,0.663,0.6433333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,11,concat-mean-max-min,logistic-regression,16,0.7333333333333333,0.6885,0.6808333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,11,last-token,logistic-regression,16,0.7333333333333333,0.6475,0.6266666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,11,max,logistic-regression,16,0.7333333333333333,0.659,0.6558333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,11,mean,logistic-regression,16,0.7333333333333333,0.661,0.6441666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,11,min,logistic-regression,16,0.7333333333333333,0.631,0.6425
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,12,attention,logistic-regression,16,0.8,0.643,0.625
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,12,concat-mean-max-min,logistic-regression,16,0.8,0.6525,0.65
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,12,last-token,logistic-regression,16,0.8,0.635,0.6141666666666666
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,12,max,logistic-regression,16,0.8,0.633,0.6391666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,12,mean,logistic-regression,16,0.8,0.6435,0.6233333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,12,min,logistic-regression,16,0.8,0.604,0.6108333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,13,attention,logistic-regression,16,0.8666666666666667,0.6515,0.6308333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,13,concat-mean-max-min,logistic-regression,16,0.8666666666666667,0.647,0.6458333333333334
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,13,last-token,logistic-regression,16,0.8666666666666667,0.638,0.5966666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,13,max,logistic-regression,16,0.8666666666666667,0.6185,0.6083333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,13,mean,logistic-regression,16,0.8666666666666667,0.65,0.6291666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,13,min,logistic-regression,16,0.8666666666666667,0.5935,0.61
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,14,attention,logistic-regression,16,0.9333333333333333,0.6465,0.6291666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,14,concat-mean-max-min,logistic-regression,16,0.9333333333333333,0.6535,0.6575
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,14,last-token,logistic-regression,16,0.9333333333333333,0.631,0.6
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,14,max,logistic-regression,16,0.9333333333333333,0.6265,0.6066666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,14,mean,logistic-regression,16,0.9333333333333333,0.647,0.6291666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,14,min,logistic-regression,16,0.9333333333333333,0.613,0.6133333333333333
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,15,attention,logistic-regression,16,1.0,0.648,0.6275
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,15,concat-mean-max-min,logistic-regression,16,1.0,0.656,0.6416666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,15,last-token,logistic-regression,16,1.0,0.6085,0.5975
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,15,max,logistic-regression,16,1.0,0.594,0.6016666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,15,mean,logistic-regression,16,1.0,0.646,0.6266666666666667
+llama (bf16 rerun),llama-3.2-1b-instruct,emotion,15,min,logistic-regression,16,1.0,0.6125,0.6125
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,0,attention,logistic-regression,16,0.0,0.84256,0.8536
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,0,concat-mean-max-min,logistic-regression,16,0.0,0.83712,0.8328
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,0,last-token,logistic-regression,16,0.0,0.54304,0.5552
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,0,max,logistic-regression,16,0.0,0.81392,0.812
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,0,mean,logistic-regression,16,0.0,0.85104,0.8456
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,0,min,logistic-regression,16,0.0,0.80672,0.8104
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,1,attention,logistic-regression,16,0.06666666666666667,0.86272,0.8616
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,1,concat-mean-max-min,logistic-regression,16,0.06666666666666667,0.85776,0.8608
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,1,last-token,logistic-regression,16,0.06666666666666667,0.6816,0.6648
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,1,max,logistic-regression,16,0.06666666666666667,0.828,0.8208
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,1,mean,logistic-regression,16,0.06666666666666667,0.86304,0.8688
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,1,min,logistic-regression,16,0.06666666666666667,0.83712,0.8392
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,2,attention,logistic-regression,16,0.13333333333333333,0.87552,0.8784
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,2,concat-mean-max-min,logistic-regression,16,0.13333333333333333,0.85648,0.8648
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,2,last-token,logistic-regression,16,0.13333333333333333,0.7264,0.728
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,2,max,logistic-regression,16,0.13333333333333333,0.81168,0.8128
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,2,mean,logistic-regression,16,0.13333333333333333,0.87696,0.8832
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,2,min,logistic-regression,16,0.13333333333333333,0.80784,0.8096
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,3,attention,logistic-regression,16,0.2,0.89552,0.8952
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,3,concat-mean-max-min,logistic-regression,16,0.2,0.86896,0.8704
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,3,last-token,logistic-regression,16,0.2,0.748,0.7512
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,3,max,logistic-regression,16,0.2,0.83152,0.8296
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,3,mean,logistic-regression,16,0.2,0.89328,0.8936
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,3,min,logistic-regression,16,0.2,0.824,0.8144
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,4,attention,logistic-regression,16,0.26666666666666666,0.90336,0.9104
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,4,concat-mean-max-min,logistic-regression,16,0.26666666666666666,0.89632,0.9016
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,4,last-token,logistic-regression,16,0.26666666666666666,0.80128,0.7944
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,4,max,logistic-regression,16,0.26666666666666666,0.8624,0.8608
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,4,mean,logistic-regression,16,0.26666666666666666,0.9056,0.9112
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,4,min,logistic-regression,16,0.26666666666666666,0.86272,0.8536
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,5,attention,logistic-regression,16,0.3333333333333333,0.9112,0.9168
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,5,concat-mean-max-min,logistic-regression,16,0.3333333333333333,0.9088,0.9128
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,5,last-token,logistic-regression,16,0.3333333333333333,0.8392,0.8376
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,5,max,logistic-regression,16,0.3333333333333333,0.88144,0.8832
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,5,mean,logistic-regression,16,0.3333333333333333,0.91408,0.9176
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,5,min,logistic-regression,16,0.3333333333333333,0.87616,0.8856
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,6,attention,logistic-regression,16,0.4,0.92784,0.9272
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,6,concat-mean-max-min,logistic-regression,16,0.4,0.9176,0.924
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,6,last-token,logistic-regression,16,0.4,0.87424,0.8648
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,6,max,logistic-regression,16,0.4,0.88448,0.8968
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,6,mean,logistic-regression,16,0.4,0.9272,0.9296
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,6,min,logistic-regression,16,0.4,0.8912,0.8872
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,7,attention,logistic-regression,16,0.4666666666666667,0.9344,0.9432
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,7,concat-mean-max-min,logistic-regression,16,0.4666666666666667,0.932,0.936
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,7,last-token,logistic-regression,16,0.4666666666666667,0.8784,0.8712
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,7,max,logistic-regression,16,0.4666666666666667,0.90512,0.9096
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,7,mean,logistic-regression,16,0.4666666666666667,0.93408,0.9392
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,7,min,logistic-regression,16,0.4666666666666667,0.91232,0.9104
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,8,attention,logistic-regression,16,0.5333333333333333,0.93968,0.9464
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,8,concat-mean-max-min,logistic-regression,16,0.5333333333333333,0.93456,0.9424
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,8,last-token,logistic-regression,16,0.5333333333333333,0.9,0.88
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,8,max,logistic-regression,16,0.5333333333333333,0.91856,0.924
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,8,mean,logistic-regression,16,0.5333333333333333,0.93984,0.9472
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,8,min,logistic-regression,16,0.5333333333333333,0.9136,0.9152
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,9,attention,logistic-regression,16,0.6,0.93648,0.9432
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,9,concat-mean-max-min,logistic-regression,16,0.6,0.936,0.9352
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,9,last-token,logistic-regression,16,0.6,0.89216,0.8768
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,9,max,logistic-regression,16,0.6,0.9176,0.92
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,9,mean,logistic-regression,16,0.6,0.936,0.9464
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,9,min,logistic-regression,16,0.6,0.91936,0.9248
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,10,attention,logistic-regression,16,0.6666666666666666,0.93408,0.9368
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,10,concat-mean-max-min,logistic-regression,16,0.6666666666666666,0.9304,0.9344
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,10,last-token,logistic-regression,16,0.6666666666666666,0.88432,0.8728
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,10,max,logistic-regression,16,0.6666666666666666,0.91648,0.9152
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,10,mean,logistic-regression,16,0.6666666666666666,0.9344,0.9352
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,10,min,logistic-regression,16,0.6666666666666666,0.9136,0.912
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,11,attention,logistic-regression,16,0.7333333333333333,0.93456,0.944
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,11,concat-mean-max-min,logistic-regression,16,0.7333333333333333,0.92608,0.9256
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,11,last-token,logistic-regression,16,0.7333333333333333,0.8792,0.8648
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,11,max,logistic-regression,16,0.7333333333333333,0.91056,0.9072
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,11,mean,logistic-regression,16,0.7333333333333333,0.93472,0.944
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,11,min,logistic-regression,16,0.7333333333333333,0.90432,0.9056
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,12,attention,logistic-regression,16,0.8,0.93184,0.9384
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,12,concat-mean-max-min,logistic-regression,16,0.8,0.92112,0.9272
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,12,last-token,logistic-regression,16,0.8,0.86544,0.8504
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,12,max,logistic-regression,16,0.8,0.9088,0.9056
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,12,mean,logistic-regression,16,0.8,0.932,0.9408
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,12,min,logistic-regression,16,0.8,0.90976,0.908
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,13,attention,logistic-regression,16,0.8666666666666667,0.9336,0.936
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,13,concat-mean-max-min,logistic-regression,16,0.8666666666666667,0.92064,0.9288
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,13,last-token,logistic-regression,16,0.8666666666666667,0.86272,0.8496
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,13,max,logistic-regression,16,0.8666666666666667,0.90496,0.9104
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,13,mean,logistic-regression,16,0.8666666666666667,0.93344,0.936
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,13,min,logistic-regression,16,0.8666666666666667,0.9072,0.9112
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,14,attention,logistic-regression,16,0.9333333333333333,0.93312,0.9368
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,14,concat-mean-max-min,logistic-regression,16,0.9333333333333333,0.92704,0.9224
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,14,last-token,logistic-regression,16,0.9333333333333333,0.86304,0.8568
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,14,max,logistic-regression,16,0.9333333333333333,0.90736,0.9104
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,14,mean,logistic-regression,16,0.9333333333333333,0.9328,0.9352
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,14,min,logistic-regression,16,0.9333333333333333,0.91776,0.9128
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,15,attention,logistic-regression,16,1.0,0.9296,0.9392
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,15,concat-mean-max-min,logistic-regression,16,1.0,0.9272,0.924
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,15,last-token,logistic-regression,16,1.0,0.87104,0.8568
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,15,max,logistic-regression,16,1.0,0.91424,0.912
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,15,mean,logistic-regression,16,1.0,0.92976,0.9408
+llama (bf16 rerun),llama-3.2-1b-instruct,imdb,15,min,logistic-regression,16,1.0,0.91376,0.9104
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,0,attention,logistic-regression,16,0.0,0.6829268292682927,0.7338804220398594
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,0,concat-mean-max-min,logistic-regression,16,0.0,0.7654784240150094,0.7520515826494725
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,0,last-token,logistic-regression,16,0.0,0.5,0.4970691676436108
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,0,max,logistic-regression,16,0.0,0.7410881801125704,0.7121922626025792
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,0,mean,logistic-regression,16,0.0,0.6829268292682927,0.7338804220398594
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,0,min,logistic-regression,16,0.0,0.7514071294559099,0.7286049237983587
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,1,attention,logistic-regression,16,0.06666666666666667,0.7701688555347092,0.7584994138335287
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,1,concat-mean-max-min,logistic-regression,16,0.06666666666666667,0.7626641651031895,0.7766705744431418
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,1,last-token,logistic-regression,16,0.06666666666666667,0.7091932457786116,0.6992966002344666
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,1,max,logistic-regression,16,0.06666666666666667,0.7429643527204502,0.7409144196951934
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,1,mean,logistic-regression,16,0.06666666666666667,0.7654784240150094,0.757327080890973
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,1,min,logistic-regression,16,0.06666666666666667,0.7467166979362101,0.742672919109027
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,2,attention,logistic-regression,16,0.13333333333333333,0.798311444652908,0.7848769050410317
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,2,concat-mean-max-min,logistic-regression,16,0.13333333333333333,0.7945590994371482,0.7737397420867527
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,2,last-token,logistic-regression,16,0.13333333333333333,0.7345215759849906,0.7526377491207503
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,2,max,logistic-regression,16,0.13333333333333333,0.7401500938086304,0.7456037514654161
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,2,mean,logistic-regression,16,0.13333333333333333,0.7908067542213884,0.787221570926143
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,2,min,logistic-regression,16,0.13333333333333333,0.725140712945591,0.7473622508792497
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,3,attention,logistic-regression,16,0.2,0.8189493433395872,0.8048065650644783
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,3,concat-mean-max-min,logistic-regression,16,0.2,0.8142589118198874,0.8147713950762017
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,3,last-token,logistic-regression,16,0.2,0.7682926829268293,0.7667057444314185
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,3,max,logistic-regression,16,0.2,0.7692307692307693,0.7702227432590856
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,3,mean,logistic-regression,16,0.2,0.8227016885553471,0.8089097303634232
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,3,min,logistic-regression,16,0.2,0.7776735459662288,0.7784290738569754
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,4,attention,logistic-regression,16,0.26666666666666666,0.8311444652908068,0.8411488862837045
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,4,concat-mean-max-min,logistic-regression,16,0.26666666666666666,0.8358348968105066,0.839390386869871
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,4,last-token,logistic-regression,16,0.26666666666666666,0.8039399624765479,0.8188745603751465
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,4,max,logistic-regression,16,0.26666666666666666,0.8048780487804879,0.8130128956623681
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,4,mean,logistic-regression,16,0.26666666666666666,0.8311444652908068,0.8388042203985931
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,4,min,logistic-regression,16,0.26666666666666666,0.7954971857410882,0.8159437280187574
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,5,attention,logistic-regression,16,0.3333333333333333,0.8536585365853658,0.8628370457209847
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,5,concat-mean-max-min,logistic-regression,16,0.3333333333333333,0.8461538461538461,0.8575615474794842
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,5,last-token,logistic-regression,16,0.3333333333333333,0.8283302063789869,0.8317702227432591
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,5,max,logistic-regression,16,0.3333333333333333,0.8395872420262664,0.8352872215709262
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,5,mean,logistic-regression,16,0.3333333333333333,0.8527204502814258,0.8599062133645955
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,5,min,logistic-regression,16,0.3333333333333333,0.8180112570356473,0.8294255568581477
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,6,attention,logistic-regression,16,0.4,0.8621013133208255,0.8751465416178195
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,6,concat-mean-max-min,logistic-regression,16,0.4,0.8761726078799249,0.8815943728018757
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,6,last-token,logistic-regression,16,0.4,0.8536585365853658,0.8651817116060961
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,6,max,logistic-regression,16,0.4,0.851782363977486,0.8558030480656507
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,6,mean,logistic-regression,16,0.4,0.8658536585365854,0.8757327080890973
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,6,min,logistic-regression,16,0.4,0.8424015009380863,0.8587338804220399
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,7,attention,logistic-regression,16,0.4666666666666667,0.8696060037523452,0.8886283704572099
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,7,concat-mean-max-min,logistic-regression,16,0.4666666666666667,0.8686679174484052,0.891559202813599
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,7,last-token,logistic-regression,16,0.4666666666666667,0.8583489681050657,0.8704572098475967
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,7,max,logistic-regression,16,0.4666666666666667,0.8545966228893058,0.8675263774912075
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,7,mean,logistic-regression,16,0.4666666666666667,0.8714821763602252,0.8892145369284877
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,7,min,logistic-regression,16,0.4666666666666667,0.8536585365853658,0.865767878077374
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,8,attention,logistic-regression,16,0.5333333333333333,0.8855534709193246,0.9050410316529894
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,8,concat-mean-max-min,logistic-regression,16,0.5333333333333333,0.8958724202626641,0.8962485345838218
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,8,last-token,logistic-regression,16,0.5333333333333333,0.873358348968105,0.8980070339976554
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,8,max,logistic-regression,16,0.5333333333333333,0.8677298311444653,0.8821805392731535
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,8,mean,logistic-regression,16,0.5333333333333333,0.8911819887429644,0.9056271981242672
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,8,min,logistic-regression,16,0.5333333333333333,0.8677298311444653,0.8774912075029309
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,9,attention,logistic-regression,16,0.6,0.8864915572232646,0.902696365767878
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,9,concat-mean-max-min,logistic-regression,16,0.6,0.8818011257035647,0.902696365767878
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,9,last-token,logistic-regression,16,0.6,0.8714821763602252,0.895662368112544
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,9,max,logistic-regression,16,0.6,0.8667917448405253,0.8722157092614302
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,9,mean,logistic-regression,16,0.6,0.8818011257035647,0.902696365767878
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,9,min,logistic-regression,16,0.6,0.8677298311444653,0.8827667057444314
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,10,attention,logistic-regression,16,0.6666666666666666,0.8818011257035647,0.8991793669402111
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,10,concat-mean-max-min,logistic-regression,16,0.6666666666666666,0.8921200750469043,0.8933177022274326
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,10,last-token,logistic-regression,16,0.6666666666666666,0.874296435272045,0.8950762016412661
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,10,max,logistic-regression,16,0.6666666666666666,0.8611632270168855,0.8552168815943728
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,10,mean,logistic-regression,16,0.6666666666666666,0.8808630393996247,0.9009378663540446
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,10,min,logistic-regression,16,0.6666666666666666,0.851782363977486,0.8798358733880423
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,11,attention,logistic-regression,16,0.7333333333333333,0.8799249530956847,0.8974208675263775
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,11,concat-mean-max-min,logistic-regression,16,0.7333333333333333,0.8771106941838649,0.8810082063305978
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,11,last-token,logistic-regression,16,0.7333333333333333,0.873358348968105,0.891559202813599
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,11,max,logistic-regression,16,0.7333333333333333,0.8414634146341463,0.8429073856975381
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,11,mean,logistic-regression,16,0.7333333333333333,0.8818011257035647,0.8991793669402111
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,11,min,logistic-regression,16,0.7333333333333333,0.8433395872420263,0.8452520515826495
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,12,attention,logistic-regression,16,0.8,0.8799249530956847,0.8974208675263775
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,12,concat-mean-max-min,logistic-regression,16,0.8,0.8696060037523452,0.8821805392731535
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,12,last-token,logistic-regression,16,0.8,0.8714821763602252,0.8856975381008206
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,12,max,logistic-regression,16,0.8,0.8564727954971857,0.8528722157092614
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,12,mean,logistic-regression,16,0.8,0.8799249530956847,0.8968347010550997
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,12,min,logistic-regression,16,0.8,0.8452157598499062,0.8481828839390387
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,13,attention,logistic-regression,16,0.8666666666666667,0.8771106941838649,0.8927315357561547
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,13,concat-mean-max-min,logistic-regression,16,0.8666666666666667,0.8677298311444653,0.88042203985932
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,13,last-token,logistic-regression,16,0.8666666666666667,0.8667917448405253,0.8774912075029309
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,13,max,logistic-regression,16,0.8666666666666667,0.8395872420262664,0.8429073856975381
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,13,mean,logistic-regression,16,0.8666666666666667,0.8761726078799249,0.8950762016412661
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,13,min,logistic-regression,16,0.8666666666666667,0.8273921200750469,0.8458382180539273
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,14,attention,logistic-regression,16,0.9333333333333333,0.8677298311444653,0.8950762016412661
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,14,concat-mean-max-min,logistic-regression,16,0.9333333333333333,0.8696060037523452,0.8856975381008206
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,14,last-token,logistic-regression,16,0.9333333333333333,0.8630393996247655,0.8710433763188745
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,14,max,logistic-regression,16,0.9333333333333333,0.8367729831144465,0.8587338804220399
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,14,mean,logistic-regression,16,0.9333333333333333,0.8696060037523452,0.8933177022274326
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,14,min,logistic-regression,16,0.9333333333333333,0.8386491557223265,0.8575615474794842
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,15,attention,logistic-regression,16,1.0,0.8667917448405253,0.8862837045720985
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,15,concat-mean-max-min,logistic-regression,16,1.0,0.8630393996247655,0.8786635404454866
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,15,last-token,logistic-regression,16,1.0,0.8611632270168855,0.8675263774912075
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,15,max,logistic-regression,16,1.0,0.8414634146341463,0.8464243845252052
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,15,mean,logistic-regression,16,1.0,0.8667917448405253,0.8868698710433763
+llama (bf16 rerun),llama-3.2-1b-instruct,rotten_tomatoes,15,min,logistic-regression,16,1.0,0.8348968105065666,0.8563892145369285
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,0,attention,logistic-regression,16,0.0,0.7655134541460736,0.7384393063583815
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,0,concat-mean-max-min,logistic-regression,16,0.0,0.8050521691378364,0.7998554913294798
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,0,last-token,logistic-regression,16,0.0,0.4991762767710049,0.5151734104046243
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,0,max,logistic-regression,16,0.0,0.771554091158704,0.7680635838150289
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,0,mean,logistic-regression,16,0.0,0.7655134541460736,0.7384393063583815
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,0,min,logistic-regression,16,0.0,0.7786930258099946,0.7716763005780347
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,1,attention,logistic-regression,16,0.06666666666666667,0.7951674903898956,0.7789017341040463
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,1,concat-mean-max-min,logistic-regression,16,0.06666666666666667,0.8176825919824272,0.8092485549132948
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,1,last-token,logistic-regression,16,0.06666666666666667,0.7188358045030203,0.7117052023121387
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,1,max,logistic-regression,16,0.06666666666666667,0.800109829763866,0.7904624277456648
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,1,mean,logistic-regression,16,0.06666666666666667,0.7786930258099946,0.7767341040462428
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,1,min,logistic-regression,16,0.06666666666666667,0.7957166392092258,0.7767341040462428
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,2,attention,logistic-regression,16,0.13333333333333333,0.8303130148270181,0.8222543352601156
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,2,concat-mean-max-min,logistic-regression,16,0.13333333333333333,0.8198791872597474,0.8229768786127167
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,2,last-token,logistic-regression,16,0.13333333333333333,0.7902251510159253,0.7933526011560693
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,2,max,logistic-regression,16,0.13333333333333333,0.7880285557386052,0.7817919075144508
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,2,mean,logistic-regression,16,0.13333333333333333,0.828116419549698,0.8251445086705202
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,2,min,logistic-regression,16,0.13333333333333333,0.7775947281713345,0.7630057803468208
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,3,attention,logistic-regression,16,0.2,0.8676551345414607,0.8504335260115607
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,3,concat-mean-max-min,logistic-regression,16,0.2,0.8506315211422295,0.851878612716763
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,3,last-token,logistic-regression,16,0.2,0.8182317408017573,0.8092485549132948
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,3,max,logistic-regression,16,0.2,0.8176825919824272,0.8034682080924855
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,3,mean,logistic-regression,16,0.2,0.8621636463481603,0.8511560693641619
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,3,min,logistic-regression,16,0.2,0.8154859967051071,0.8222543352601156
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,4,attention,logistic-regression,16,0.26666666666666666,0.8791872597473915,0.8851156069364162
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,4,concat-mean-max-min,logistic-regression,16,0.26666666666666666,0.8808347062053816,0.8807803468208093
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,4,last-token,logistic-regression,16,0.26666666666666666,0.8643602416254805,0.865606936416185
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,4,max,logistic-regression,16,0.26666666666666666,0.8473366282262493,0.8497109826589595
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,4,mean,logistic-regression,16,0.26666666666666666,0.8808347062053816,0.8858381502890174
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,4,min,logistic-regression,16,0.26666666666666666,0.8462383305875892,0.8446531791907514
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,5,attention,logistic-regression,16,0.3333333333333333,0.9082921471718836,0.8937861271676301
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,5,concat-mean-max-min,logistic-regression,16,0.3333333333333333,0.9060955518945636,0.8901734104046243
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,5,last-token,logistic-regression,16,0.3333333333333333,0.8786381109280615,0.8742774566473989
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,5,max,logistic-regression,16,0.3333333333333333,0.8786381109280615,0.8742774566473989
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,5,mean,logistic-regression,16,0.3333333333333333,0.9071938495332236,0.8988439306358381
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,5,min,logistic-regression,16,0.3333333333333333,0.8676551345414607,0.8663294797687862
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,6,attention,logistic-regression,16,0.4,0.9093904448105437,0.9096820809248556
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,6,concat-mean-max-min,logistic-regression,16,0.4,0.9214717188358044,0.9046242774566474
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,6,last-token,logistic-regression,16,0.4,0.8951125755079626,0.9002890173410405
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,6,max,logistic-regression,16,0.4,0.8896210873146623,0.8793352601156069
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,6,mean,logistic-regression,16,0.4,0.9082921471718836,0.911849710982659
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,6,min,logistic-regression,16,0.4,0.8967600219659527,0.8851156069364162
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,7,attention,logistic-regression,16,0.4666666666666667,0.9275123558484348,0.9104046242774566
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,7,concat-mean-max-min,logistic-regression,16,0.4666666666666667,0.929159802306425,0.9234104046242776
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,7,last-token,logistic-regression,16,0.4666666666666667,0.914332784184514,0.902456647398844
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,7,max,logistic-regression,16,0.4666666666666667,0.9011532125205932,0.9002890173410405
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,7,mean,logistic-regression,16,0.4666666666666667,0.9253157605711148,0.911127167630058
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,7,min,logistic-regression,16,0.4666666666666667,0.9110378912685336,0.8952312138728323
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,8,attention,logistic-regression,16,0.5333333333333333,0.940691927512356,0.926300578034682
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,8,concat-mean-max-min,logistic-regression,16,0.5333333333333333,0.9362987369577156,0.9291907514450868
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,8,last-token,logistic-regression,16,0.5333333333333333,0.9319055464030752,0.921242774566474
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,8,max,logistic-regression,16,0.5333333333333333,0.9022515101592532,0.9197976878612716
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,8,mean,logistic-regression,16,0.5333333333333333,0.9390444810543658,0.9255780346820808
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,8,min,logistic-regression,16,0.5333333333333333,0.913783635365184,0.9067919075144508
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,9,attention,logistic-regression,16,0.6,0.9379461834157056,0.9291907514450868
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,9,concat-mean-max-min,logistic-regression,16,0.6,0.9368478857770456,0.9284682080924856
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,9,last-token,logistic-regression,16,0.6,0.9247666117517848,0.9183526011560692
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,9,max,logistic-regression,16,0.6,0.9093904448105437,0.9017341040462428
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,9,mean,logistic-regression,16,0.6,0.9379461834157056,0.9299132947976878
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,9,min,logistic-regression,16,0.6,0.9275123558484348,0.9154624277456648
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,10,attention,logistic-regression,16,0.6666666666666666,0.9401427786930258,0.934971098265896
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,10,concat-mean-max-min,logistic-regression,16,0.6666666666666666,0.9352004393190556,0.9299132947976878
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,10,last-token,logistic-regression,16,0.6666666666666666,0.9253157605711148,0.916184971098266
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,10,max,logistic-regression,16,0.6666666666666666,0.9028006589785832,0.902456647398844
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,10,mean,logistic-regression,16,0.6666666666666666,0.941241076331686,0.934971098265896
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,10,min,logistic-regression,16,0.6666666666666666,0.914332784184514,0.9053468208092486
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,11,attention,logistic-regression,16,0.7333333333333333,0.9379461834157056,0.9320809248554912
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,11,concat-mean-max-min,logistic-regression,16,0.7333333333333333,0.9269632070291048,0.9183526011560692
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,11,last-token,logistic-regression,16,0.7333333333333333,0.9203734211971444,0.916907514450867
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,11,max,logistic-regression,16,0.7333333333333333,0.899505766062603,0.8822254335260116
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,11,mean,logistic-regression,16,0.7333333333333333,0.9395936298736958,0.9320809248554912
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,11,min,logistic-regression,16,0.7333333333333333,0.8951125755079626,0.8988439306358381
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,12,attention,logistic-regression,16,0.8,0.9357495881383856,0.9313583815028902
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,12,concat-mean-max-min,logistic-regression,16,0.8,0.9231191652937946,0.9219653179190752
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,12,last-token,logistic-regression,16,0.8,0.9209225700164744,0.9154624277456648
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,12,max,logistic-regression,16,0.8,0.8940142778693025,0.8851156069364162
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,12,mean,logistic-regression,16,0.8,0.9362987369577156,0.930635838150289
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,12,min,logistic-regression,16,0.8,0.8945634266886326,0.8973988439306358
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,13,attention,logistic-regression,16,0.8666666666666667,0.9341021416803954,0.9277456647398844
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,13,concat-mean-max-min,logistic-regression,16,0.8666666666666667,0.914881933003844,0.9060693641618496
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,13,last-token,logistic-regression,16,0.8666666666666667,0.9187259747391544,0.907514450867052
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,13,max,logistic-regression,16,0.8666666666666667,0.8819330038440417,0.8829479768786127
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,13,mean,logistic-regression,16,0.8666666666666667,0.9324546952224052,0.9284682080924856
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,13,min,logistic-regression,16,0.8666666666666667,0.8841295991213619,0.8764450867052023
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,14,attention,logistic-regression,16,0.9333333333333333,0.9297089511257552,0.9226878612716763
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,14,concat-mean-max-min,logistic-regression,16,0.9333333333333333,0.9176276771004942,0.9147398843930636
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,14,last-token,logistic-regression,16,0.9333333333333333,0.9066447007138936,0.9067919075144508
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,14,max,logistic-regression,16,0.9333333333333333,0.8879736408566722,0.8807803468208093
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,14,mean,logistic-regression,16,0.9333333333333333,0.9280615046677648,0.9241329479768786
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,14,min,logistic-regression,16,0.9333333333333333,0.8890719384953323,0.8836705202312138
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,15,attention,logistic-regression,16,1.0,0.9308072487644152,0.921242774566474
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,15,concat-mean-max-min,logistic-regression,16,1.0,0.9181768259198244,0.9096820809248556
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,15,last-token,logistic-regression,16,1.0,0.9110378912685336,0.8995664739884393
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,15,max,logistic-regression,16,1.0,0.885777045579352,0.8822254335260116
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,15,mean,logistic-regression,16,1.0,0.9319055464030752,0.9183526011560692
+llama (bf16 rerun),llama-3.2-1b-instruct,sst2,15,min,logistic-regression,16,1.0,0.8901702361339923,0.8822254335260116
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,0,last-token,logistic-regression,28,0.0,0.3475,0.3283333333333333
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,0,mean,logistic-regression,28,0.0,0.5295,0.525
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,1,last-token,logistic-regression,28,0.037037037037037035,0.594,0.5633333333333334
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,1,mean,logistic-regression,28,0.037037037037037035,0.6615,0.6391666666666667
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,2,last-token,logistic-regression,28,0.07407407407407407,0.622,0.59
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,2,mean,logistic-regression,28,0.07407407407407407,0.667,0.6641666666666667
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,3,last-token,logistic-regression,28,0.1111111111111111,0.629,0.6333333333333333
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,3,mean,logistic-regression,28,0.1111111111111111,0.685,0.6791666666666667
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,4,last-token,logistic-regression,28,0.14814814814814814,0.6785,0.6916666666666667
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,4,mean,logistic-regression,28,0.14814814814814814,0.7315,0.7366666666666667
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,5,last-token,logistic-regression,28,0.18518518518518517,0.6645,0.66
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,5,mean,logistic-regression,28,0.18518518518518517,0.711,0.6983333333333334
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,8,last-token,logistic-regression,28,0.2962962962962963,0.672,0.6566666666666666
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,8,mean,logistic-regression,28,0.2962962962962963,0.698,0.6916666666666667
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,12,last-token,logistic-regression,28,0.4444444444444444,0.6525,0.635
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,12,mean,logistic-regression,28,0.4444444444444444,0.6625,0.6475
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,13,last-token,logistic-regression,28,0.48148148148148145,0.641,0.6383333333333333
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,13,mean,logistic-regression,28,0.48148148148148145,0.662,0.6466666666666666
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,14,last-token,logistic-regression,28,0.5185185185185185,0.64,0.6341666666666667
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,14,mean,logistic-regression,28,0.5185185185185185,0.6585,0.6533333333333333
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,16,last-token,logistic-regression,28,0.5925925925925926,0.622,0.625
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,16,mean,logistic-regression,28,0.5925925925925926,0.6655,0.6475
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,24,last-token,logistic-regression,28,0.8888888888888888,0.606,0.6066666666666667
+llama (bf16 rerun),llama-3.2-3b-instruct,emotion,24,mean,logistic-regression,28,0.8888888888888888,0.655,0.6475
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,0,last-token,logistic-regression,28,0.0,0.54048,0.5496
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,0,mean,logistic-regression,28,0.0,0.82384,0.836
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,1,last-token,logistic-regression,28,0.037037037037037035,0.7088,0.6976
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,1,mean,logistic-regression,28,0.037037037037037035,0.8656,0.8624
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,2,last-token,logistic-regression,28,0.07407407407407407,0.73056,0.72
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,2,mean,logistic-regression,28,0.07407407407407407,0.87808,0.8744
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,3,last-token,logistic-regression,28,0.1111111111111111,0.7424,0.7376
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,3,mean,logistic-regression,28,0.1111111111111111,0.8936,0.8976
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,4,last-token,logistic-regression,28,0.14814814814814814,0.79536,0.7952
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,4,mean,logistic-regression,28,0.14814814814814814,0.9008,0.9072
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,5,last-token,logistic-regression,28,0.18518518518518517,0.81888,0.824
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,5,mean,logistic-regression,28,0.18518518518518517,0.91168,0.9232
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,8,last-token,logistic-regression,28,0.2962962962962963,0.8712,0.8616
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,8,mean,logistic-regression,28,0.2962962962962963,0.93088,0.94
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,12,last-token,logistic-regression,28,0.4444444444444444,0.91168,0.9088
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,12,mean,logistic-regression,28,0.4444444444444444,0.94864,0.9448
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,13,last-token,logistic-regression,28,0.48148148148148145,0.91408,0.9144
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,13,mean,logistic-regression,28,0.48148148148148145,0.94784,0.9488
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,14,last-token,logistic-regression,28,0.5185185185185185,0.90784,0.9056
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,14,mean,logistic-regression,28,0.5185185185185185,0.95136,0.948
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,16,last-token,logistic-regression,28,0.5925925925925926,0.89184,0.8968
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,16,mean,logistic-regression,28,0.5925925925925926,0.94912,0.944
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,24,last-token,logistic-regression,28,0.8888888888888888,0.88256,0.8784
+llama (bf16 rerun),llama-3.2-3b-instruct,imdb,24,mean,logistic-regression,28,0.8888888888888888,0.93904,0.9464
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,0,last-token,logistic-regression,28,0.0,0.5,0.4970691676436108
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,0,mean,logistic-regression,28,0.0,0.6707317073170732,0.7409144196951934
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,1,last-token,logistic-regression,28,0.037037037037037035,0.6894934333958724,0.7057444314185228
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,1,mean,logistic-regression,28,0.037037037037037035,0.7664165103189493,0.7561547479484173
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,2,last-token,logistic-regression,28,0.07407407407407407,0.7523452157598499,0.7245017584994138
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,2,mean,logistic-regression,28,0.07407407407407407,0.7823639774859287,0.7878077373974208
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,3,last-token,logistic-regression,28,0.1111111111111111,0.7814258911819888,0.761430246189918
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,3,mean,logistic-regression,28,0.1111111111111111,0.8161350844277674,0.8106682297772567
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,4,last-token,logistic-regression,28,0.14814814814814814,0.8170731707317073,0.8200468933177022
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,4,mean,logistic-regression,28,0.14814814814814814,0.8386491557223265,0.8335287221570926
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,5,last-token,logistic-regression,28,0.18518518518518517,0.8273921200750469,0.8235638921453693
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,5,mean,logistic-regression,28,0.18518518518518517,0.8545966228893058,0.8516998827667057
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,8,last-token,logistic-regression,28,0.2962962962962963,0.874296435272045,0.8798358733880423
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,8,mean,logistic-regression,28,0.2962962962962963,0.8874296435272045,0.9009378663540446
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,12,last-token,logistic-regression,28,0.4444444444444444,0.8911819887429644,0.9114888628370456
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,12,mean,logistic-regression,28,0.4444444444444444,0.8968105065666041,0.9196951934349356
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,13,last-token,logistic-regression,28,0.48148148148148145,0.8911819887429644,0.9161781946072683
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,13,mean,logistic-regression,28,0.48148148148148145,0.903377110694184,0.9284876905041032
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,14,last-token,logistic-regression,28,0.5185185185185185,0.8902439024390244,0.9191090269636576
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,14,mean,logistic-regression,28,0.5185185185185185,0.899624765478424,0.9284876905041032
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,16,last-token,logistic-regression,28,0.5925925925925926,0.8808630393996247,0.9144196951934348
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,16,mean,logistic-regression,28,0.5925925925925926,0.899624765478424,0.9243845252051582
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,24,last-token,logistic-regression,28,0.8888888888888888,0.8818011257035647,0.9015240328253225
+llama (bf16 rerun),llama-3.2-3b-instruct,rotten_tomatoes,24,mean,logistic-regression,28,0.8888888888888888,0.8949343339587242,0.9196951934349356
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,0,last-token,logistic-regression,28,0.0,0.4991762767710049,0.5151734104046243
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,0,mean,logistic-regression,28,0.0,0.7869302580999451,0.6958092485549133
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,1,last-token,logistic-regression,28,0.037037037037037035,0.7358594179022515,0.7434971098265896
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,1,mean,logistic-regression,28,0.037037037037037035,0.7874794069192751,0.7767341040462428
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,2,last-token,logistic-regression,28,0.07407407407407407,0.771554091158704,0.7926300578034682
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,2,mean,logistic-regression,28,0.07407407407407407,0.8242723778143877,0.8345375722543352
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,3,last-token,logistic-regression,28,0.1111111111111111,0.7979132344865458,0.8171965317919075
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,3,mean,logistic-regression,28,0.1111111111111111,0.85612300933553,0.8424855491329479
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,4,last-token,logistic-regression,28,0.14814814814814814,0.8588687534321802,0.8598265895953757
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,4,mean,logistic-regression,28,0.14814814814814814,0.8819330038440417,0.8952312138728323
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,5,last-token,logistic-regression,28,0.18518518518518517,0.8786381109280615,0.8771676300578035
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,5,mean,logistic-regression,28,0.18518518518518517,0.899505766062603,0.8945086705202312
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,8,last-token,logistic-regression,28,0.2962962962962963,0.9231191652937946,0.9234104046242776
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,8,mean,logistic-regression,28,0.2962962962962963,0.9335529928610652,0.9342485549132948
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,12,last-token,logistic-regression,28,0.4444444444444444,0.9505766062602964,0.9371387283236994
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,12,mean,logistic-regression,28,0.4444444444444444,0.9505766062602964,0.9472543352601156
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,13,last-token,logistic-regression,28,0.48148148148148145,0.942888522789676,0.9407514450867052
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,13,mean,logistic-regression,28,0.48148148148148145,0.9500274574409664,0.9472543352601156
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,14,last-token,logistic-regression,28,0.5185185185185185,0.9500274574409664,0.944364161849711
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,14,mean,logistic-regression,28,0.5185185185185185,0.9489291598023064,0.9494219653179192
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,16,last-token,logistic-regression,28,0.5925925925925926,0.942339373970346,0.9421965317919077
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,16,mean,logistic-regression,28,0.5925925925925926,0.9516749038989566,0.9458092485549132
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,24,last-token,logistic-regression,28,0.8888888888888888,0.9302580999450852,0.9183526011560692
+llama (bf16 rerun),llama-3.2-3b-instruct,sst2,24,mean,logistic-regression,28,0.8888888888888888,0.942888522789676,0.9421965317919077
+extension,qwen3-8b,emotion,0,attention,logistic-regression,36,0.0,0.5145,0.4983333333333333
+extension,qwen3-8b,emotion,0,concat-mean-max-min,logistic-regression,36,0.0,0.7015,0.6675
+extension,qwen3-8b,emotion,0,last-token,logistic-regression,36,0.0,0.3475,0.3283333333333333
+extension,qwen3-8b,emotion,0,mean,logistic-regression,36,0.0,0.514,0.5075
+extension,qwen3-8b,emotion,1,attention,logistic-regression,36,0.02857142857142857,0.68,0.6966666666666667
+extension,qwen3-8b,emotion,1,concat-mean-max-min,logistic-regression,36,0.02857142857142857,0.7825,0.7891666666666667
+extension,qwen3-8b,emotion,1,last-token,logistic-regression,36,0.02857142857142857,0.595,0.5858333333333333
+extension,qwen3-8b,emotion,1,mean,logistic-regression,36,0.02857142857142857,0.6895,0.6966666666666667
+extension,qwen3-8b,emotion,2,attention,logistic-regression,36,0.05714285714285714,0.6875,0.675
+extension,qwen3-8b,emotion,2,concat-mean-max-min,logistic-regression,36,0.05714285714285714,0.788,0.7825
+extension,qwen3-8b,emotion,2,last-token,logistic-regression,36,0.05714285714285714,0.597,0.6025
+extension,qwen3-8b,emotion,2,mean,logistic-regression,36,0.05714285714285714,0.6805,0.6766666666666666
+extension,qwen3-8b,emotion,3,attention,logistic-regression,36,0.08571428571428572,0.6845,0.6675
+extension,qwen3-8b,emotion,3,concat-mean-max-min,logistic-regression,36,0.08571428571428572,0.7895,0.7941666666666667
+extension,qwen3-8b,emotion,3,last-token,logistic-regression,36,0.08571428571428572,0.6055,0.6025
+extension,qwen3-8b,emotion,3,mean,logistic-regression,36,0.08571428571428572,0.685,0.6691666666666667
+extension,qwen3-8b,emotion,4,attention,logistic-regression,36,0.11428571428571428,0.682,0.6825
+extension,qwen3-8b,emotion,4,concat-mean-max-min,logistic-regression,36,0.11428571428571428,0.7895,0.7775
+extension,qwen3-8b,emotion,4,last-token,logistic-regression,36,0.11428571428571428,0.609,0.6041666666666666
+extension,qwen3-8b,emotion,4,mean,logistic-regression,36,0.11428571428571428,0.6845,0.6833333333333333
+extension,qwen3-8b,emotion,5,attention,logistic-regression,36,0.14285714285714285,0.6885,0.6975
+extension,qwen3-8b,emotion,5,concat-mean-max-min,logistic-regression,36,0.14285714285714285,0.7945,0.7925
+extension,qwen3-8b,emotion,5,last-token,logistic-regression,36,0.14285714285714285,0.627,0.6183333333333333
+extension,qwen3-8b,emotion,5,mean,logistic-regression,36,0.14285714285714285,0.692,0.6966666666666667
+extension,qwen3-8b,emotion,6,attention,logistic-regression,36,0.17142857142857143,0.685,0.6883333333333334
+extension,qwen3-8b,emotion,6,last-token,logistic-regression,36,0.17142857142857143,0.624,0.6016666666666667
+extension,qwen3-8b,emotion,6,mean,logistic-regression,36,0.17142857142857143,0.6895,0.6858333333333333
+extension,qwen3-8b,emotion,7,attention,logistic-regression,36,0.2,0.613,0.6366666666666667
+extension,qwen3-8b,emotion,7,last-token,logistic-regression,36,0.2,0.6245,0.6075
+extension,qwen3-8b,emotion,7,mean,logistic-regression,36,0.2,0.672,0.6666666666666666
+extension,qwen3-8b,emotion,8,attention,logistic-regression,36,0.22857142857142856,0.631,0.6333333333333333
+extension,qwen3-8b,emotion,8,concat-mean-max-min,logistic-regression,36,0.22857142857142856,0.621,0.6616666666666666
+extension,qwen3-8b,emotion,8,last-token,logistic-regression,36,0.22857142857142856,0.597,0.6075
+extension,qwen3-8b,emotion,8,mean,logistic-regression,36,0.22857142857142856,0.6575,0.6783333333333333
+extension,qwen3-8b,emotion,12,attention,logistic-regression,36,0.34285714285714286,0.6095,0.6141666666666666
+extension,qwen3-8b,emotion,12,last-token,logistic-regression,36,0.34285714285714286,0.5715,0.5575
+extension,qwen3-8b,emotion,12,mean,logistic-regression,36,0.34285714285714286,0.635,0.6233333333333333
+extension,qwen3-8b,emotion,16,attention,logistic-regression,36,0.45714285714285713,0.617,0.6
+extension,qwen3-8b,emotion,16,concat-mean-max-min,logistic-regression,36,0.45714285714285713,0.657,0.6433333333333333
+extension,qwen3-8b,emotion,16,last-token,logistic-regression,36,0.45714285714285713,0.567,0.5733333333333334
+extension,qwen3-8b,emotion,16,mean,logistic-regression,36,0.45714285714285713,0.651,0.6083333333333333
+extension,qwen3-8b,emotion,20,attention,logistic-regression,36,0.5714285714285714,0.624,0.6025
+extension,qwen3-8b,emotion,20,last-token,logistic-regression,36,0.5714285714285714,0.594,0.5566666666666666
+extension,qwen3-8b,emotion,20,mean,logistic-regression,36,0.5714285714285714,0.63,0.6083333333333333
+extension,qwen3-8b,emotion,24,attention,logistic-regression,36,0.6857142857142857,0.59,0.5883333333333334
+extension,qwen3-8b,emotion,24,concat-mean-max-min,logistic-regression,36,0.6857142857142857,0.7015,0.6933333333333334
+extension,qwen3-8b,emotion,24,last-token,logistic-regression,36,0.6857142857142857,0.5565,0.535
+extension,qwen3-8b,emotion,24,mean,logistic-regression,36,0.6857142857142857,0.5815,0.585
+extension,qwen3-8b,emotion,28,attention,logistic-regression,36,0.8,0.5825,0.5708333333333333
+extension,qwen3-8b,emotion,28,last-token,logistic-regression,36,0.8,0.519,0.485
+extension,qwen3-8b,emotion,28,mean,logistic-regression,36,0.8,0.579,0.5666666666666667
+extension,qwen3-8b,emotion,32,attention,logistic-regression,36,0.9142857142857143,0.5755,0.5916666666666667
+extension,qwen3-8b,emotion,32,concat-mean-max-min,logistic-regression,36,0.9142857142857143,0.651,0.6441666666666667
+extension,qwen3-8b,emotion,32,last-token,logistic-regression,36,0.9142857142857143,0.4755,0.465
+extension,qwen3-8b,emotion,32,mean,logistic-regression,36,0.9142857142857143,0.5655,0.5808333333333333
+extension,qwen3-8b,imdb,0,attention,logistic-regression,36,0.0,0.84416,0.824
+extension,qwen3-8b,imdb,0,concat-mean-max-min,logistic-regression,36,0.0,0.8296,0.8304
+extension,qwen3-8b,imdb,0,last-token,logistic-regression,36,0.0,0.54288,0.5528
+extension,qwen3-8b,imdb,0,mean,logistic-regression,36,0.0,0.84416,0.824
+extension,qwen3-8b,imdb,1,attention,logistic-regression,36,0.02857142857142857,0.87216,0.8592
+extension,qwen3-8b,imdb,1,concat-mean-max-min,logistic-regression,36,0.02857142857142857,0.84304,0.8432
+extension,qwen3-8b,imdb,1,last-token,logistic-regression,36,0.02857142857142857,0.7056,0.7152
+extension,qwen3-8b,imdb,1,mean,logistic-regression,36,0.02857142857142857,0.872,0.8592
+extension,qwen3-8b,imdb,2,attention,logistic-regression,36,0.05714285714285714,0.87056,0.8672
+extension,qwen3-8b,imdb,2,concat-mean-max-min,logistic-regression,36,0.05714285714285714,0.8392,0.8568
+extension,qwen3-8b,imdb,2,last-token,logistic-regression,36,0.05714285714285714,0.74592,0.7512
+extension,qwen3-8b,imdb,2,mean,logistic-regression,36,0.05714285714285714,0.8712,0.868
+extension,qwen3-8b,imdb,3,attention,logistic-regression,36,0.08571428571428572,0.87392,0.868
+extension,qwen3-8b,imdb,3,concat-mean-max-min,logistic-regression,36,0.08571428571428572,0.83728,0.852
+extension,qwen3-8b,imdb,3,last-token,logistic-regression,36,0.08571428571428572,0.7496,0.7512
+extension,qwen3-8b,imdb,3,mean,logistic-regression,36,0.08571428571428572,0.87312,0.8664
+extension,qwen3-8b,imdb,4,attention,logistic-regression,36,0.11428571428571428,0.86896,0.8672
+extension,qwen3-8b,imdb,4,concat-mean-max-min,logistic-regression,36,0.11428571428571428,0.84816,0.852
+extension,qwen3-8b,imdb,4,last-token,logistic-regression,36,0.11428571428571428,0.7712,0.7776
+extension,qwen3-8b,imdb,4,mean,logistic-regression,36,0.11428571428571428,0.86848,0.872
+extension,qwen3-8b,imdb,5,attention,logistic-regression,36,0.14285714285714285,0.87536,0.8784
+extension,qwen3-8b,imdb,5,concat-mean-max-min,logistic-regression,36,0.14285714285714285,0.8416,0.844
+extension,qwen3-8b,imdb,5,last-token,logistic-regression,36,0.14285714285714285,0.76592,0.772
+extension,qwen3-8b,imdb,5,mean,logistic-regression,36,0.14285714285714285,0.8752,0.8776
+extension,qwen3-8b,imdb,6,attention,logistic-regression,36,0.17142857142857143,0.88176,0.8872
+extension,qwen3-8b,imdb,6,last-token,logistic-regression,36,0.17142857142857143,0.76816,0.7704
+extension,qwen3-8b,imdb,6,mean,logistic-regression,36,0.17142857142857143,0.88144,0.8864
+extension,qwen3-8b,imdb,7,attention,logistic-regression,36,0.2,0.88768,0.876
+extension,qwen3-8b,imdb,7,last-token,logistic-regression,36,0.2,0.77104,0.7744
+extension,qwen3-8b,imdb,7,mean,logistic-regression,36,0.2,0.88896,0.8928
+extension,qwen3-8b,imdb,8,attention,logistic-regression,36,0.22857142857142856,0.89776,0.896
+extension,qwen3-8b,imdb,8,concat-mean-max-min,logistic-regression,36,0.22857142857142856,0.85792,0.864
+extension,qwen3-8b,imdb,8,last-token,logistic-regression,36,0.22857142857142856,0.79008,0.7896
+extension,qwen3-8b,imdb,8,mean,logistic-regression,36,0.22857142857142856,0.9008,0.9056
+extension,qwen3-8b,imdb,12,attention,logistic-regression,36,0.34285714285714286,0.92336,0.9288
+extension,qwen3-8b,imdb,12,last-token,logistic-regression,36,0.34285714285714286,0.85296,0.844
+extension,qwen3-8b,imdb,12,mean,logistic-regression,36,0.34285714285714286,0.92496,0.9296
+extension,qwen3-8b,imdb,16,attention,logistic-regression,36,0.45714285714285713,0.93872,0.9416
+extension,qwen3-8b,imdb,16,concat-mean-max-min,logistic-regression,36,0.45714285714285713,0.92048,0.916
+extension,qwen3-8b,imdb,16,last-token,logistic-regression,36,0.45714285714285713,0.88608,0.8928
+extension,qwen3-8b,imdb,16,mean,logistic-regression,36,0.45714285714285713,0.93984,0.9416
+extension,qwen3-8b,imdb,20,attention,logistic-regression,36,0.5714285714285714,0.94928,0.9432
+extension,qwen3-8b,imdb,20,last-token,logistic-regression,36,0.5714285714285714,0.91696,0.9096
+extension,qwen3-8b,imdb,20,mean,logistic-regression,36,0.5714285714285714,0.94944,0.948
+extension,qwen3-8b,imdb,24,attention,logistic-regression,36,0.6857142857142857,0.94496,0.9416
+extension,qwen3-8b,imdb,24,concat-mean-max-min,logistic-regression,36,0.6857142857142857,0.94032,0.9336
+extension,qwen3-8b,imdb,24,last-token,logistic-regression,36,0.6857142857142857,0.89856,0.9032
+extension,qwen3-8b,imdb,24,mean,logistic-regression,36,0.6857142857142857,0.94528,0.9448
+extension,qwen3-8b,imdb,28,attention,logistic-regression,36,0.8,0.94944,0.944
+extension,qwen3-8b,imdb,28,last-token,logistic-regression,36,0.8,0.87712,0.8888
+extension,qwen3-8b,imdb,28,mean,logistic-regression,36,0.8,0.94832,0.9464
+extension,qwen3-8b,imdb,32,attention,logistic-regression,36,0.9142857142857143,0.94704,0.944
+extension,qwen3-8b,imdb,32,concat-mean-max-min,logistic-regression,36,0.9142857142857143,0.93344,0.9296
+extension,qwen3-8b,imdb,32,last-token,logistic-regression,36,0.9142857142857143,0.86288,0.8816
+extension,qwen3-8b,imdb,32,mean,logistic-regression,36,0.9142857142857143,0.94512,0.9448
+extension,qwen3-8b,rotten_tomatoes,0,attention,logistic-regression,36,0.0,0.7176360225140713,0.7057444314185228
+extension,qwen3-8b,rotten_tomatoes,0,concat-mean-max-min,logistic-regression,36,0.0,0.7607879924953096,0.7338804220398594
+extension,qwen3-8b,rotten_tomatoes,0,last-token,logistic-regression,36,0.0,0.5,0.4970691676436108
+extension,qwen3-8b,rotten_tomatoes,0,mean,logistic-regression,36,0.0,0.6894934333958724,0.7098475967174678
+extension,qwen3-8b,rotten_tomatoes,1,attention,logistic-regression,36,0.02857142857142857,0.776735459662289,0.7702227432590856
+extension,qwen3-8b,rotten_tomatoes,1,concat-mean-max-min,logistic-regression,36,0.02857142857142857,0.7795497185741088,0.753810082063306
+extension,qwen3-8b,rotten_tomatoes,1,last-token,logistic-regression,36,0.02857142857142857,0.7307692307692307,0.7221570926143025
+extension,qwen3-8b,rotten_tomatoes,1,mean,logistic-regression,36,0.02857142857142857,0.7795497185741088,0.7696365767878077
+extension,qwen3-8b,rotten_tomatoes,2,attention,logistic-regression,36,0.05714285714285714,0.7851782363977486,0.7661195779601406
+extension,qwen3-8b,rotten_tomatoes,2,concat-mean-max-min,logistic-regression,36,0.05714285714285714,0.7729831144465291,0.764947245017585
+extension,qwen3-8b,rotten_tomatoes,2,last-token,logistic-regression,36,0.05714285714285714,0.7523452157598499,0.7543962485345839
+extension,qwen3-8b,rotten_tomatoes,2,mean,logistic-regression,36,0.05714285714285714,0.7842401500938087,0.764947245017585
+extension,qwen3-8b,rotten_tomatoes,3,attention,logistic-regression,36,0.08571428571428572,0.7701688555347092,0.7643610785463072
+extension,qwen3-8b,rotten_tomatoes,3,concat-mean-max-min,logistic-regression,36,0.08571428571428572,0.7870544090056285,0.7631887456037515
+extension,qwen3-8b,rotten_tomatoes,3,last-token,logistic-regression,36,0.08571428571428572,0.7692307692307693,0.7514654161781946
+extension,qwen3-8b,rotten_tomatoes,3,mean,logistic-regression,36,0.08571428571428572,0.7720450281425891,0.764947245017585
+extension,qwen3-8b,rotten_tomatoes,4,attention,logistic-regression,36,0.11428571428571428,0.799249530956848,0.7772567409144197
+extension,qwen3-8b,rotten_tomatoes,4,concat-mean-max-min,logistic-regression,36,0.11428571428571428,0.801125703564728,0.7737397420867527
+extension,qwen3-8b,rotten_tomatoes,4,last-token,logistic-regression,36,0.11428571428571428,0.7673545966228893,0.7579132473622509
+extension,qwen3-8b,rotten_tomatoes,4,mean,logistic-regression,36,0.11428571428571428,0.799249530956848,0.7766705744431418
+extension,qwen3-8b,rotten_tomatoes,5,attention,logistic-regression,36,0.14285714285714285,0.7936210131332082,0.7790152403282532
+extension,qwen3-8b,rotten_tomatoes,5,concat-mean-max-min,logistic-regression,36,0.14285714285714285,0.800187617260788,0.772567409144197
+extension,qwen3-8b,rotten_tomatoes,5,last-token,logistic-regression,36,0.14285714285714285,0.7560975609756098,0.7561547479484173
+extension,qwen3-8b,rotten_tomatoes,5,mean,logistic-regression,36,0.14285714285714285,0.7936210131332082,0.7801875732708089
+extension,qwen3-8b,rotten_tomatoes,6,attention,logistic-regression,36,0.17142857142857143,0.7917448405253283,0.7813599062133646
+extension,qwen3-8b,rotten_tomatoes,6,last-token,logistic-regression,36,0.17142857142857143,0.7589118198874296,0.7497069167643611
+extension,qwen3-8b,rotten_tomatoes,6,mean,logistic-regression,36,0.17142857142857143,0.7908067542213884,0.779601406799531
+extension,qwen3-8b,rotten_tomatoes,7,attention,logistic-regression,36,0.2,0.7964352720450282,0.8024618991793669
+extension,qwen3-8b,rotten_tomatoes,7,last-token,logistic-regression,36,0.2,0.7711069418386491,0.7702227432590856
+extension,qwen3-8b,rotten_tomatoes,7,mean,logistic-regression,36,0.2,0.8039399624765479,0.8100820633059789
+extension,qwen3-8b,rotten_tomatoes,8,attention,logistic-regression,36,0.22857142857142856,0.8189493433395872,0.8124267291910903
+extension,qwen3-8b,rotten_tomatoes,8,concat-mean-max-min,logistic-regression,36,0.22857142857142856,0.8086303939962477,0.7977725674091442
+extension,qwen3-8b,rotten_tomatoes,8,last-token,logistic-regression,36,0.22857142857142856,0.7560975609756098,0.7696365767878077
+extension,qwen3-8b,rotten_tomatoes,8,mean,logistic-regression,36,0.22857142857142856,0.8208255159474672,0.8159437280187574
+extension,qwen3-8b,rotten_tomatoes,12,attention,logistic-regression,36,0.34285714285714286,0.8395872420262664,0.8628370457209847
+extension,qwen3-8b,rotten_tomatoes,12,last-token,logistic-regression,36,0.34285714285714286,0.8151969981238274,0.8323563892145369
+extension,qwen3-8b,rotten_tomatoes,12,mean,logistic-regression,36,0.34285714285714286,0.8395872420262664,0.8628370457209847
+extension,qwen3-8b,rotten_tomatoes,16,attention,logistic-regression,36,0.45714285714285713,0.8611632270168855,0.8909730363423212
+extension,qwen3-8b,rotten_tomatoes,16,concat-mean-max-min,logistic-regression,36,0.45714285714285713,0.8639774859287055,0.8874560375146542
+extension,qwen3-8b,rotten_tomatoes,16,last-token,logistic-regression,36,0.45714285714285713,0.8667917448405253,0.8757327080890973
+extension,qwen3-8b,rotten_tomatoes,16,mean,logistic-regression,36,0.45714285714285713,0.8827392120075047,0.895662368112544
+extension,qwen3-8b,rotten_tomatoes,20,attention,logistic-regression,36,0.5714285714285714,0.8818011257035647,0.9132473622508792
+extension,qwen3-8b,rotten_tomatoes,20,last-token,logistic-regression,36,0.5714285714285714,0.874296435272045,0.8927315357561547
+extension,qwen3-8b,rotten_tomatoes,20,mean,logistic-regression,36,0.5714285714285714,0.8855534709193246,0.9126611957796014
+extension,qwen3-8b,rotten_tomatoes,24,attention,logistic-regression,36,0.6857142857142857,0.8893058161350844,0.9073856975381008
+extension,qwen3-8b,rotten_tomatoes,24,concat-mean-max-min,logistic-regression,36,0.6857142857142857,0.8846153846153846,0.9044548651817116
+extension,qwen3-8b,rotten_tomatoes,24,last-token,logistic-regression,36,0.6857142857142857,0.8818011257035647,0.8985932004689332
+extension,qwen3-8b,rotten_tomatoes,24,mean,logistic-regression,36,0.6857142857142857,0.8883677298311444,0.9073856975381008
+extension,qwen3-8b,rotten_tomatoes,28,attention,logistic-regression,36,0.8,0.8780487804878049,0.8997655334114889
+extension,qwen3-8b,rotten_tomatoes,28,last-token,logistic-regression,36,0.8,0.8545966228893058,0.8593200468933178
+extension,qwen3-8b,rotten_tomatoes,28,mean,logistic-regression,36,0.8,0.8799249530956847,0.8991793669402111
+extension,qwen3-8b,rotten_tomatoes,32,attention,logistic-regression,36,0.9142857142857143,0.8724202626641651,0.8903868698710434
+extension,qwen3-8b,rotten_tomatoes,32,concat-mean-max-min,logistic-regression,36,0.9142857142857143,0.873358348968105,0.8704572098475967
+extension,qwen3-8b,rotten_tomatoes,32,last-token,logistic-regression,36,0.9142857142857143,0.8320825515947468,0.8370457209847597
+extension,qwen3-8b,rotten_tomatoes,32,mean,logistic-regression,36,0.9142857142857143,0.8724202626641651,0.8868698710433763
+extension,qwen3-8b,sst2,0,attention,logistic-regression,36,0.0,0.7451949478308622,0.7015895953757225
+extension,qwen3-8b,sst2,0,concat-mean-max-min,logistic-regression,36,0.0,0.7797913234486545,0.7702312138728323
+extension,qwen3-8b,sst2,0,last-token,logistic-regression,36,0.0,0.4991762767710049,0.5151734104046243
+extension,qwen3-8b,sst2,0,mean,logistic-regression,36,0.0,0.7451949478308622,0.7015895953757225
+extension,qwen3-8b,sst2,1,attention,logistic-regression,36,0.02857142857142857,0.7957166392092258,0.8114161849710982
+extension,qwen3-8b,sst2,1,concat-mean-max-min,logistic-regression,36,0.02857142857142857,0.7957166392092258,0.7926300578034682
+extension,qwen3-8b,sst2,1,last-token,logistic-regression,36,0.02857142857142857,0.741900054914882,0.7521676300578035
+extension,qwen3-8b,sst2,1,mean,logistic-regression,36,0.02857142857142857,0.7968149368478857,0.8092485549132948
+extension,qwen3-8b,sst2,2,attention,logistic-regression,36,0.05714285714285714,0.8056013179571664,0.8186416184971098
+extension,qwen3-8b,sst2,2,concat-mean-max-min,logistic-regression,36,0.05714285714285714,0.800109829763866,0.8164739884393064
+extension,qwen3-8b,sst2,2,last-token,logistic-regression,36,0.05714285714285714,0.7797913234486545,0.7897398843930635
+extension,qwen3-8b,sst2,2,mean,logistic-regression,36,0.05714285714285714,0.8061504667764964,0.8186416184971098
+extension,qwen3-8b,sst2,3,attention,logistic-regression,36,0.08571428571428572,0.8110928061504667,0.8222543352601156
+extension,qwen3-8b,sst2,3,concat-mean-max-min,logistic-regression,36,0.08571428571428572,0.8077979132344866,0.8114161849710982
+extension,qwen3-8b,sst2,3,last-token,logistic-regression,36,0.08571428571428572,0.7847336628226249,0.7991329479768786
+extension,qwen3-8b,sst2,3,mean,logistic-regression,36,0.08571428571428572,0.8132894014277869,0.8236994219653179
+extension,qwen3-8b,sst2,4,attention,logistic-regression,36,0.11428571428571428,0.8204283360790774,0.8200867052023122
+extension,qwen3-8b,sst2,4,concat-mean-max-min,logistic-regression,36,0.11428571428571428,0.814387699066447,0.8229768786127167
+extension,qwen3-8b,sst2,4,last-token,logistic-regression,36,0.11428571428571428,0.8017572762218561,0.796242774566474
+extension,qwen3-8b,sst2,4,mean,logistic-regression,36,0.11428571428571428,0.8215266337177375,0.8200867052023122
+extension,qwen3-8b,sst2,5,attention,logistic-regression,36,0.14285714285714285,0.8187808896210873,0.8200867052023122
+extension,qwen3-8b,sst2,5,concat-mean-max-min,logistic-regression,36,0.14285714285714285,0.8083470620538166,0.8236994219653179
+extension,qwen3-8b,sst2,5,last-token,logistic-regression,36,0.14285714285714285,0.8050521691378364,0.8013005780346821
+extension,qwen3-8b,sst2,5,mean,logistic-regression,36,0.14285714285714285,0.8176825919824272,0.8222543352601156
+extension,qwen3-8b,sst2,6,attention,logistic-regression,36,0.17142857142857143,0.8319604612850082,0.8323699421965318
+extension,qwen3-8b,sst2,6,last-token,logistic-regression,36,0.17142857142857143,0.7951674903898956,0.7998554913294798
+extension,qwen3-8b,sst2,6,mean,logistic-regression,36,0.17142857142857143,0.8319604612850082,0.8316473988439307
+extension,qwen3-8b,sst2,7,attention,logistic-regression,36,0.2,0.8385502471169687,0.8439306358381503
+extension,qwen3-8b,sst2,7,last-token,logistic-regression,36,0.2,0.8072487644151565,0.8244219653179191
+extension,qwen3-8b,sst2,7,mean,logistic-regression,36,0.2,0.8473366282262493,0.8453757225433526
+extension,qwen3-8b,sst2,8,attention,logistic-regression,36,0.22857142857142856,0.8533772652388797,0.851878612716763
+extension,qwen3-8b,sst2,8,concat-mean-max-min,logistic-regression,36,0.22857142857142856,0.842943437671609,0.8583815028901735
+extension,qwen3-8b,sst2,8,last-token,logistic-regression,36,0.22857142857142856,0.8215266337177375,0.828757225433526
+extension,qwen3-8b,sst2,8,mean,logistic-regression,36,0.22857142857142856,0.8638110928061504,0.865606936416185
+extension,qwen3-8b,sst2,12,attention,logistic-regression,36,0.34285714285714286,0.8989566172432729,0.8937861271676301
+extension,qwen3-8b,sst2,12,last-token,logistic-regression,36,0.34285714285714286,0.8742449203734212,0.8605491329479769
+extension,qwen3-8b,sst2,12,mean,logistic-regression,36,0.34285714285714286,0.900604063701263,0.8966763005780347
+extension,qwen3-8b,sst2,16,attention,logistic-regression,36,0.45714285714285713,0.9313563975837452,0.9313583815028902
+extension,qwen3-8b,sst2,16,concat-mean-max-min,logistic-regression,36,0.45714285714285713,0.9176276771004942,0.9234104046242776
+extension,qwen3-8b,sst2,16,last-token,logistic-regression,36,0.45714285714285713,0.913783635365184,0.9104046242774566
+extension,qwen3-8b,sst2,16,mean,logistic-regression,36,0.45714285714285713,0.9352004393190556,0.9313583815028902
+extension,qwen3-8b,sst2,20,attention,logistic-regression,36,0.5714285714285714,0.9346512904997254,0.9342485549132948
+extension,qwen3-8b,sst2,20,last-token,logistic-regression,36,0.5714285714285714,0.9231191652937946,0.9176300578034682
+extension,qwen3-8b,sst2,20,mean,logistic-regression,36,0.5714285714285714,0.9384953322350356,0.9385838150289018
+extension,qwen3-8b,sst2,24,attention,logistic-regression,36,0.6857142857142857,0.9313563975837452,0.9342485549132948
+extension,qwen3-8b,sst2,24,concat-mean-max-min,logistic-regression,36,0.6857142857142857,0.9330038440417352,0.9313583815028902
+extension,qwen3-8b,sst2,24,last-token,logistic-regression,36,0.6857142857142857,0.9187259747391544,0.9096820809248556
+extension,qwen3-8b,sst2,24,mean,logistic-regression,36,0.6857142857142857,0.9330038440417352,0.934971098265896
+extension,qwen3-8b,sst2,28,attention,logistic-regression,36,0.8,0.9297089511257552,0.9270231213872832
+extension,qwen3-8b,sst2,28,last-token,logistic-regression,36,0.8,0.8890719384953323,0.8894508670520231
+extension,qwen3-8b,sst2,28,mean,logistic-regression,36,0.8,0.9302580999450852,0.9270231213872832
+extension,qwen3-8b,sst2,32,attention,logistic-regression,36,0.9142857142857143,0.9247666117517848,0.916184971098266
+extension,qwen3-8b,sst2,32,concat-mean-max-min,logistic-regression,36,0.9142857142857143,0.914881933003844,0.9096820809248556
+extension,qwen3-8b,sst2,32,last-token,logistic-regression,36,0.9142857142857143,0.85722130697419,0.8641618497109826
+extension,qwen3-8b,sst2,32,mean,logistic-regression,36,0.9142857142857143,0.9220208676551346,0.916184971098266

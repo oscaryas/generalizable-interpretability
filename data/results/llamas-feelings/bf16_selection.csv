@@ -1,0 +1,13 @@
+model_key,dataset,cells,oracle_layer,oracle_pooling,oracle_test_accuracy,val_layer,val_pooling,val_selected_test_accuracy,oracle_minus_val
+llama-3.1-8b-instruct,emotion,24,4,mean,0.7135,4,mean,0.7135,0.0
+llama-3.1-8b-instruct,imdb,24,16,mean,0.9568,14,mean,0.95552,0.0012799999999999478
+llama-3.1-8b-instruct,rotten_tomatoes,24,14,last-token,0.9165103189493432,16,mean,0.9136960600375236,0.0028142589118196337
+llama-3.1-8b-instruct,sst2,24,14,mean,0.956068094453597,16,last-token,0.9505766062602964,0.005491488193300587
+llama-3.2-1b-instruct,emotion,96,1,concat-mean-max-min,0.778,1,concat-mean-max-min,0.778,0.0
+llama-3.2-1b-instruct,imdb,96,8,mean,0.93984,8,mean,0.93984,0.0
+llama-3.2-1b-instruct,rotten_tomatoes,96,8,concat-mean-max-min,0.8958724202626641,8,mean,0.8911819887429644,0.004690431519699723
+llama-3.2-1b-instruct,sst2,96,10,mean,0.941241076331686,10,attention,0.9401427786930258,0.0010982976386602061
+llama-3.2-3b-instruct,emotion,24,4,mean,0.7315,4,mean,0.7315,0.0
+llama-3.2-3b-instruct,imdb,24,14,mean,0.95136,13,mean,0.94784,0.0035199999999999676
+llama-3.2-3b-instruct,rotten_tomatoes,24,13,mean,0.903377110694184,13,mean,0.903377110694184,0.0
+llama-3.2-3b-instruct,sst2,24,16,mean,0.9516749038989566,14,mean,0.9489291598023064,0.0027457440966501823

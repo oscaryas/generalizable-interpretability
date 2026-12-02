@@ -1,0 +1,10 @@
+model_key,dataset,row,layer,probe,pooling,paper_accuracy,bf16_accuracy,bf16_delta,grid_layers,grid_lr_at_paper_layer,grid_best_layer,grid_best_accuracy,grid_layers_within_0005_of_paper,grid_coverage
+llama-3.2-1b-instruct,emotion,2,10,lightgbm,max,0.788,0.3265,-0.4615,16,0.658,1.0,0.7125,,logistic regression only
+llama-3.2-1b-instruct,emotion,3,7,linear-svm,last-token,0.683,0.662,-0.02100000000000002,16,0.659,9.0,0.6685,,logistic regression only
+llama-3.2-3b-instruct,sst2,1,5,non-linear-svm,concat-mean-max-min,0.9594,0.8846787479406919,-0.07472125205930813,0,,,,,none (pooling not in bf16 grid)
+llama-3.2-3b-instruct,imdb,1,4,logistic-regression,attention,0.9523,0.89872,-0.05358000000000007,0,,,,,none (pooling not in bf16 grid)
+llama-3.2-3b-instruct,rotten_tomatoes,1,3,logistic-regression,concat-mean-max-min,0.909,0.8086303939962477,-0.10036960600375233,0,,,,,none (pooling not in bf16 grid)
+llama-3.2-3b-instruct,rotten_tomatoes,2,3,cnn,mean,0.9071,0.7607879924953096,-0.14631200750469042,12,0.8161350844277674,13.0,0.903377110694184,13,logistic regression only
+llama-3.1-8b-instruct,sst2,1,3,logistic-regression,concat-mean-max-min,0.9605,0.8462383305875892,-0.11426166941241078,0,,,,,none (pooling not in bf16 grid)
+llama-3.1-8b-instruct,imdb,1,4,non-linear-svm,concat-mean-max-min,0.9579,0.88096,-0.07694000000000001,0,,,,,none (pooling not in bf16 grid)
+llama-3.1-8b-instruct,rotten_tomatoes,1,9,mlp,mean,0.9203,0.874296435272045,-0.04600356472795497,12,0.8977485928705441,16.0,0.9136960600375236,,logistic regression only

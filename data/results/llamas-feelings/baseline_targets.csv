@@ -1,0 +1,40 @@
+target,model_key,model_id,dataset,row,layer,probe,pooling,metric,value,approximate,source
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,sst2,1,10,non-linear-svm,attention,test_accuracy,0.9450,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,sst2,2,10,non-linear-svm,mean,test_accuracy,0.9450,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,sst2,3,8,non-linear-svm,last-token,test_accuracy,0.9352,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,imdb,1,8,logistic-regression,mean,test_accuracy,0.9400,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,imdb,2,8,logistic-regression,attention,test_accuracy,0.9396,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,imdb,3,8,linear-svm,last-token,test_accuracy,0.9009,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,rotten_tomatoes,1,8,linear-svm,concat-mean-max-min,test_accuracy,0.8939,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,rotten_tomatoes,2,8,logistic-regression,concat-mean-max-min,test_accuracy,0.8939,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,rotten_tomatoes,3,8,non-linear-svm,last-token,test_accuracy,0.8789,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,emotion,1,1,linear-svm,concat-mean-max-min,test_accuracy,0.7880,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,emotion,2,10,lightgbm,max,test_accuracy,0.7880,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,emotion,3,7,linear-svm,last-token,test_accuracy,0.6830,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,sst2,1,5,non-linear-svm,concat-mean-max-min,test_accuracy,0.9594,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,sst2,2,12,non-linear-svm,concat-mean-max-min,test_accuracy,0.9577,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,sst2,3,13,linear-svm,last-token,test_accuracy,0.9522,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,imdb,1,4,logistic-regression,attention,test_accuracy,0.9523,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,imdb,2,14,logistic-regression,mean,test_accuracy,0.9522,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,imdb,3,13,non-linear-svm,last-token,test_accuracy,0.9177,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,rotten_tomatoes,1,3,logistic-regression,concat-mean-max-min,test_accuracy,0.9090,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,rotten_tomatoes,2,3,cnn,mean,test_accuracy,0.9071,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,rotten_tomatoes,3,13,linear-svm,last-token,test_accuracy,0.8949,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,emotion,1,1,mlp,concat-mean-max-min,test_accuracy,0.8220,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,emotion,2,0,lightgbm,concat-mean-max-min,test_accuracy,0.8195,no,arXiv 2505.16491 Table 3
+table3,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,emotion,3,4,linear-svm,last-token,test_accuracy,0.6940,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,sst2,1,3,logistic-regression,concat-mean-max-min,test_accuracy,0.9605,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,sst2,2,14,logistic-regression,concat-mean-max-min,test_accuracy,0.9599,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,sst2,3,14,linear-svm,last-token,test_accuracy,0.9533,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,imdb,1,4,non-linear-svm,concat-mean-max-min,test_accuracy,0.9579,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,imdb,2,16,non-linear-svm,mean,test_accuracy,0.9576,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,imdb,3,11,linear-svm,last-token,test_accuracy,0.9273,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,rotten_tomatoes,1,9,mlp,mean,test_accuracy,0.9203,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,rotten_tomatoes,2,14,cnn,mean,test_accuracy,0.9203,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,rotten_tomatoes,3,14,logistic-regression,last-token,test_accuracy,0.9183,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,emotion,1,0,linear-svm,concat-mean-max-min,test_accuracy,0.8685,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,emotion,2,0,lightgbm,max,test_accuracy,0.8655,no,arXiv 2505.16491 Table 3
+table3,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,emotion,3,4,linear-svm,last-token,test_accuracy,0.6885,no,arXiv 2505.16491 Table 3
+figure1,llama-3.2-1b-instruct,meta-llama/Llama-3.2-1B-Instruct,sst2,best,8,non-linear-svm,last-token,test_accuracy,0.94,yes (panel annotation rounded to 2 dp),arXiv 2505.16491 Figure 1a
+figure1,llama-3.2-3b-instruct,meta-llama/Llama-3.2-3B-Instruct,sst2,best,13,linear-svm,last-token,test_accuracy,0.95,yes (panel annotation rounded to 2 dp),arXiv 2505.16491 Figure 1b
+figure1,llama-3.1-8b-instruct,meta-llama/Llama-3.1-8B-Instruct,sst2,best,20,linear-svm,last-token,test_accuracy,0.95,yes (panel annotation rounded to 2 dp; Table 3 gives layer 14 0.9533 for the same probe/pooling),arXiv 2505.16491 Figure 1c
