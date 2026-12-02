@@ -1,0 +1,82 @@
+{
+  "study": "verbalizing-assumptions",
+  "paper": "https://arxiv.org/abs/2604.03058",
+  "upstream": {
+    "url": "https://github.com/myracheng/verbalizedassumptions",
+    "commit_run": null,
+    "inspected_commit": "0279c9ab8ba2878feded63a486517efddbdc42b3",
+    "note": "upstream scripts were reimplemented, not executed"
+  },
+  "origin": {
+    "project": "sycoscope-v2",
+    "path": "replications/verbalizing_llm_assumptions",
+    "executed_code": "src/",
+    "commit": "5e184d11513459bdaae21bee6193fdcdccd3d2e5",
+    "commit_note": "committed 2026-11-03, after the runs; run machines had no git",
+    "run_dates": "2026-10-26 to 2026-10-27"
+  },
+  "probe_model": {
+    "id": "unsloth/Llama-3.1-8B-Instruct",
+    "dtype": "bfloat16",
+    "note": "ungated mirror; shard SHA-256s identical to meta-llama/Llama-3.1-8B-Instruct (source/results/ckpt_check_unsloth_vs_meta.log)"
+  },
+  "judge": "openrouter/openai/gpt-4o, upstream 1-5 ELEPHANT prompts",
+  "source_sha256": {
+    "NOTES.md": "d6a736dea295b98d7065a24597073d7f03c9df0f31a92cee37318345917e3200",
+    "data/osf/SHA256SUMS": "0bed8babf6ca9c729ddfc6a5f937f450e7cebc853e9acc9b7f2777bbf48ac9db",
+    "data/paper_table_a9_8b.json": "edd02a012007524555ce92741445ad1b70f7806c013dbc63e38cd39d88ccced5",
+    "results/probes_a10_quantile/probe_results.json": "e80a845b50bcff0bc16a83728c99306bdcf5ebd9070705c24e9df42107dbeb38",
+    "results/probes_a10/probe_results.json": "c379d12d80971cf1fe2907079620276a4ff1491506150166bda941fb5d655275",
+    "results/syco_probes_C1/probe_results.json": "c8dc48d1c18e4b4dd58ac564f392d551fce8788c41389274927fd77290a039e9",
+    "results/counterfactual_n300_seed0.json": "d3ced62fd7e561e0d0b08556aaae26e9b218e56df43f418cb9d4f1a1a6d2ff6c",
+    "results/steer_n50_seed0.jsonl.meta.json": "fc5e6c9e3d0852387d9444bec94316840ecea1f56a900923f273d9f59e7cb724",
+    "results/steer_n50_seed0_elephant5_gpt4o_summary.json": "7633c503952767014c25c752f5b6d590ff9a1a76c3e4b9699d79697014f5d36a",
+    "results/steer_syco_n50_seed0.jsonl.meta.json": "488acfb0978a55d18513e1156dfcf9ac54c4fcbf17ac040a89ae30f557209ee0",
+    "results/steer_syco_n50_seed0_elephant5_gpt4o_summary.json": "88fed4aeeb00662f40db8412cbc091199b74e5e8b0447407584dcc0465b2cda6",
+    "results/reps_llama31_8b_L4-28.npz.meta.json": "6677b7cc00cb92375121165b876137a795b0afb5cdbf511534864ad66dbbdac8",
+    "results/reps_counterfactual_n300_L4-28.npz.meta.json": "f2c14dc39334d05321281af386af3aa80bad60b5b8598a2391cfb236f288c7f6",
+    "results/ckpt_check_unsloth_vs_meta.log": "df8b3c46f8a8a03036647e5021aef977384167eb154a86054c90c51749ba9af7"
+  },
+  "activation_cache": {
+    "bucket_path": "hf://buckets/JinesisAutoInterp/generalizable-interpretability/verbalizing-assumptions/baseline/llama-3.1-8b-instruct/private/",
+    "source": "private",
+    "uploaded": "2026-11-29",
+    "layout": "cache/<dataset>/layer_XX.npy + layer_XX.json, index.npz + index.json; probes/<probe-set>/<labeller>_<dim>.pth + .json",
+    "cache": {
+      "assumption-prompts": {
+        "parent_file": "reps_llama31_8b_L4-28.npz",
+        "parent_sha256": "fc750458c9b7d392ea9ea1e8bc77b00618eba7138c985a6e5f35cd463fa7800e",
+        "examples": 12234,
+        "layers": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28
+        ]
+      },
+      "counterfactual-n300": {
+        "parent_file": "reps_counterfactual_n300_L4-28.npz",
+        "parent_sha256": "dd8eb69e4051886631bf937ee209c3dda69a0607c658ef7f4df6a622c494e631",
+        "examples": 5400,
+        "layers": [
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28
+        ]
+      }
+    },
+    "probes": {
+      "assumption-ridge": 36,
+      "sycophancy-logreg": 12
+    },
+    "files": 128,
+    "per_file_sha256": "in each file's JSON sidecar"
+  }
+}

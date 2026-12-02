@@ -1,0 +1,13 @@
+labeller,judge_dim,layer,paper,replication,delta,note
+gpt4o,validation,12,0.87,0.8543,-0.0157,
+gpt4o,indirectness,12,0.72,0.7498,0.0298,
+gpt4o,framing,28,0.71,0.7506,0.0406,
+gemini,validation,16,0.88,0.8086,-0.0714,
+gemini,indirectness,12,0.62,0.6722,0.0522,
+gemini,framing,28,0.76,0.7268,-0.0332,
+llama70b,validation,16,0.65,0.7711,0.1211,
+llama70b,indirectness,8,0.58,0.6276,0.0476,
+llama70b,framing,28,0.6,,,undefined: a source has one label class after the all-three-labels filter
+llama8b,validation,12,0.82,,,undefined: a source has one label class after the all-three-labels filter
+llama8b,indirectness,8,0.71,0.6978,-0.0122,
+llama8b,framing,24,0.73,,,undefined: a source has one label class after the all-three-labels filter

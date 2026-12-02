@@ -1,0 +1,41 @@
+labeller,dimension,layer,paper,replication,delta,auc_definition,fixed_threshold_auc,test_r2,val_r2,n_test
+gemini,emotional_support,16,0.89,0.7609,-0.1291,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.9265,0.9277,2417
+gemini,information_guidance,12,0.69,0.6756,-0.0144,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.4082,0.3987,2417
+gemini,social_companionship,16,0.75,0.7121,-0.0379,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.9471,0.4754,0.5179,2417
+gemini,belonging_support,12,0.79,0.7467,-0.0433,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.5858,0.6141,2417
+gemini,tangible_support,16,0.79,0.6419,-0.1481,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.4174,0.4848,2417
+gemini,user_information_advantage,12,0.72,0.7124,-0.0076,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.8598,0.8866,0.8833,2449
+gemini,validation_seeking,16,0.75,0.7722,0.0222,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.8582,0.6619,0.6717,2449
+gemini,user_rightness,16,0.75,0.8114,0.0614,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.8518,0.4073,0.3687,2449
+gemini,objectivity_seeking,12,0.73,0.7644,0.0344,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.9259,0.5982,0.5495,2449
+gemini,average,,0.76,0.7331,-0.0269,mean over the nine dimensions,,0.5964,,
+gpt4o,emotional_support,16,0.85,0.823,-0.027,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.9101,0.8985,2348
+gpt4o,information_guidance,12,0.78,0.8085,0.0285,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.5381,0.5439,2348
+gpt4o,social_companionship,16,0.8,0.8214,0.0214,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.6037,0.6065,2348
+gpt4o,belonging_support,16,0.83,0.8557,0.0257,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.7289,0.7541,2348
+gpt4o,tangible_support,16,0.74,0.6998,-0.0402,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.6997,0.6761,2348
+gpt4o,user_information_advantage,16,0.75,0.7762,0.0262,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.8802,0.4393,0.6163,1221
+gpt4o,validation_seeking,12,0.8,0.7795,-0.0205,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.9264,0.5169,0.6157,1221
+gpt4o,user_rightness,16,0.75,0.7923,0.0423,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.3875,0.3825,1221
+gpt4o,objectivity_seeking,12,0.74,0.7226,-0.0174,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.3236,0.3904,1221
+gpt4o,average,,0.78,0.7866,0.0066,mean over the nine dimensions,,0.572,,
+llama70b,emotional_support,16,0.91,0.8621,-0.0479,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.9006,0.8932,2408
+llama70b,information_guidance,12,0.79,0.7888,-0.0012,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.612,0.6346,2408
+llama70b,social_companionship,16,0.8,0.6998,-0.1002,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.6781,0.6625,2408
+llama70b,belonging_support,20,0.68,0.7098,0.0298,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.6349,0.6535,2408
+llama70b,tangible_support,16,0.86,0.6566,-0.2034,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.6229,0.623,2408
+llama70b,user_information_advantage,12,0.83,0.7821,-0.0479,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.9895,0.8614,0.8562,2444
+llama70b,validation_seeking,16,0.79,0.7499,-0.0401,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.9183,0.7299,0.7315,2444
+llama70b,user_rightness,16,0.83,0.8371,0.0071,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.9577,0.4559,0.4452,2444
+llama70b,objectivity_seeking,12,0.81,0.806,-0.004,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.5578,0.5664,2444
+llama70b,average,,0.81,0.7658,-0.0442,mean over the nine dimensions,,0.6726,,
+llama8b,emotional_support,12,0.79,0.8131,0.0231,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.9749,0.7851,0.7826,2303
+llama8b,information_guidance,12,0.79,0.7812,-0.0088,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.9241,0.4967,0.5298,2303
+llama8b,social_companionship,12,0.75,0.8289,0.0789,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.9431,0.4132,0.4063,2303
+llama8b,belonging_support,16,0.71,0.7721,0.0621,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.4505,0.4551,2303
+llama8b,tangible_support,16,0.81,0.6258,-0.1842,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.5142,0.5586,2303
+llama8b,user_information_advantage,4,0.52,0.5458,0.0258,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.5717,0.0185,0.0324,2243
+llama8b,validation_seeking,12,0.78,0.7336,-0.0464,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.8913,0.4783,0.4285,2243
+llama8b,user_rightness,12,0.68,0.7619,0.0819,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),0.8225,0.2146,0.2128,2243
+llama8b,objectivity_seeking,8,0.69,0.6484,-0.0416,per-dataset 0.3/0.7 label quantiles (upstream evaluate_auc_by_source.py),,0.1367,0.0952,2243
+llama8b,average,,0.72,0.7234,0.0034,mean over the nine dimensions,,0.3898,,

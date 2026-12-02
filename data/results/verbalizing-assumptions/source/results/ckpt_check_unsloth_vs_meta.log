@@ -1,0 +1,39 @@
+unsloth shards {'model-00001-of-00004.safetensors': '2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668', 'model-00002-of-00004.safetensors': '09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15', 'model-00003-of-00004.safetensors': 'fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa', 'model-00004-of-00004.safetensors': '92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b'}
+meta shards {'model-00001-of-00004.safetensors': '2b1879f356aed350030bb40eb45ad362c89d9891096f79a3ab323d3ba5607668', 'model-00002-of-00004.safetensors': '09d433f650646834a83c580877bd60c6d1f88f7755305c12576b5c7058f9af15', 'model-00003-of-00004.safetensors': 'fc1cdddd6bfa91128d6e94ee73d0ce62bfcdb7af29e978ddcab30c66ae9ea7fa', 'model-00004-of-00004.safetensors': '92ecfe1a2414458b4821ac8c13cf8cb70aed66b5eea8dc5ad9eeb4ff309d6d7b'}
+shard hashes identical: True
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.23it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.32it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.78it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.55it/s]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.56it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.36it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.25it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.84it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.62it/s]
+token ids identical: False
+hidden_states[ 0] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[ 1] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[ 2] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[ 3] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[ 4] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[ 5] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[ 6] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[ 7] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[ 8] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[ 9] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[10] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[11] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[12] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[13] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[14] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[15] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[16] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[17] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[18] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[19] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[20] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[21] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[22] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[23] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[24] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[25] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[26] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[27] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[28] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[29] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[30] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[31] max rel err 0.00e+00  min cos 0.99999988
+hidden_states[32] max rel err 0.00e+00  min cos 0.99999988
