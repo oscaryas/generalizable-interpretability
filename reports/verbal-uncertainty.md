@@ -1,5 +1,19 @@
 # Calibrating Verbal Uncertainty As A Linear Feature To Reduce Hallucinations
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://aclanthology.org/2025.emnlp-main.187/) |
+| Code | [facebookresearch/verbal_uncertainty_feature_calibration](https://github.com/facebookresearch/verbal_uncertainty_feature_calibration) |
+| Commit | `c445bb678d9c9217a6a28d10656b789473c839dc` (report) |
+| License | Other (custom) |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/verbal-uncertainty/` (legacy layout) |
+| Data / entry points | See Release Audit |
+| Notes | repository archived on GitHub |
+
+Registry: `data/upstream_repos.csv`.
+
 [Paper](https://aclanthology.org/2025.emnlp-main.187/) · EMNLP 2025 Main, SAC Highlight Award · [Released code](https://github.com/facebookresearch/verbal_uncertainty_feature_calibration)
 
 The paper studies whether a model's verbal uncertainty is represented linearly before it answers. It defines a verbal-uncertainty direction as the normalized difference between the mean residual activations of high- and low-uncertainty answers. It then trains linear regressors on the last question-token hidden states to predict verbal uncertainty and semantic entropy. These signals feed a logistic-regression hallucination detector, while activation steering tests whether the direction is causally useful. The paper reports an average 29.6% relative reduction in confident hallucinations after calibration.

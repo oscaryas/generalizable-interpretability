@@ -22,3 +22,5 @@ arithmetic-error-probing,documentation or unavailable artifact,no GPU run planne
 thought-calibration,documentation or unavailable artifact,no GPU run planned; retain the audit and missing-artifact reason,no,low,recorded
 redeep,documentation or unavailable artifact,no GPU run planned; retain the audit and missing-artifact reason,no,low,recorded
 verbal-uncertainty,completed experiment,Table 2 primary baseline completed with full threshold and row-level metrics,no,low,complete
+llamas-feelings,documentation or unavailable artifact,no mandatory new experiment for the current evidence claim,no,low,recorded
+verbalizing-assumptions,documentation or unavailable artifact,no mandatory new experiment for the current evidence claim,no,low,recorded

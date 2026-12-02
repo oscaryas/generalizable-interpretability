@@ -1,5 +1,18 @@
 # When Truthful Representations Flip Under Deceptive Instructions?
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2507.22149) |
+| Code | [ivyllll/truthful-representation-flip](https://github.com/ivyllll/truthful-representation-flip) |
+| Commit | Not recorded |
+| License | MIT |
+| Activation cache | None in the HF bucket |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 The EMNLP 2025 paper studies whether truth-value representations remain stable
 when an instruction asks a model to answer deceptively. It trains layer-wise
 linear and TTPD probes on the final pre-generation residual-stream state of

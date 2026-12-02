@@ -1,5 +1,18 @@
 # Reading Between The Prompts
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2505.16467) |
+| Code | [Veranep/implicit-personalization-stereotypes](https://github.com/Veranep/implicit-personalization-stereotypes) |
+| Commit | Not recorded |
+| License | none stated |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/implicit-personalization/` (legacy layout) |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 The paper studies whether instruction-tuned LLMs build latent demographic user
 representations from explicit identity statements or stereotypical cues during
 multi-turn conversations. Multiclass linear probes decode age, gender, race,

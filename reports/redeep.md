@@ -1,5 +1,18 @@
 # ReDeEP
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://proceedings.iclr.cc/paper_files/paper/2025/hash/7daf60e805e596c3bd1e843e72ea5560-Abstract-Conference.html) |
+| Code | [Jeryi-Sun/ReDEeP-ICLR](https://github.com/Jeryi-Sun/ReDEeP-ICLR) |
+| Commit | `4d081915b8fb4430fda65c411da61540cc73cc57` (report) |
+| License | none stated |
+| Activation cache | None in the HF bucket |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/file/7daf60e805e596c3bd1e843e72ea5560-Paper-Conference.pdf) · ICLR 2025 · [Released code](https://github.com/Jeryi-Sun/ReDEeP-ICLR)
 
 ReDeEP detects hallucinations in retrieval-augmented generation by separating two internal signals. Its External Context Score measures how copying heads use retrieved evidence. Its Parametric Knowledge Score measures the change introduced by feed-forward layers through LogitLens distributions and Jensen–Shannon divergence. Token- and chunk-level detectors combine selected heads and layers into a hallucination score.

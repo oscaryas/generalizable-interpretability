@@ -1,10 +1,10 @@
 {
   "counts": {
-    "baseline_rows": 259,
-    "baseline_studies": 12,
+    "baseline_rows": 448,
+    "baseline_studies": 14,
     "extension_rows": 68,
     "extension_studies": 10,
-    "studies": 23
+    "studies": 25
   },
   "figures": {
     "figure1_study_accounting.png": {
@@ -35,16 +35,16 @@
   "schema_version": "1.0.0",
   "scripts": {
     "build_paper_artifacts.py": {
-      "sha256": "edd806e561b6c50db4fdb27fea2d7152df1456b255374c52dee60f3771e5c960",
-      "size_bytes": 56536
+      "sha256": "c374825fc70e1870cdd49f1be58bfe5197e19e8e9eeffd8838157318a6fff38c",
+      "size_bytes": 62536
     },
     "plot_paper_artifacts.py": {
-      "sha256": "8882810af1a20aa5e4d7a4cc19a824a3596efe08629b317d1820545ec06eee6c",
-      "size_bytes": 13802
+      "sha256": "2cb2c2d39ff69ab14fc27419cd9e71658ffda98816a4d7b226458187044a3ac7",
+      "size_bytes": 13995
     },
     "verify_paper_artifacts.py": {
-      "sha256": "f3d5e30225a9e579253fb13168159f54fd1df636c9738633b6b48c7d7f315376",
-      "size_bytes": 6502
+      "sha256": "2a87a6e688cdf801907923b1d1dbe8111c284e5871eb3b38b70896fbb0af353a",
+      "size_bytes": 6566
     }
   },
   "status": "verified",
@@ -54,20 +54,20 @@
       "size_bytes": 1975
     },
     "artifact_coverage.csv": {
-      "sha256": "63874dcdb783ef7dabae4e8900326ba2e35443208fc91b554fd07f667dc973e1",
-      "size_bytes": 1260
+      "sha256": "11331adaf0764c6e6894da7a607ecdf5d10ebc60bcbbfde6ada8b8c5d4d6fea4",
+      "size_bytes": 1354
     },
     "artifact_readiness.csv": {
       "sha256": "6ef75a9f90bb88547cbf83d955dac1138f19fe856287ae2dc1dd9c9ca0ee734a",
       "size_bytes": 1004
     },
     "baseline_fidelity.csv": {
-      "sha256": "79477f23652d402fd144ce7eb87f7f302c012eb98b88a06e284d211dd50ccc5e",
-      "size_bytes": 63638
+      "sha256": "f81880216b96134393f29cd676bbc4d741971ff4770e508e2e644b0b793cb9b3",
+      "size_bytes": 134341
     },
     "baseline_fidelity_summary.csv": {
-      "sha256": "924058f4e71bf197d06dc84e14bd3d5541d8e2118b65dac0a3010ed26cd5e062",
-      "size_bytes": 1403
+      "sha256": "77dd573b181d8e3694ff7a99df12e31e0b3833af6f22c3ea28c5f7e784a603c3",
+      "size_bytes": 2187
     },
     "claim_ledger.csv": {
       "sha256": "104af54edf5c654b8c1cd36b9d57e3133673070d653ad7c1ea0faddbd203bed0",
@@ -86,36 +86,36 @@
       "size_bytes": 2764
     },
     "experiment_gaps.csv": {
-      "sha256": "47d96eea4ac65212ce5bea854da0e74d4a6c7789f70f2bcac386cb42a230856d",
-      "size_bytes": 3210
+      "sha256": "c1dd083e9e28c2be6887f45d4dfa4459760793072c2f10051d77e3be04c0a81a",
+      "size_bytes": 3478
     },
     "open_experiment_status.csv": {
       "sha256": "c7996caa90f267a5bd8759e9fe2056ae3a040f6be723276c33c73c5e954811e1",
       "size_bytes": 825
     },
     "reproducibility_audit.csv": {
-      "sha256": "373957fc6dade9f1278ad29000434ae71d8d5a1acf939410cc482787a20b36fa",
-      "size_bytes": 5533
+      "sha256": "652fbd16ef3365de9974fd8922b3bd0dc906003a88c638da4d8d28dc265a57cc",
+      "size_bytes": 6204
     },
     "schema_audit.json": {
-      "sha256": "7312eb04e40cb436970efd1b85843fd2906d3b4f39fe8925fa51504cfe06ddc0",
-      "size_bytes": 1769
+      "sha256": "c9ea5a2414a3e136e8b60d11f337b6f34dcf9e679d649c202c644d58aee3cd2d",
+      "size_bytes": 2022
     },
     "study_inventory.csv": {
-      "sha256": "6670fe3930ae1988e539a5df27be42a667b28a6a9afcfadb2027f69fb50d8566",
-      "size_bytes": 15496
+      "sha256": "b4ae0a67968ed587169f037e4c42906f4e4b9788213324b0e7b13b4b4f317f41",
+      "size_bytes": 17505
     },
     "study_verdicts.csv": {
-      "sha256": "419c9177a74a9cf284506db33c6e0e64482e247ec1c3f3c4c1f10f6d24f99e5a",
-      "size_bytes": 7337
+      "sha256": "38014c4d0f3cff5fb3845f7455adcadb0883241fb1955beea08965405c832d4f",
+      "size_bytes": 8325
     },
     "table_artifact_audits.tex": {
       "sha256": "21e61da738e15525ba0ece1e553f4589d93752e278ca91f3deeeb6debe1c4579",
       "size_bytes": 2551
     },
     "table_empirical_status.tex": {
-      "sha256": "3f380447d7d7a4f82b69d4ddfa3d72d9186a8c5b86612cf76842b3e165dce7b2",
-      "size_bytes": 2266
+      "sha256": "5c6800f6ba758f237a1171fc5ac3e59d4d51648b4e6ffdf0f0e5e276bc638559",
+      "size_bytes": 2663
     },
     "table_evaluation_contracts.tex": {
       "sha256": "58af24dd441aee1b465c15246af5dd914dd56f9d467aa05ca49402d39d26f337",

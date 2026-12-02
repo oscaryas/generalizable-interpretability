@@ -1,5 +1,18 @@
 # Linear Representations Of Political Perspective Emerge In LLMs
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://proceedings.iclr.cc/paper_files/paper/2025/file/1557cc3e1a67f985dbdb162db9963dd0-Paper-Conference.pdf) |
+| Code | [JunsolKim/RepresentationPoliticalLLM](https://github.com/JunsolKim/RepresentationPoliticalLLM) |
+| Commit | `e746dd1e3838ee6966818fef5a9b2d4e107f1656` (bucket replication_metadata.json upstream_commit; data/benchmark.json) |
+| License | none stated |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/political-perspective/` (legacy layout) |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 The paper asks whether American liberal–conservative perspective is encoded as
 a linear direction inside LLM attention heads. It fits ridge regressions from
 the final prompt-token activation of every head to DW-NOMINATE scores for 552

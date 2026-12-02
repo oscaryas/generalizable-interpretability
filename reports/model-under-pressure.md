@@ -1,5 +1,19 @@
 # Detecting High-Stakes Interactions With Activation Probes
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2506.10805) |
+| Code | [arrrlex/models-under-pressure](https://github.com/arrrlex/models-under-pressure) |
+| Commit | Not recorded |
+| Inspected snapshot | `77d5c265c63e755d005768f9314a31d30ca02874`, from vendored clone HEAD (data/vendored_repos.json); not confirmed as the commit run |
+| License | MIT |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/models-under-pressure/` (legacy layout) |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 [Paper](https://arxiv.org/abs/2506.10805)
 
 The study evaluates whether activation probes distinguish high-stakes from low-stakes interactions. The replication recovers the selected Llama-3.3-70B attention-probe result. Extensions recover predictive signals in additional model families, with substantial variation across layers and probe architectures. These experiments assess probes fitted separately to each model.

@@ -1,5 +1,19 @@
 # LLMs Know More Than They Show
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a712d461e57201efe35d429a6f1731c1-Abstract-Conference.html) |
+| Code | [technion-cs-nlp/LLMsKnow](https://github.com/technion-cs-nlp/LLMsKnow) |
+| Commit | `bee3ec5787e72f09ec1603e50e9b64c41fbc6f23` (report; data/benchmark.json) |
+| License | MIT |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/llms-know/` (legacy layout) |
+| Data / entry points | See Release Audit |
+| Notes | 63a8b081... in the report is the Mistral model revision not the code commit |
+
+Registry: `data/upstream_repos.csv`.
+
 [Paper](https://proceedings.iclr.cc/paper_files/paper/2025/file/a712d461e57201efe35d429a6f1731c1-Paper-Conference.pdf) · ICLR 2025 · [Released code](https://github.com/technion-cs-nlp/LLMsKnow)
 
 The paper asks whether a model's hidden states reveal when its own generated answer is wrong. It fits binary logistic-regression probes to token-level MLP activations. The main result is that activations at the exact answer token predict correctness substantially better than activations at the question boundary or response end. Cross-task transfer is weaker: after comparison with output-logit baselines, useful transfer is mainly confined to tasks requiring similar skills.

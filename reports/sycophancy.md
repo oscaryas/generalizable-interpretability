@@ -1,5 +1,18 @@
 # Sycophancy Hides Linearly In The Attention Heads
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2601.16644) |
+| Code | [rifoagenadi/sycophancy](https://github.com/rifoagenadi/sycophancy) |
+| Commit | Not recorded |
+| License | none stated |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/sycophancy/` (legacy layout) |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 The paper localizes correct-to-incorrect sycophancy with linear probes trained
 on MHA-head, MLP, and residual-stream activations. We tested its released
 Llama-3.2-3B-Instruct probe-localization baseline using the paper's optimizer

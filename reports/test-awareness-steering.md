@@ -1,5 +1,18 @@
 # The Hawthorne Effect In Reasoning Models
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://proceedings.neurips.cc/paper_files/paper/2025/hash/cf42f133f355e0e07a8957b508b26a1b-Abstract-Conference.html) |
+| Code | [microsoft/Test_Awareness_Steering](https://github.com/microsoft/Test_Awareness_Steering) |
+| Commit | Not recorded |
+| License | MIT |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/test-awareness-steering/` (legacy layout) |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/cf42f133f355e0e07a8957b508b26a1b-Abstract-Conference.html) · NeurIPS 2025 · [Released code](https://github.com/microsoft/Test_Awareness_Steering)
 
 The paper asks whether reasoning models internally represent that they are being evaluated. It creates paired real and hypothetical harmful requests, generates on-policy reasoning traces, labels explicit evidence of evaluation awareness with an LLM judge, and averages hidden states over the labeled evidence spans. A separate affine softmax probe is trained at every layer. The paper reports best-layer accuracies of 95.4% for QwQ-32B, 95.1% for Qwen3-32B, and 92.7% for DeepSeek-R1-Distill-Qwen-32B, then uses the probe directions for causal steering.

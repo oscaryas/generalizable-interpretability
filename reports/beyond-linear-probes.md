@@ -1,5 +1,18 @@
 # Beyond Linear Probes
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2509.26238) |
+| Code | [james-oldfield/tpc](https://github.com/james-oldfield/tpc) |
+| Commit | `e50d3c4f1bd01c90c08e571c1500d8b4aa62bd13` (report; data/benchmark.json) |
+| License | none stated |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/beyond-linear-probes/` (legacy layout) |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 ICLR 2026 paper proposing Truncated Polynomial Classifiers (TPCs), a probe
 architecture that extends a linear residual-stream probe with progressively
 evaluated higher-order neuron interactions. The headline claim is that a

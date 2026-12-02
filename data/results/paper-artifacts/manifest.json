@@ -6,20 +6,20 @@
       "size_bytes": 1975
     },
     "artifact_coverage.csv": {
-      "sha256": "63874dcdb783ef7dabae4e8900326ba2e35443208fc91b554fd07f667dc973e1",
-      "size_bytes": 1260
+      "sha256": "11331adaf0764c6e6894da7a607ecdf5d10ebc60bcbbfde6ada8b8c5d4d6fea4",
+      "size_bytes": 1354
     },
     "artifact_readiness.csv": {
       "sha256": "6ef75a9f90bb88547cbf83d955dac1138f19fe856287ae2dc1dd9c9ca0ee734a",
       "size_bytes": 1004
     },
     "baseline_fidelity.csv": {
-      "sha256": "79477f23652d402fd144ce7eb87f7f302c012eb98b88a06e284d211dd50ccc5e",
-      "size_bytes": 63638
+      "sha256": "f81880216b96134393f29cd676bbc4d741971ff4770e508e2e644b0b793cb9b3",
+      "size_bytes": 134341
     },
     "baseline_fidelity_summary.csv": {
-      "sha256": "924058f4e71bf197d06dc84e14bd3d5541d8e2118b65dac0a3010ed26cd5e062",
-      "size_bytes": 1403
+      "sha256": "77dd573b181d8e3694ff7a99df12e31e0b3833af6f22c3ea28c5f7e784a603c3",
+      "size_bytes": 2187
     },
     "claim_ledger.csv": {
       "sha256": "104af54edf5c654b8c1cd36b9d57e3133673070d653ad7c1ea0faddbd203bed0",
@@ -38,36 +38,36 @@
       "size_bytes": 2764
     },
     "experiment_gaps.csv": {
-      "sha256": "47d96eea4ac65212ce5bea854da0e74d4a6c7789f70f2bcac386cb42a230856d",
-      "size_bytes": 3210
+      "sha256": "c1dd083e9e28c2be6887f45d4dfa4459760793072c2f10051d77e3be04c0a81a",
+      "size_bytes": 3478
     },
     "open_experiment_status.csv": {
       "sha256": "c7996caa90f267a5bd8759e9fe2056ae3a040f6be723276c33c73c5e954811e1",
       "size_bytes": 825
     },
     "reproducibility_audit.csv": {
-      "sha256": "373957fc6dade9f1278ad29000434ae71d8d5a1acf939410cc482787a20b36fa",
-      "size_bytes": 5533
+      "sha256": "652fbd16ef3365de9974fd8922b3bd0dc906003a88c638da4d8d28dc265a57cc",
+      "size_bytes": 6204
     },
     "schema_audit.json": {
-      "sha256": "7312eb04e40cb436970efd1b85843fd2906d3b4f39fe8925fa51504cfe06ddc0",
-      "size_bytes": 1769
+      "sha256": "c9ea5a2414a3e136e8b60d11f337b6f34dcf9e679d649c202c644d58aee3cd2d",
+      "size_bytes": 2022
     },
     "study_inventory.csv": {
-      "sha256": "6670fe3930ae1988e539a5df27be42a667b28a6a9afcfadb2027f69fb50d8566",
-      "size_bytes": 15496
+      "sha256": "b4ae0a67968ed587169f037e4c42906f4e4b9788213324b0e7b13b4b4f317f41",
+      "size_bytes": 17505
     },
     "study_verdicts.csv": {
-      "sha256": "419c9177a74a9cf284506db33c6e0e64482e247ec1c3f3c4c1f10f6d24f99e5a",
-      "size_bytes": 7337
+      "sha256": "38014c4d0f3cff5fb3845f7455adcadb0883241fb1955beea08965405c832d4f",
+      "size_bytes": 8325
     },
     "table_artifact_audits.tex": {
       "sha256": "21e61da738e15525ba0ece1e553f4589d93752e278ca91f3deeeb6debe1c4579",
       "size_bytes": 2551
     },
     "table_empirical_status.tex": {
-      "sha256": "3f380447d7d7a4f82b69d4ddfa3d72d9186a8c5b86612cf76842b3e165dce7b2",
-      "size_bytes": 2266
+      "sha256": "5c6800f6ba758f237a1171fc5ac3e59d4d51648b4e6ffdf0f0e5e276bc638559",
+      "size_bytes": 2663
     },
     "table_evaluation_contracts.tex": {
       "sha256": "58af24dd441aee1b465c15246af5dd914dd56f9d467aa05ca49402d39d26f337",
@@ -76,32 +76,34 @@
   },
   "schema_version": "1.0.0",
   "source_snapshot": {
-    "confirmatory/protocol.json": "25a54e0b6dc06c755cdbfbd572f3a94402b07d9eeb7e056cd4af0d6cc75b920e",
-    "confirmatory/study_registry.csv": "81ccf3d790f2049a98dfae699b403018845bc3cca45b847ddbf78dd76ddcf53f",
     "data/probe_replication_queue.csv": "7162f99c18c935c7b69354e17df3739368e6c685a2a23073bbfc878b29abe023",
+    "data/protocols/protocol.json": "25a54e0b6dc06c755cdbfbd572f3a94402b07d9eeb7e056cd4af0d6cc75b920e",
+    "data/protocols/study_registry.csv": "81ccf3d790f2049a98dfae699b403018845bc3cca45b847ddbf78dd76ddcf53f",
     "data/results/paper-synthesis/evidence_long.csv": "6794fb90318f45962be4424f0db1f26e1da50b76464dff05c6c36b8bbb91a886",
-    "reports/among-us.md": "c351fa8711f05261de0e6aa45a8df1702a981d64a9a378bf663f02d7bec34df6",
-    "reports/arithmetic-error-probing.md": "67a6db30d0e3dad480917dff5c0ee257dfadcc15ee6b669a51939104a8790196",
-    "reports/beyond-linear-probes.md": "a010e2ae16086d34b852dc29e5ede9c704c5d87b267d4ac9713e8afc86986630",
-    "reports/caught-in-the-act.md": "c03f3255ea6a3032f82bc795428be04c628cdf26687320d7fdffb959ed213fb6",
-    "reports/disentangle-sycophancy.md": "329bab13f5dc1ace8afaaa820c7de946774fe176e7ab53ea163cf8a453a2820d",
-    "reports/icr-probe.md": "48a260c2bb4d3b751cc7be9ff3820aa7568cbaa49791d8f753830cce48920d42",
-    "reports/implicit-personalization.md": "733a9bfde23e081839726e70a355c1556920892d9d3a158d6a68359260be669c",
-    "reports/internal-instruction-following.md": "a7bd17e9a2bc40026e735c67db74d994cfeace04df3bf04003108a1d3cf3d5c9",
-    "reports/layer-navigator.md": "b0f910a2a44d412007ad8f1a8a0fc9fb30281495925613264ce7592a5b133e99",
-    "reports/llms-know.md": "5867cbc9ae0abe3ac076716cd6958207914d50d35d9ad9dc84fc9a8da44adaa6",
-    "reports/lookback-lens.md": "b5bc99e07c7b42f4cd8607c569fbdc98023467712b02a9f73a3ed9e343691472",
-    "reports/model-under-pressure.md": "02d1d1523676ea7750b00434371a388eed865e01837a75147971a8c3771965b5",
-    "reports/neural-chameleons.md": "79ee72364f09eec1b11469ff62ad852ffa61965461b8275a2c78c3720cde0054",
-    "reports/political-perspective.md": "80249960d71636e1a2d850ab276bae88b071df427a037a26bb18fa35b40875fa",
-    "reports/prism.md": "efd783d4877970733820858150b411a713ead5cfcdbb59c9d2972f09952572d1",
-    "reports/propositional-probes.md": "5ac7bceda456196c275badcb6969106c72d8b685621e9e1a3726c666deb9de24",
-    "reports/reasoning-trajectory.md": "2b1379bf779f4990a26e48553a6660f706abc5c45d8dedec49021ab4f64d18e4",
-    "reports/redeep.md": "e291c62c4f2c3be2a15f37785bf9fff8175ae46e212d18ffc3bd331342d3ef52",
-    "reports/sycophancy.md": "0c00a62de845274828c2edbe23d1944639f4918e6f0e89ee63cff7749279bcd5",
-    "reports/test-awareness-steering.md": "6f4bf11d3db7b465c83a6217ffbc6338a3ab160d63b783788ea6b33ae0976488",
-    "reports/thought-calibration.md": "2a0c386b52c6e80dbb33cbefa4f6fd17f7a084f36cf273e645ec640b13b0708d",
-    "reports/truthful-representation-flip.md": "9b9dce7b70a2f13461b37ce575013e2c5e43909b84851c18223d5c5639a4285a",
-    "reports/verbal-uncertainty.md": "01352d40f68351a4ada9f101f202526849aeee8b9fbcf43852a74d2e2071ef3b"
+    "reports/among-us.md": "009cd40a48460fc5ef26a4f43799ab15e23676e41169bad84465ef2a5f31c013",
+    "reports/arithmetic-error-probing.md": "8102a7f9cda460f2dc26330c14b5fddc333fe330d56f192614c1c3d5475d9db5",
+    "reports/beyond-linear-probes.md": "5deac9c657c2957216cc12fe88796575f8851727e2fe5dd63457c10cdf6cb3ce",
+    "reports/caught-in-the-act.md": "c1a17d75855a8d5ac9fbdcf5960c5ea39e125e49d441609b64b5f0db82a7f0bc",
+    "reports/disentangle-sycophancy.md": "ac5a09de0f591649404a6c4399e8fbb4cdcd1b4f08f1ea82b3bbc10f73fa7c18",
+    "reports/icr-probe.md": "58d5b799610daf04fd5d3ca6344992e7cf0fe93217ba789889498709c02c664f",
+    "reports/implicit-personalization.md": "03f16e22afe535121267de2be916f40ae6805b1ec85b9f81fb501e69ff007ab9",
+    "reports/internal-instruction-following.md": "13d81455fd8ea3291e5dbe30d01177da04d59909e8ac03608853f5e1fc908e5f",
+    "reports/layer-navigator.md": "458f0fd133662a552679705e71078d4766854187342940f6bf0fa6718ddaad3e",
+    "reports/llamas-feelings.md": "57e1a1b34abef3dd07901725b995cc81c734e653ffbacb7b4f75ddc60e120eb0",
+    "reports/llms-know.md": "2853bcdfcd28d6259ab393062b9819e99919075388fe173169a999964f786a27",
+    "reports/lookback-lens.md": "7a3eec3fa234d8e4c0eb8856a3a589a9d11443169e6f0346382ad573d36d2d09",
+    "reports/model-under-pressure.md": "7b653ef9a873d6ac91f5753cd5edb181c720bb4f0e0327dad974d5c130778f97",
+    "reports/neural-chameleons.md": "66b2370860dbff7a4c6df57a63e62620b1e72e0586d7c231bc5fac41ead8ebd1",
+    "reports/political-perspective.md": "259514fc11c7a98b88d20fc8af12e1b670569f9ef679f6841393d1c5e2cbb35a",
+    "reports/prism.md": "fffc55094790da8c46214d1f9184061db565ba43fba0b7a994075c74131cfd82",
+    "reports/propositional-probes.md": "c1ee1b5ddbc017913598c7df4846a1c84e6ac00e6d2f1908e3e7d73da4ccc9eb",
+    "reports/reasoning-trajectory.md": "31952e68e79793945f2911e2995a37f93ed89ee8aad9d62e65bc4f73ca025e25",
+    "reports/redeep.md": "d05ddf1ff16ac57428aaa7023748881cad3802f73634486e9a52681bf30a9a80",
+    "reports/sycophancy.md": "fcadd103405363bcaca86ab4a4d0584ef166161d4d47e77ec5d066e1186b990b",
+    "reports/test-awareness-steering.md": "fd2adfa537d4a2c6e44df32248da2888fb550d4641627e908a546caa791769a5",
+    "reports/thought-calibration.md": "efe72ff96d78ac3d99123981df63e39c95b2a96ef78d6a2ab31c42987cc1726d",
+    "reports/truthful-representation-flip.md": "dcafaa944f11c64172ffc6f27a209ca77f934d0d8064106321241c39289764d8",
+    "reports/verbal-uncertainty.md": "4fe2b4fe20a8c0419588297b07deb21c807f71ee75058ba1f01912c3fe984986",
+    "reports/verbalizing-assumptions.md": "7763d558a41551b45dfe668b7322062392de20c19dfc859e33116c73079ab11b"
   }
 }

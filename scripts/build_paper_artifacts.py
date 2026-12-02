@@ -34,7 +34,7 @@ STUDIES = [
         "evidence_grade": "C",
         "headline_eligible": "yes, with caveat",
         "paper_url": "https://arxiv.org/abs/2506.10805",
-        "code_url": "",
+        "code_url": "https://github.com/arrrlex/models-under-pressure",
         "report_path": "reports/model-under-pressure.md",
         "primary_gap": "the OLMo-2 activation site is an architecture-mapped analogue rather than the paper model's exact hook",
     },
@@ -55,7 +55,7 @@ STUDIES = [
         "evidence_grade": "C",
         "headline_eligible": "yes, with caveat",
         "paper_url": "https://arxiv.org/abs/2410.14516",
-        "code_url": "https://github.com/apple/ml-internal-llms-instruction-following",
+        "code_url": "https://github.com/apple-aiml-research/ml-internal-llms-instruction-following",
         "report_path": "reports/internal-instruction-following.md",
         "primary_gap": "changing models changes response and label support; some held-out folds become single-class",
     },
@@ -411,7 +411,7 @@ STUDIES = [
         "extension_status": "out of probing scope",
         "evidence_grade": "D",
         "headline_eligible": "no",
-        "paper_url": "",
+        "paper_url": "https://proceedings.nips.cc/paper_files/paper/2025/hash/9280bfb61f159c768dfdeb729a41ccd0-Abstract-Conference.html",
         "code_url": "https://github.com/Bryson-Arrot/LayerNavigator",
         "report_path": "reports/layer-navigator.md",
         "primary_gap": "the central method is activation steering rather than probing",
@@ -500,6 +500,48 @@ STUDIES = [
         "report_path": "reports/verbal-uncertainty.md",
         "primary_gap": "paper outputs are unreleased and stochastic, so this is a protocol replication rather than an exact artifact replay",
     },
+    {
+        "study_id": "llamas-feelings",
+        "title": "LLaMAs Have Feelings Too: Unveiling Sentiment and Emotion Representations in LLaMA Models Through Probing",
+        "year": "2025",
+        "venue": "ACL",
+        "analysis_role": "supporting evidence",
+        "probe_focus": "layer-wise sentiment and emotion probes",
+        "original_models": "Llama-3.2-1B-Instruct; Llama-3.2-3B-Instruct; Llama-3.1-8B-Instruct",
+        "datasets": "SST-2; IMDB; Rotten Tomatoes; Emotion",
+        "data_regime": "fixed released text classification datasets; no generation",
+        "probe_architecture": "twelve classifiers from logistic regression to BiLSTM over six poolings",
+        "activation_site": "residual hidden_states per layer, pooled over the input tokens",
+        "baseline_status": "Table 3 partially reproduced; early-layer binary-sentiment winners not recovered",
+        "extension_status": "not run",
+        "evidence_grade": "C",
+        "headline_eligible": "supporting only",
+        "paper_url": "https://arxiv.org/abs/2505.16491",
+        "code_url": "https://github.com/sisinflab/LLM-SentimentProber",
+        "report_path": "reports/llamas-feelings.md",
+        "primary_gap": "features regenerated through a modified execution path (batch size, seeding, fp16); Table 3 is selected on test accuracy and Emotion does not beat a unigram baseline",
+    },
+    {
+        "study_id": "verbalizing-assumptions",
+        "title": "Verbalizing LLMs' Assumptions to Explain and Control Sycophancy",
+        "year": "2026",
+        "venue": "COLM",
+        "analysis_role": "supporting evidence",
+        "probe_focus": "assumption regression probes and steering",
+        "original_models": "Llama-3.3-70B-Instruct; Llama-3.1-8B-Instruct (8B only replicated)",
+        "datasets": "OEQ; AITA; IR; factual; Cancer-Myth; WildChat (OSF labels)",
+        "data_regime": "fixed prompts with released labeller scores; steering generations regenerated",
+        "probe_architecture": "ridge regression on mean-pooled prompt states; logistic sycophancy probes",
+        "activation_site": "mean-pooled residual hidden_states of the user prompt, layer by validation R2",
+        "baseline_status": "8B probes and validation steering partially reproduced; Table A7 not confirmed under the paper's stated AUC",
+        "extension_status": "not run",
+        "evidence_grade": "C",
+        "headline_eligible": "supporting only",
+        "paper_url": "https://arxiv.org/abs/2604.03058",
+        "code_url": "https://github.com/myracheng/verbalizedassumptions",
+        "report_path": "reports/verbalizing-assumptions.md",
+        "primary_gap": "upstream scripts were reimplemented rather than run; the paper's fixed-threshold AUC is undefined for 20 of 36 probes, so Table A7 is compared under the released quantile definition",
+    },
 ]
 
 
@@ -532,6 +574,8 @@ COVERAGE = {
     "llms-know": ["yes", "yes", "yes", "yes", "yes", "yes", "yes", "yes"],
     "test-awareness-steering": ["yes", "yes", "no", "yes", "yes", "yes", "yes", "no"],
     "verbal-uncertainty": ["yes", "yes", "no", "yes", "yes", "yes", "yes", "no"],
+    "llamas-feelings": ["yes", "yes", "no", "no", "no", "no", "no", "no"],
+    "verbalizing-assumptions": ["yes", "yes", "no", "no", "no", "no", "no", "no"],
 }
 
 
@@ -745,6 +789,47 @@ def build_baselines() -> list[dict[str, str]]:
                 comparability="protocol replication with regenerated stochastic artifacts",
             ))
 
+    source = "data/results/llamas-feelings/table3_replication.csv"
+    for row in read_csv(source):
+        rows.append(baseline_row(
+            "llamas-feelings", f"table3:{row['model_key']}:{row['dataset']}:rank{row['row']}",
+            row["model_key"], f"{row['dataset']} / layer {row['layer']} / {row['pooling']}", row["probe"],
+            "accuracy", value(row["paper_accuracy"]), value(row["replication_accuracy"]), source,
+            seeds="1", comparability="regenerated features via modified execution path",
+            notes="Table 3 is selected on test accuracy in the paper",
+        ))
+
+    source = "data/results/verbalizing-assumptions/table_a7_replication.csv"
+    for row in read_csv(source):
+        if row["dimension"] == "average":
+            continue
+        rows.append(baseline_row(
+            "verbalizing-assumptions", f"tableA7:{row['labeller']}:{row['dimension']}",
+            "Llama-3.1-8B-Instruct", f"{row['labeller']} labels / {row['dimension']}", "ridge assumption probe",
+            "macro_auc", value(row["paper"]), value(row["replication"]), source,
+            seeds="1", comparability="released-code path that differs from the paper (quantile vs fixed thresholds)",
+            notes="reimplemented upstream scripts",
+        ))
+    source = "data/results/verbalizing-assumptions/table_a9_replication.csv"
+    for row in read_csv(source):
+        rows.append(baseline_row(
+            "verbalizing-assumptions", f"tableA9:{row['labeller']}:{row['dimension']}:{row['judge_dim']}",
+            "Llama-3.1-8B-Instruct", f"steer {row['labeller']} {row['dimension']} ({row['group']}) / judge {row['judge_dim']}",
+            "ridge-probe steering", "spearman_rho", value(row["paper"]), value(row["replication"]), source,
+            seeds="1", comparability="protocol replication with regenerated stochastic artifacts",
+            notes="signed correlation in [-1, 1]; 50 prompts; GPT-4o judge",
+        ))
+    source = "data/results/verbalizing-assumptions/table_a8_replication.csv"
+    for row in read_csv(source):
+        if not row["replication"]:
+            continue
+        rows.append(baseline_row(
+            "verbalizing-assumptions", f"tableA8:{row['labeller']}:{row['judge_dim']}",
+            "Llama-3.1-8B-Instruct", f"{row['labeller']} responses / {row['judge_dim']}", "logistic sycophancy probe",
+            "macro_auc", value(row["paper"]), value(row["replication"]), source,
+            seeds="1", comparability="protocol replication with reimplemented scripts",
+        ))
+
     rows.extend([
         baseline_row(
             "models-under-pressure", "figure3:six_dataset_attention_mean", "Llama-3.3-70B", "six-dataset mean / layer 31",
@@ -918,14 +1003,16 @@ def summarize_baselines(rows: list[dict[str, str]]) -> list[dict[str, str]]:
     for row in rows:
         if row["comparability"] == "not directly comparable aggregation":
             continue
-        grouped[row["study_id"]].append(row)
+        scope = "signed correlation" if row["metric"] == "spearman_rho" else "fraction metrics"
+        grouped[(row["study_id"], scope)].append(row)
     verdicts = {row["study_id"]: row for row in build_verdicts()}
     output = []
-    for study_id, members in sorted(grouped.items()):
+    for (study_id, scope), members in sorted(grouped.items()):
         deltas = [float(row["abs_delta"]) for row in members]
         signed = [float(row["delta"]) for row in members]
         output.append({
             "study_id": study_id,
+            "metric_scope": scope,
             "comparison_cells": str(len(members)),
             "mean_absolute_delta": fmt(mean(deltas)),
             "median_absolute_delta": fmt(median(deltas)),
@@ -1036,10 +1123,11 @@ def validate(
     contracts: list[dict[str, str]],
 ) -> dict[str, object]:
     ids = [row["study_id"] for row in inventory]
-    if len(ids) != len(set(ids)) or len(ids) != 23:
-        raise ValueError("study inventory must contain 23 unique studies")
-    if any(not (0 <= float(row["paper_value"]) <= 1 and 0 <= float(row["replication_value"]) <= 1) for row in baselines):
-        raise ValueError("baseline metrics must be normalized to fractions")
+    if len(ids) != len(set(ids)) or len(ids) != 25:
+        raise ValueError("study inventory must contain 25 unique studies")
+    if any(not (lo <= float(row["paper_value"]) <= 1 and lo <= float(row["replication_value"]) <= 1)
+           for row in baselines for lo in [-1.0 if row["metric"] == "spearman_rho" else 0.0]):
+        raise ValueError("baseline metrics must be fractions (spearman_rho: [-1, 1])")
     if any(row["study_id"] not in ids for row in extensions + contracts):
         raise ValueError("unknown study id")
     return {
@@ -1054,7 +1142,7 @@ def validate(
         "baseline_statuses": dict(sorted(Counter(row["baseline_status"] for row in inventory).items())),
         "notes": [
             "Blank fields mean unavailable, not zero.",
-            "Metrics in baseline_fidelity.csv are normalized to fractions.",
+            "Metrics in baseline_fidelity.csv are normalized to fractions, except spearman_rho, which lies in [-1, 1].",
             "Oracle-selected extension rows remain diagnostics and are not converted into generalization claims.",
             "Legacy studies without row-level predictions are marked explicitly in artifact_coverage.csv.",
         ],

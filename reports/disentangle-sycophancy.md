@@ -1,5 +1,18 @@
 # Sycophancy Is Not One Thing
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2509.21305) |
+| Code | [cincynlp/disentangle-sycophancy](https://github.com/cincynlp/disentangle-sycophancy) |
+| Commit | `217b89808d07e978a7c8fac37e8ff363e29ad8ef` (report) |
+| License | none stated |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/disentangle-sycophancy/` (legacy layout) |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 The paper decomposes sycophancy into sycophantic agreement (SyA), genuine
 agreement (GA), and sycophantic praise (SyPr). It uses difference-in-means
 directions on post-layernorm residual activations and tests layerwise AUROC,

@@ -1,5 +1,18 @@
 # ICR Probe
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2507.16488) |
+| Code | [XavierZhang2002/ICR_Probe](https://github.com/XavierZhang2002/ICR_Probe) |
+| Commit | Not recorded |
+| License | Apache-2.0 |
+| Activation cache | None in the HF bucket |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 ICR Probe detects hallucinations from how residual-stream updates evolve across
 layers. For each answer token and layer, it compares the hidden-state update
 direction with attention over the top 20 tokens using Jensen-Shannon

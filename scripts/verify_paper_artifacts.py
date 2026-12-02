@@ -83,9 +83,9 @@ def check_tables() -> dict[str, int]:
     baselines = csv_rows("baseline_fidelity.csv")
     extensions = csv_rows("cross_model_extensions.csv")
     contracts = csv_rows("evaluation_contracts.csv")
-    if len(inventory) != 23 or len({row["study_id"] for row in inventory}) != 23:
+    if len(inventory) != 25 or len({row["study_id"] for row in inventory}) != 25:
         raise ValueError("invalid inventory")
-    if len(baselines) != 259 or len({row["study_id"] for row in baselines}) != 12:
+    if len(baselines) != 448 or len({row["study_id"] for row in baselines}) != 14:
         raise ValueError("invalid baseline table")
     if len(extensions) != 68 or len({row["study_id"] for row in extensions}) != 10:
         raise ValueError("invalid extension table")
@@ -94,7 +94,8 @@ def check_tables() -> dict[str, int]:
     for row in baselines:
         paper = float(row["paper_value"])
         replication = float(row["replication_value"])
-        if not 0 <= paper <= 1 or not 0 <= replication <= 1:
+        lo = -1.0 if row["metric"] == "spearman_rho" else 0.0
+        if not lo <= paper <= 1 or not lo <= replication <= 1:
             raise ValueError(f"metric outside fraction scale: {row['claim_id']}")
         if abs((replication - paper) - float(row["delta"])) > 1e-8:
             raise ValueError(f"delta mismatch: {row['claim_id']}")

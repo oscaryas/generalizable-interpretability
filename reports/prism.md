@@ -1,5 +1,18 @@
 # PRISM Replication Report
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2411.04847) |
+| Code | [fujie-math/PRISM](https://github.com/fujie-math/PRISM) |
+| Commit | `b0953654e3181cc3e4a158f0c4313b85c000d290` (report (short SHA); data/benchmark.json) |
+| License | none stated |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/prism/` (legacy layout) |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 PRISM studies whether explicitly asking an LLM to assess a statement’s truth
 makes its internal truth signal easier to detect across domains. Its main claim
 is that prompt-guided states substantially improve the cross-domain accuracy of

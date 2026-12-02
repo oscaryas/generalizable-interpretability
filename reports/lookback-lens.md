@@ -1,5 +1,19 @@
 # Lookback Lens
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://aclanthology.org/2024.emnlp-main.84/) |
+| Code | [voidism/Lookback-Lens](https://github.com/voidism/Lookback-Lens) |
+| Commit | Not recorded |
+| Inspected snapshot | `e0a1fa3a898fbf6512af7be5567dea8ffe7a6620`, from data/benchmark.json task pin; not confirmed as the commit run |
+| License | none stated |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/lookback-lens/` (legacy layout) |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 The paper trains a logistic-regression probe to detect contextual
 hallucinations from attention maps. For every generated span, it averages each
 head's ratio of attention to the input context versus prior generated tokens,

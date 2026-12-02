@@ -1,5 +1,19 @@
 # Neural Chameleons Replication
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2512.11949) |
+| Code | [mgm52/neural-chameleons](https://github.com/mgm52/neural-chameleons) |
+| Commit | Not recorded |
+| Inspected snapshot | `04552285b7c11aae9e117d75af22c5c681e617f9`, from vendored clone HEAD (data/vendored_repos.json); not confirmed as the commit run |
+| License | MIT |
+| Activation cache | None in the HF bucket |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 **Paper:** [Neural Chameleons: Language Models Can Learn to Hide Their Thoughts from Activation Monitors](https://arxiv.org/abs/2512.11949)
 **Code:** [Official repository](https://github.com/mgm52/neural-chameleons)
 **Status:** Released demonstration verified. The independent paper-level

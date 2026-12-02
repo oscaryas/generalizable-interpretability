@@ -1,5 +1,18 @@
 # Probing For Arithmetic Errors In Language Models
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://aclanthology.org/2025.emnlp-main.411/) |
+| Code | [yuchen9-5un/arithmetic-error-probing](https://github.com/yuchen9-5un/arithmetic-error-probing) |
+| Commit | Not recorded |
+| License | none stated |
+| Activation cache | None in the HF bucket |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 [Paper](https://arxiv.org/abs/2507.12379) · EMNLP 2025 · [Released code](https://github.com/yuchen9-5un/arithmetic-error-probing)
 
 The paper probes Gemma-2-2B-IT residual-stream activations at the equals-sign token while it performs three-digit addition. Circular, ridge, multiclass logistic, and one-hidden-layer MLP probes decode the model's predicted hundreds digit and the correct digit across all 26 layers. Five lightweight error detectors then compare or jointly model those signals. Figure 3 reports over 90% error-detection accuracy in late layers, while Figure 5 reports approximately 85% transfer from direct arithmetic to structured addition-only GSM8K reasoning.

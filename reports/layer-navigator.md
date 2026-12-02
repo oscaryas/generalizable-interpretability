@@ -1,5 +1,18 @@
 # LayerNavigator Replication Report
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://proceedings.nips.cc/paper_files/paper/2025/hash/9280bfb61f159c768dfdeb729a41ccd0-Abstract-Conference.html) |
+| Code | [Bryson-Arrot/LayerNavigator](https://github.com/Bryson-Arrot/LayerNavigator) |
+| Commit | `09e96c725cb87d15c5a179568099175585ac3283` (report (short SHA); data/vendored_repos.json) |
+| License | none stated |
+| Activation cache | None in the HF bucket |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 [Released code](https://github.com/Bryson-Arrot/LayerNavigator), inspected at revision `09e96c72`.
 
 LayerNavigator selects intervention layers using a score that combines discriminability of positive and negative activation clusters with consistency of contrastive activation differences. It then applies steering vectors at the highest-scoring layers. The score reuses activations collected during steering-vector extraction.

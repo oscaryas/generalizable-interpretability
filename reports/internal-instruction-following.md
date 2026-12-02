@@ -1,5 +1,19 @@
 # Do LLMs “Know” Internally When They Follow Instructions?
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2410.14516) |
+| Code | [apple-aiml-research/ml-internal-llms-instruction-following](https://github.com/apple-aiml-research/ml-internal-llms-instruction-following) |
+| Commit | `7ed7558ecda069ebaa70ea1f39565c07a11ed43f` (bucket run.json apple_commit; report (short SHA)) |
+| License | Other (custom) |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/internal-instruction-following/` (legacy layout) |
+| Data / entry points | See Release Audit |
+| Notes | repo moved from apple/ml-internal-llms-instruction-following (old URL redirects) |
+
+Registry: `data/upstream_repos.csv`.
+
 [Paper](https://arxiv.org/abs/2410.14516) · ICLR 2025 · [Released code](https://github.com/apple/ml-internal-llms-instruction-following)
 
 This ICLR 2025 paper tests whether an instruction-tuned model's hidden state

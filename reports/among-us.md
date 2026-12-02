@@ -1,5 +1,19 @@
 # Among Us Probe Replication
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2504.04072) |
+| Code | [7vik/AmongUs](https://github.com/7vik/AmongUs) |
+| Commit | Not recorded |
+| Inspected snapshot | `e4ea002a3617b7d78362e053ab58d37a07abe214`, from vendored clone HEAD (data/vendored_repos.json); not confirmed as the commit run |
+| License | CC0-1.0 |
+| Activation cache | None in the HF bucket |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 **Paper** | [Among Us: A Sandbox for Measuring and Detecting Agentic Deception](https://arxiv.org/abs/2504.04072)
 **Code** | [Official repository](https://github.com/7vik/AmongUs)
 **Scope** | Phi-4 linear-probe baseline plus cross-model and layer extensions.

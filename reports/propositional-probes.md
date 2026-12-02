@@ -1,5 +1,18 @@
 # Monitoring Latent World States With Propositional Probes
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://arxiv.org/abs/2406.19501) |
+| Code | [jiahai-feng/prop-probes-iclr](https://github.com/jiahai-feng/prop-probes-iclr) |
+| Commit | Not recorded |
+| License | MIT |
+| Activation cache | None in the HF bucket |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 The paper introduces compositional probes that decode propositions from
 Tulu-2-13B activations. Layer-20 domain probes identify names, countries,
 occupations, and foods; a Hessian-derived binding subspace at layer 15 binds

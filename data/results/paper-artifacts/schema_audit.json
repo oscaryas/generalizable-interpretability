@@ -1,8 +1,10 @@
 {
-  "baseline_comparison_rows": 259,
+  "baseline_comparison_rows": 448,
   "baseline_statuses": {
+    "8B probes and validation steering partially reproduced; Table A7 not confirmed under the paper's stated AUC": 1,
     "Qwen3 selected-model baseline reproduced": 1,
     "Table 2 primary baseline regenerated with mixed fidelity": 1,
+    "Table 3 partially reproduced; early-layer binary-sentiment winners not recovered": 1,
     "blocked by missing evaluation texts": 1,
     "blocked by missing outputs and labels": 1,
     "blocked by paper-code and artifact gaps": 1,
@@ -22,14 +24,14 @@
     "setup only; release unverified": 1,
     "successful": 3
   },
-  "baseline_studies": 12,
+  "baseline_studies": 14,
   "evaluation_contract_rows": 12,
   "extension_rows": 68,
   "extension_studies": 10,
-  "inventory_rows": 23,
+  "inventory_rows": 25,
   "notes": [
     "Blank fields mean unavailable, not zero.",
-    "Metrics in baseline_fidelity.csv are normalized to fractions.",
+    "Metrics in baseline_fidelity.csv are normalized to fractions, except spearman_rho, which lies in [-1, 1].",
     "Oracle-selected extension rows remain diagnostics and are not converted into generalization claims.",
     "Legacy studies without row-level predictions are marked explicitly in artifact_coverage.csv."
   ],
@@ -40,7 +42,7 @@
     "positive control": 3,
     "post-freeze positive control": 1,
     "primary anchor": 3,
-    "supporting evidence": 3
+    "supporting evidence": 5
   },
   "schema_version": "1.0.0"
 }

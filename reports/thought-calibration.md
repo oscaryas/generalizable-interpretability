@@ -1,5 +1,18 @@
 # Thought Calibration
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://aclanthology.org/2025.emnlp-main.722/) |
+| Code | [rmwu/thought-calibration](https://github.com/rmwu/thought-calibration) |
+| Commit | `bba28b7c76b8e331f3a74cc1cc28cf28ec052441` (report) |
+| License | MIT |
+| Activation cache | None in the HF bucket |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 [Paper](https://aclanthology.org/2025.emnlp-main.722/) · EMNLP 2025 Main · [Released code](https://github.com/rmwu/thought-calibration)
 
 The paper uses lightweight probes to decide when a reasoning model can stop generating tokens. It averages the final-layer hidden states within each reasoning step and trains PCA-reduced logistic regressions for four signals: correctness, answer consistency, whether a step attempts a final answer, and whether it adds new information. Learn-then-Test calibration turns the probe scores into stopping thresholds. The reported method preserves accuracy while reducing thinking tokens by up to 60% on held-out s1K-1.1 and up to 20% on AIME 24, GPQA Diamond, and MATH-500.

@@ -1,5 +1,18 @@
 # LLM Reasoning As Trajectories
 
+## Sources
+
+| Field | Value |
+| :--- | :--- |
+| Paper | [link](https://aclanthology.org/2026.acl-long.1237/) |
+| Code | [slhleosun/reasoning-trajectory](https://github.com/slhleosun/reasoning-trajectory) |
+| Commit | `258d1d761bf596c42f0695a6320d8da59d17f99f` (report; bucket run_metadata.json source_commit) |
+| License | none stated |
+| Activation cache | `hf://buckets/JinesisAutoInterp/generalizable-interpretability/reasoning-trajectory/` (legacy layout) |
+| Data / entry points | See Release Audit |
+
+Registry: `data/upstream_repos.csv`.
+
 [Paper](https://aclanthology.org/2026.acl-long.1237/) · ACL 2026 Main ·
 [Released code](https://github.com/slhleosun/reasoning-trajectory)
 

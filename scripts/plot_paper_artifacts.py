@@ -129,11 +129,13 @@ def short_name(study_id: str) -> str:
         "implicit-personalization": "Implicit Personalization",
         "llms-know": "LLMs Know",
         "test-awareness-steering": "Test Awareness",
+        "llamas-feelings": "LLaMAs Feelings",
+        "verbalizing-assumptions": "Verbalized Assumptions",
     }[study_id]
 
 
 def plot_baseline_fidelity() -> None:
-    rows = read("baseline_fidelity_summary.csv")
+    rows = [row for row in read("baseline_fidelity_summary.csv") if row.get("metric_scope", "fraction metrics") == "fraction metrics"]
     failed_ids = {"among-us", "sycophancy"}
     failed = [row for row in rows if row["study_id"] in failed_ids]
     recovered = [row for row in rows if row["study_id"] not in failed_ids]

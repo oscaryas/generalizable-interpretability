@@ -22,3 +22,5 @@ arithmetic-error-probing,no,no,no,no,no,no,no,no
 thought-calibration,no,no,no,no,no,no,no,no
 redeep,no,no,no,no,no,no,no,no
 verbal-uncertainty,yes,yes,no,yes,yes,yes,yes,no
+llamas-feelings,yes,yes,no,no,no,no,no,no
+verbalizing-assumptions,yes,yes,no,no,no,no,no,no
