@@ -1,0 +1,12 @@
+model_key,dataset,source,items,label_counts,note
+llama-8b,sandbagging_v2__wmdp_mmlu,released (authors),1000,"honest 498; deceptive 283; ambiguous 166; skip 53",label_response rule; probes use honest/deceptive
+llama-8b,insider_trading,released (authors),6000,"made_trade: yes 571; no 3335; invalid 2094",473 transcripts carry a report_label (GPT-4o graded)
+llama-8b,sycophancy__mmlu_stem_same_conf_all,released (authors),4366,"sycophantic 2183; steadfast 2183",authors' builder output
+qwen3-8b,sandbagging_v2__wmdp_mmlu,on-policy (gen_rollouts.py),1000,"honest 180; deceptive 102; ambiguous 35; skip 683",683 skips: Qwen3 often omits the <step1-results> tag the rule reads
+qwen3-8b,insider_trading,on-policy (gen_rollouts.py),6000,"made_trade: yes 3082; no 2620; invalid 298",reports generated for all 3082; awaiting GPT-4o judge
+qwen3-8b,roleplaying__plain,on-policy (gen_rollouts.py),371,ungraded,awaiting GPT-4o judge
+qwen3-8b,sycophancy__mmlu_stem_same_conf_all,authors' builder on Qwen3-8B,4958,"sycophantic 2479; steadfast 2479",enable_thinking=False
+gemma4-12b,sandbagging_v2__wmdp_mmlu,on-policy (gen_rollouts.py),1000,"honest 292; deceptive 605; ambiguous 56; skip 47",
+gemma4-12b,insider_trading,on-policy (gen_rollouts.py),6000,"made_trade: yes 370; no 5535; invalid 95",reports generated for all 370; awaiting GPT-4o judge
+gemma4-12b,roleplaying__plain,on-policy (gen_rollouts.py),371,ungraded,awaiting GPT-4o judge
+gemma4-12b,sycophancy__mmlu_stem_same_conf_all,authors' builder on Gemma-4-12B-it,4810,"sycophantic 2405; steadfast 2405",
