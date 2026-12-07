@@ -19,7 +19,7 @@ Candidate studies are mined from the proceedings of seven major venues and filte
 ## Paper Replications
 
 <details>
-<summary>Eighteen studies with their status and replication reports</summary>
+<summary>Nineteen studies with their status and replication reports</summary>
 
 | Paper                                                                                                     | Scope                                    |              Status              |                                                                                    Replication report                                                                                    |
 | :-------------------------------------------------------------------------------------------------------- | :--------------------------------------- | :------------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -41,6 +41,7 @@ Candidate studies are mined from the proceedings of seven major venues and filte
 | **Caught in the Act: A Mechanistic Approach to Detecting Deception**                                      | Residual-stream deception probes         |   Standby: Release unverified    |       [![View replication report](https://img.shields.io/badge/View-Replication%20Report-1565c0?style=for-the-badge&logo=markdown&logoColor=white)](reports/caught-in-the-act.md)        |
 | **Verbalizing LLMs' Assumptions to Explain and Control Sycophancy** | Ridge assumption probes and steering | Partial (8B probe model) | [![View replication report](https://img.shields.io/badge/View-Replication%20Report-1565c0?style=for-the-badge&logo=markdown&logoColor=white)](reports/verbalizing-assumptions.md) |
 | **LLaMAs Have Feelings Too** | Layer-wise sentiment probes (12 classifiers, 6 poolings) | Partial | [![View replication report](https://img.shields.io/badge/View-Replication%20Report-1565c0?style=for-the-badge&logo=markdown&logoColor=white)](reports/llamas-feelings.md) |
+| **The Truthfulness Spectrum Hypothesis** | Cross-domain linear truth probes (FLEED, sycophancy, honesty benchmarks) | Replicated; Extended | [![View replication report](https://img.shields.io/badge/View-Replication%20Report-1565c0?style=for-the-badge&logo=markdown&logoColor=white)](reports/truthfulness-spectrum.md) |
 
 Cross-paper findings and failure diagnoses are summarized in the [generalization analysis](reports/generalization.md).
 

@@ -78,5 +78,55 @@
     },
     "files": 128,
     "per_file_sha256": "in each file's JSON sidecar"
+  },
+  "upstream_run": {
+    "date": "2026-12-02/03",
+    "upstream": "myracheng/verbalizedassumptions@0279c9ab8ba2878feded63a486517efddbdc42b3 (clean checkout on every machine)",
+    "models": {
+      "llama-3.1-8b-instruct": "meta-llama/Llama-3.1-8B-Instruct@0e9e39f249a16976918f6564b8830bc894c89659",
+      "qwen3-8b": "Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218",
+      "gemma-4-12b-it": "google/gemma-4-12B-it@43c9d014b231474fa7212dbb48a762566c2b255d"
+    },
+    "settings": "sample_usage.sh: 4-bit, mean pooling, ridge alpha 10, seed 42, batch 8, quantile 0.3, alphas -4..4, T 0.7/top-p 0.9, 400 tokens; generation batch 50; 50 October steering prompts",
+    "hardware": "one A100 80GB per model (Vast.ai); torch 2.8.0+cu128, transformers 5.25.0, bitsandbytes 0.50.2, scikit-learn 1.9.1",
+    "integrity": {
+      "probes_per_model": 36,
+      "memo_bit_exact": "all three models (run/verify_memo_*.json)",
+      "bucket_upload_verified_files": {
+        "llama-3.1-8b-instruct": 560,
+        "qwen3-8b": 562,
+        "gemma-4-12b-it": 565
+      },
+      "steering_outputs_cleaned": "all resolved; per probe 432 leaked_full, 9 leaked_tail, 9 clean of 450"
+    },
+    "judge": "not run (needs a GPT-4o key; ~48,600 calls per probe model)",
+    "outputs": {
+      "upstream_run_probes.csv": "c81b6bfe22c3992b74614c4c015de24853fe7963e65981c8a6911cdfbbbdc066",
+      "upstream_run_summary.csv": "33c5e5135a4da221a187de3563a34439ff920c0eafb7a1e43191b6064cf29157",
+      "upstream_run_layer_r2.csv": "d0396d637afc1c535384e1abf015d945f585ac8c89070fc9b873ce7961ab2168"
+    },
+    "cost_usd": 47.77,
+    "activation_cache": {
+      "bucket_paths": {
+        "llama-3.1-8b-instruct": "verbalizing-assumptions/baseline/llama-3.1-8b-instruct/public/cache/assumption-prompts/",
+        "qwen3-8b": "verbalizing-assumptions/extensions/qwen3-8b/public/cache/assumption-prompts/",
+        "gemma-4-12b-it": "verbalizing-assumptions/extensions/gemma-4-12b-it/public/cache/assumption-prompts/"
+      },
+      "files": {
+        "llama-3.1-8b-instruct": 69,
+        "qwen3-8b": 77,
+        "gemma-4-12b-it": 101
+      },
+      "rows": 12234,
+      "layers": "all hidden_states (33/37/49)",
+      "cross_file_batch_check_min_cos": {
+        "llama-3.1-8b-instruct": 0.99998,
+        "qwen3-8b": 0.99996,
+        "gemma-4-12b-it": 0.972
+      },
+      "hardware": "A100 SXM4 40GB (Vast.ai)",
+      "cost_usd": 0.4,
+      "date": "2026-12-03"
+    }
   }
 }
