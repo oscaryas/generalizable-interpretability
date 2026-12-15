@@ -27,5 +27,4 @@ __pycache__/
 *.inspect.ndjson
 scripts
 skills
-/replications/
 /logs/

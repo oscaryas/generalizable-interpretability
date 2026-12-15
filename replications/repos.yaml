@@ -1,0 +1,10 @@
+# Authors' code for each replication, and the commit at which it was cloned.
+truthfulness-spectrum:
+  url: https://github.com/zfying/truth_spec
+  commit: b95fdc1c5a1670f3c6c013140f1b76467d80cbf4
+verbalizing-assumptions:
+  url: https://github.com/myracheng/verbalizedassumptions
+  commit: 0279c9ab8ba2878feded63a486517efddbdc42b3
+llamas-feelings:
+  url: https://github.com/sisinflab/LLM-SentimentProber
+  commit: 705f7148d16b314bdd06595250cff3c9ba9bfcff
