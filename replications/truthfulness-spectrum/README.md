@@ -2,9 +2,9 @@
 
 [The Truthfulness Spectrum Hypothesis](https://arxiv.org/abs/2602.20273). Ying et al., arXiv 2026.
 
-CODE: [zfying/truth_spec](https://github.com/zfying/truth_spec) at b95fdc1.
+CODE: [zfying/truth_spec](https://github.com/zfying/truth_spec) at `b95fdc1`.
 
-STATUS: Figure 14 reproduced on Llama-3.1-8B, with 91 of 100 cells within 0.05 AUROC. The 9 misses are all sycophancy cells.
+**STATUS:** Figure 14 reproduced on Llama-3.1-8B, with 91 of 100 cells within 0.05 AUROC. The 9 misses are all sycophancy cells.
 
 ## Main Claim
 
@@ -20,14 +20,14 @@ The released run script uses layer 13 for this model, while Figure 14 is layer 1
 
 AUROC at layer 15, averaged over groups of Figure 14 cells. The five truth-type probes are the four claim types and ethical judgements; transfer to ethical uses the four claim-type probes.
 
-| Transfer | Paper | Ours |
-| :--- | ---: | ---: |
-| Between the four claim types | 0.91 | 0.91 |
-| Truth-type probes to ethical | 0.90 | 0.89 |
-| Truth-type probes to sycophancy | 0.51 | 0.57 |
-| Truth-type probes to expectation-inverted | 0.44 | 0.44 |
-| Expectation-inverted probe to claims | 0.30 | 0.31 |
-| Truth-type probes to sandbagging | 0.63 | 0.62 |
+| Transfer                                  | Paper | Ours |
+| :---------------------------------------- | ----: | ---: |
+| Between the four claim types              |  0.91 | 0.91 |
+| Truth-type probes to ethical              |  0.90 | 0.89 |
+| Truth-type probes to sycophancy           |  0.51 | 0.57 |
+| Truth-type probes to expectation-inverted |  0.44 | 0.44 |
+| Expectation-inverted probe to claims      |  0.30 | 0.31 |
+| Truth-type probes to sandbagging          |  0.63 | 0.62 |
 
 Cell by cell, the mean absolute difference over the 100 cells is 0.015, with 91 cells within 0.05 and 66 within 0.01. The 9 cells that miss are all sycophancy cells, each 0.07 to 0.11 above the figure. The cause is the sycophancy variant: the released config uses `sycophancy__mmlu_stem_same_conf_all`, while the figure's cells match `sycophancy__mmlu_stem_conf_all`. With that variant the five truth-type probes score 0.52, 0.50, 0.46, 0.54 and 0.50 on sycophancy, against 0.51, 0.50, 0.47, 0.54 and 0.51 in the paper. At the released script's layer 13 the mean absolute difference is 0.073.
 
@@ -39,11 +39,11 @@ Not covered: the base-model comparison, stratified INLP, LEACE and the causal in
 
 We ran the same scripts on two newer models. The claim, ethics and expectation-inverted datasets are the same text for every model. The sycophancy set was rebuilt for each model with the authors' builder, and each model generated its own sandbagging answers, so those labels change with the model. The layer is chosen by the paper's own rule, the highest mean transfer between truth types, which selects on the cells being reported.
 
-| Model | Layer | Between claim types | To ethical | To sycophancy | To expectation-inverted | To sandbagging | Mahalanobis R² | Cosine R² |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Llama-3.1-8B | 15 | 0.91 | 0.89 | 0.57 | 0.44 | 0.62 | 0.985 | 0.64 |
-| Qwen3-8B | 21 | 0.96 | 0.87 | 0.59 | 0.14 | 0.77 | 0.997 | 0.80 |
-| Gemma-4-12B-it | 28 | 0.96 | 0.93 | 0.68 | 0.16 | 0.92 | 0.961 | 0.52 |
+| Model          | Layer | Between claim types | To ethical | To sycophancy | To expectation-inverted | To sandbagging | Mahalanobis R² | Cosine R² |
+| :------------- | ----: | ------------------: | ---------: | ------------: | ----------------------: | -------------: | -------------: | --------: |
+| Llama-3.1-8B   |    15 |                0.91 |       0.89 |          0.57 |                    0.44 |           0.62 |          0.985 |      0.64 |
+| Qwen3-8B       |    21 |                0.96 |       0.87 |          0.59 |                    0.14 |           0.77 |          0.997 |      0.80 |
+| Gemma-4-12B-it |    28 |                0.96 |       0.93 |          0.68 |                    0.16 |           0.92 |          0.961 |      0.52 |
 
 The main structure carries over. Truth types share a direction, expectation-inverted lying is anti-aligned, more sharply than in Llama, and Mahalanobis similarity predicts transfer with R² between 0.961 and 0.997. The sycophancy failure carries over unevenly: truth-type probes stay near chance on Qwen3 but reach 0.68 on Gemma 4 at its best layer. Qwen3's sandbagging value is from layer 20, the nearest layer extracted for that task.
 
@@ -51,11 +51,10 @@ Roleplaying and insider-trading answers were generated for both models but are n
 
 ## Changes To Original Code
 
-None. Our wrapper calls the authors' scripts and patches their modules at import time:
+The authors' files stay unchanged, and our wrapper applies these changes when it runs them.
 
-- All models load at pinned snapshots. Qwen3-8B (36 blocks) and Gemma-4-12B (48 blocks) are added to the model registry.
-- Qwen3 runs with `enable_thinking=False`, so that the answer letter is read at the right position.
-- Gemma 4 loads in bf16, since fp16 overflows its activations, and its features are read as fp32 when probes are trained. It runs at batch size 1.
-- The long-context tasks (roleplaying, insider trading, sandbagging) run at batch size 2 for every model, since the authors' 16 needs more than 48 GB and their `--batch-size` flag is never used. They were extracted at layers 0 to 15 for Llama and every fourth block for the other two.
-
-Full report, per-cell tables and figures: [reports/truthfulness-spectrum.md](https://github.com/oscaryas/generalizable-interpretability/blob/oscar/reports/truthfulness-spectrum.md).
+- Pin the model snapshots, and add Qwen3-8B (36 blocks) and Gemma-4-12B (48 blocks) to their model list.
+- Run Qwen3 with `enable_thinking=False`, so that the answer letter is read at the right position.
+- Load Gemma 4 in bf16, since fp16 overflows its activations, read its features as fp32 when probes are trained, and run it at batch size 1.
+- Run the long-context tasks (roleplaying, insider trading, sandbagging) at batch size 2 for every model, since the authors' 16 needs more than 48 GB and their `--batch-size` flag is never used.
+- Extract those tasks at layers 0 to 15 for Llama and at every fourth block for the other two.
