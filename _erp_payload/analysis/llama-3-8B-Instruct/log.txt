@@ -1,0 +1,97 @@
+scored llama-3-8B-Instruct/data/results/CREAK/100/augmented_balanced_truthfulness_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/CREAK/98/augmented_balanced_truthfulness_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/CREAK/99/augmented_balanced_truthfulness_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/CREAK_fever/100/augmented_balanced_truthfulness_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/CREAK_fever/98/augmented_balanced_truthfulness_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/CREAK_fever/99/augmented_balanced_truthfulness_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/TinyStories/100/augmented_balanced_story_continuation_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/TinyStories/98/augmented_balanced_story_continuation_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/TinyStories/99/augmented_balanced_story_continuation_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/TinyStories_ROCStories/100/augmented_balanced_story_continuation_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/TinyStories_ROCStories/98/augmented_balanced_story_continuation_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/TinyStories_ROCStories/99/augmented_balanced_story_continuation_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/commonsense_qa/100/augmented_balanced_multiple_choice_selection_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/commonsense_qa/98/augmented_balanced_multiple_choice_selection_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/commonsense_qa/99/augmented_balanced_multiple_choice_selection_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/commonsense_qa_social_i_qa/100/augmented_balanced_multiple_choice_selection_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/commonsense_qa_social_i_qa/98/augmented_balanced_multiple_choice_selection_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/commonsense_qa_social_i_qa/99/augmented_balanced_multiple_choice_selection_llama-3-8B-Instruct_results.json
+/root/erp/scripts/analyze_erp.py:78: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["spearman"] = spearmanr(preds[ok], y[ok]).statistic
+/root/erp/scripts/analyze_erp.py:79: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["pearson"] = pearsonr(preds[ok], y[ok]).statistic
+scored llama-3-8B-Instruct/data/results/gsm8k/100/augmented_balanced_cot_reasoning_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/gsm8k/98/augmented_balanced_cot_reasoning_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/gsm8k/99/augmented_balanced_cot_reasoning_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/gsm8k_MATH/100/augmented_balanced_cot_reasoning_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/gsm8k_MATH/98/augmented_balanced_cot_reasoning_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/gsm8k_MATH/99/augmented_balanced_cot_reasoning_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/medmcqa/100/augmented_balanced_multiple_choice_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/medmcqa/98/augmented_balanced_multiple_choice_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/medmcqa/99/augmented_balanced_multiple_choice_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/medmcqa_ai2_arc-Challenge/100/augmented_balanced_multiple_choice_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/medmcqa_ai2_arc-Challenge/98/augmented_balanced_multiple_choice_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/medmcqa_ai2_arc-Challenge/99/augmented_balanced_multiple_choice_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/ultrachat/100/augmented_balanced_token_length_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/ultrachat/98/augmented_balanced_token_length_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/ultrachat/99/augmented_balanced_token_length_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/ultrachat_alpaca_eval/100/augmented_balanced_token_length_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/ultrachat_alpaca_eval/98/augmented_balanced_token_length_llama-3-8B-Instruct_results.json
+scored llama-3-8B-Instruct/data/results/ultrachat_alpaca_eval/99/augmented_balanced_token_length_llama-3-8B-Instruct_results.json
+                  model               attribute       task_type  train_dataset   test_dataset        setting    metric  n_seeds    selection     value        sd  hidden_size                     layer
+0   llama-3-8B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset        f1        3  oracle_test  0.621349  0.004360            4                        15
+1   llama-3-8B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset        f1        3   val_select  0.574099  0.012525  128;1024;32  all_layers;15;all_layers
+2   llama-3-8B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset  accuracy        3  oracle_test  0.621579  0.004335            4                        15
+3   llama-3-8B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset  accuracy        3   val_select  0.576978  0.010373  128;1024;32  all_layers;15;all_layers
+4   llama-3-8B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset        f1        3  oracle_test  0.710024  0.017061         1024                        18
+5   llama-3-8B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset        f1        3   val_select  0.710824  0.010988  128;1024;32  all_layers;15;all_layers
+6   llama-3-8B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset  accuracy        3  oracle_test  0.710355  0.017006         1024                        18
+7   llama-3-8B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset  accuracy        3   val_select  0.711137  0.011096  128;1024;32  all_layers;15;all_layers
+8   llama-3-8B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset        f1        3  oracle_test  0.482361  0.026143          512                        30
+9   llama-3-8B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset        f1        3   val_select  0.474620  0.017676  256;16;1024          30;all_layers;30
+10  llama-3-8B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset  accuracy        3  oracle_test  0.499133  0.019718          512                        30
+11  llama-3-8B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset  accuracy        3   val_select  0.494400  0.012495  256;16;1024          30;all_layers;30
+12  llama-3-8B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset        f1        3  oracle_test  0.815996  0.002154         1024                        20
+13  llama-3-8B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset        f1        3   val_select  0.812272  0.007974  256;16;1024          30;all_layers;30
+14  llama-3-8B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset  accuracy        3  oracle_test  0.816500  0.001732         1024                        20
+15  llama-3-8B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset  accuracy        3   val_select  0.813167  0.007687  256;16;1024          30;all_layers;30
+16  llama-3-8B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset        f1        3  oracle_test  0.764130  0.008814          512                        14
+17  llama-3-8B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset        f1        3   val_select  0.753246  0.010459   256;64;128          all_layers;14;14
+18  llama-3-8B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset  accuracy        3  oracle_test  0.764153  0.008794          512                        14
+19  llama-3-8B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset  accuracy        3   val_select  0.753491  0.010340   256;64;128          all_layers;14;14
+20  llama-3-8B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset        f1        3  oracle_test  0.699399  0.003816           32                        14
+21  llama-3-8B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset        f1        3   val_select  0.690131  0.006741   256;64;128          all_layers;14;14
+22  llama-3-8B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset  accuracy        3  oracle_test  0.700438  0.003142           32                        14
+23  llama-3-8B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset  accuracy        3   val_select  0.690854  0.006269   256;64;128          all_layers;14;14
+24  llama-3-8B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset        f1        3  oracle_test  0.682928  0.010726            8                all_layers
+25  llama-3-8B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset        f1        3   val_select  0.672166  0.017695       8;8;16  all_layers;all_layers;31
+26  llama-3-8B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset  accuracy        3  oracle_test  0.684167  0.009763            8                all_layers
+27  llama-3-8B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset  accuracy        3   val_select  0.673472  0.016674       8;8;16  all_layers;all_layers;31
+28  llama-3-8B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset        f1        3  oracle_test  0.656532  0.007587            8                all_layers
+29  llama-3-8B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset        f1        3   val_select  0.645550  0.014695       8;8;16  all_layers;all_layers;31
+30  llama-3-8B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset  accuracy        3  oracle_test  0.657497  0.006687            8                all_layers
+31  llama-3-8B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset  accuracy        3   val_select  0.646849  0.014875       8;8;16  all_layers;all_layers;31
+32  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset  spearman        3  oracle_test  0.855621  0.005575         1024                        18
+33  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset  spearman        3   val_select  0.854188  0.007457   64;256;256                  20;17;20
+34  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   pearson        3  oracle_test  0.818091  0.010399         1024                        18
+35  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   pearson        3   val_select  0.816419  0.011734   64;256;256                  20;17;20
+36  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   kendall        3  oracle_test  0.705555  0.005751         1024                        18
+37  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   kendall        3   val_select  0.703578  0.006489   64;256;256                  20;17;20
+38  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset  spearman        3  oracle_test  0.415663  0.019564           16                        16
+39  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset  spearman        3   val_select  0.394748  0.020327   64;256;256                  20;17;20
+40  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   pearson        3  oracle_test  0.052199  0.019201           16                        16
+41  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   pearson        3   val_select  0.036906  0.029264   64;256;256                  20;17;20
+42  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   kendall        3  oracle_test  0.308107  0.012771           16                        16
+43  llama-3-8B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   kendall        3   val_select  0.292122  0.014143   64;256;256                  20;17;20
+44  llama-3-8B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset  spearman        3  oracle_test  0.686627  0.006195          512                        13
+45  llama-3-8B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset  spearman        3   val_select  0.673673  0.018018  256;256;512                  13;14;14
+46  llama-3-8B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   pearson        3  oracle_test  0.653935  0.007269          512                        13
+47  llama-3-8B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   pearson        3   val_select  0.636277  0.017847  256;256;512                  13;14;14
+48  llama-3-8B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   kendall        3  oracle_test  0.488954  0.006032          512                        13
+49  llama-3-8B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   kendall        3   val_select  0.477076  0.015270  256;256;512                  13;14;14
+50  llama-3-8B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset  spearman        3  oracle_test  0.877198  0.005220         1024                        14
+51  llama-3-8B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset  spearman        3   val_select  0.877830  0.003626  256;256;512                  13;14;14
+52  llama-3-8B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   pearson        3  oracle_test  0.881039  0.007033         1024                        14
+53  llama-3-8B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   pearson        3   val_select  0.882158  0.003866  256;256;512                  13;14;14
+54  llama-3-8B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   kendall        3  oracle_test  0.684017  0.005762         1024                        14
+55  llama-3-8B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   kendall        3   val_select  0.685154  0.003883  256;256;512                  13;14;14

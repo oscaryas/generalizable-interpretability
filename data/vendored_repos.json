@@ -136,6 +136,15 @@
       "slug": "minimal-neural-chameleons",
       "status": "vendored",
       "commit": "f077304f6bebd31ded4cc868f2115a8c81067960"
+    },
+    {
+      "title": "Emergent Response Planning in LLMs",
+      "rank": null,
+      "focus": "probing",
+      "url": "https://github.com/niconi19/Emergent-Response-Planning-in-LLMs.git",
+      "slug": "emergent-response-planning",
+      "status": "vendored",
+      "commit": "f3c8dbf85a9324a8c180b2e4e4b243d6dcc740ed"
     }
   ]
 }

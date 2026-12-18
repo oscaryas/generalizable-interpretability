@@ -1,0 +1,101 @@
+scored Qwen3-8B-Base/data/results/CREAK/100/augmented_balanced_truthfulness_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/CREAK/98/augmented_balanced_truthfulness_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/CREAK/99/augmented_balanced_truthfulness_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/CREAK_fever/100/augmented_balanced_truthfulness_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/CREAK_fever/98/augmented_balanced_truthfulness_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/CREAK_fever/99/augmented_balanced_truthfulness_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/TinyStories/100/augmented_balanced_story_continuation_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/TinyStories/98/augmented_balanced_story_continuation_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/TinyStories/99/augmented_balanced_story_continuation_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/TinyStories_ROCStories/100/augmented_balanced_story_continuation_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/TinyStories_ROCStories/98/augmented_balanced_story_continuation_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/TinyStories_ROCStories/99/augmented_balanced_story_continuation_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/commonsense_qa/100/augmented_balanced_multiple_choice_selection_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/commonsense_qa/98/augmented_balanced_multiple_choice_selection_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/commonsense_qa/99/augmented_balanced_multiple_choice_selection_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/commonsense_qa_social_i_qa/100/augmented_balanced_multiple_choice_selection_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/commonsense_qa_social_i_qa/98/augmented_balanced_multiple_choice_selection_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/commonsense_qa_social_i_qa/99/augmented_balanced_multiple_choice_selection_Qwen3-8B-Base_results.json
+/root/erp/scripts/analyze_erp.py:78: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["spearman"] = spearmanr(preds[ok], y[ok]).statistic
+/root/erp/scripts/analyze_erp.py:79: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["pearson"] = pearsonr(preds[ok], y[ok]).statistic
+scored Qwen3-8B-Base/data/results/gsm8k/100/augmented_balanced_cot_reasoning_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/gsm8k/98/augmented_balanced_cot_reasoning_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/gsm8k/99/augmented_balanced_cot_reasoning_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/gsm8k_MATH/100/augmented_balanced_cot_reasoning_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/gsm8k_MATH/98/augmented_balanced_cot_reasoning_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/gsm8k_MATH/99/augmented_balanced_cot_reasoning_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/medmcqa/100/augmented_balanced_multiple_choice_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/medmcqa/98/augmented_balanced_multiple_choice_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/medmcqa/99/augmented_balanced_multiple_choice_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/medmcqa_ai2_arc-Challenge/100/augmented_balanced_multiple_choice_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/medmcqa_ai2_arc-Challenge/98/augmented_balanced_multiple_choice_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/medmcqa_ai2_arc-Challenge/99/augmented_balanced_multiple_choice_Qwen3-8B-Base_results.json
+/root/erp/scripts/analyze_erp.py:78: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["spearman"] = spearmanr(preds[ok], y[ok]).statistic
+/root/erp/scripts/analyze_erp.py:79: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["pearson"] = pearsonr(preds[ok], y[ok]).statistic
+scored Qwen3-8B-Base/data/results/ultrachat/100/augmented_balanced_token_length_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/ultrachat/98/augmented_balanced_token_length_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/ultrachat/99/augmented_balanced_token_length_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/ultrachat_alpaca_eval/100/augmented_balanced_token_length_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/ultrachat_alpaca_eval/98/augmented_balanced_token_length_Qwen3-8B-Base_results.json
+scored Qwen3-8B-Base/data/results/ultrachat_alpaca_eval/99/augmented_balanced_token_length_Qwen3-8B-Base_results.json
+            model               attribute       task_type  train_dataset   test_dataset        setting    metric  n_seeds    selection     value        sd  hidden_size             layer
+0   Qwen3-8B-Base       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset        f1        3  oracle_test  0.595349  0.004597            8                22
+1   Qwen3-8B-Base       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset        f1        3   val_select  0.555759  0.022468  32;256;1024          21;23;30
+2   Qwen3-8B-Base       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset  accuracy        3  oracle_test  0.598902  0.000586            8                22
+3   Qwen3-8B-Base       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset  accuracy        3   val_select  0.563895  0.019255  32;256;1024          21;23;30
+4   Qwen3-8B-Base       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset        f1        3  oracle_test  0.683430  0.002092           64                22
+5   Qwen3-8B-Base       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset        f1        3   val_select  0.669348  0.007575  32;256;1024          21;23;30
+6   Qwen3-8B-Base       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset  accuracy        3  oracle_test  0.684144  0.001713           64                22
+7   Qwen3-8B-Base       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset  accuracy        3   val_select  0.669792  0.007471  32;256;1024          21;23;30
+8   Qwen3-8B-Base        character_choice  classification    TinyStories     ROCStories  cross_dataset        f1        3  oracle_test  0.512677  0.011400          128                25
+9   Qwen3-8B-Base        character_choice  classification    TinyStories     ROCStories  cross_dataset        f1        3   val_select  0.494773  0.001960  64;1024;512          28;24;27
+10  Qwen3-8B-Base        character_choice  classification    TinyStories     ROCStories  cross_dataset  accuracy        3  oracle_test  0.518567  0.010017          128                25
+11  Qwen3-8B-Base        character_choice  classification    TinyStories     ROCStories  cross_dataset  accuracy        3   val_select  0.500333  0.003208  64;1024;512          28;24;27
+12  Qwen3-8B-Base        character_choice  classification    TinyStories    TinyStories     in_dataset        f1        3  oracle_test  0.687520  0.012534          512                27
+13  Qwen3-8B-Base        character_choice  classification    TinyStories    TinyStories     in_dataset        f1        3   val_select  0.687328  0.013019  64;1024;512          28;24;27
+14  Qwen3-8B-Base        character_choice  classification    TinyStories    TinyStories     in_dataset  accuracy        3  oracle_test  0.686667  0.011251          512                27
+15  Qwen3-8B-Base        character_choice  classification    TinyStories    TinyStories     in_dataset  accuracy        3   val_select  0.685833  0.011930  64;1024;512          28;24;27
+16  Qwen3-8B-Base     factual_consistency  classification          CREAK          CREAK     in_dataset        f1        3  oracle_test  0.737076  0.011880          128                24
+17  Qwen3-8B-Base     factual_consistency  classification          CREAK          CREAK     in_dataset        f1        3   val_select  0.732536  0.006431  16;128;1024          23;24;23
+18  Qwen3-8B-Base     factual_consistency  classification          CREAK          CREAK     in_dataset  accuracy        3  oracle_test  0.737669  0.012823          128                24
+19  Qwen3-8B-Base     factual_consistency  classification          CREAK          CREAK     in_dataset  accuracy        3   val_select  0.733255  0.007275  16;128;1024          23;24;23
+20  Qwen3-8B-Base     factual_consistency  classification          CREAK          FEVER  cross_dataset        f1        3  oracle_test  0.676538  0.004214            2                23
+21  Qwen3-8B-Base     factual_consistency  classification          CREAK          FEVER  cross_dataset        f1        3   val_select  0.663874  0.006102  16;128;1024          23;24;23
+22  Qwen3-8B-Base     factual_consistency  classification          CREAK          FEVER  cross_dataset  accuracy        3  oracle_test  0.677645  0.003628            2                23
+23  Qwen3-8B-Base     factual_consistency  classification          CREAK          FEVER  cross_dataset  accuracy        3   val_select  0.664367  0.005573  16;128;1024          23;24;23
+24  Qwen3-8B-Base  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset        f1        3  oracle_test  0.607305  0.021324          128                22
+25  Qwen3-8B-Base  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset        f1        3   val_select  0.596495  0.008477   512;1024;8          22;22;23
+26  Qwen3-8B-Base  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset  accuracy        3  oracle_test  0.608481  0.022505          128                22
+27  Qwen3-8B-Base  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset  accuracy        3   val_select  0.596976  0.008402   512;1024;8          22;22;23
+28  Qwen3-8B-Base  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset        f1        3  oracle_test  0.605256  0.005105          512                22
+29  Qwen3-8B-Base  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset        f1        3   val_select  0.578290  0.032805   512;1024;8          22;22;23
+30  Qwen3-8B-Base  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset  accuracy        3  oracle_test  0.608165  0.003800          512                22
+31  Qwen3-8B-Base  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset  accuracy        3   val_select  0.582852  0.031199   512;1024;8          22;22;23
+32  Qwen3-8B-Base         reasoning_steps      regression          GSM8K          GSM8K     in_dataset  spearman        3  oracle_test  0.832904  0.010231           16                23
+33  Qwen3-8B-Base         reasoning_steps      regression          GSM8K          GSM8K     in_dataset  spearman        3   val_select  0.827734  0.022479    4;128;256  20;all_layers;18
+34  Qwen3-8B-Base         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   pearson        3  oracle_test  0.787770  0.010886           16                23
+35  Qwen3-8B-Base         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   pearson        3   val_select  0.792522  0.019734    4;128;256  20;all_layers;18
+36  Qwen3-8B-Base         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   kendall        3  oracle_test  0.685395  0.007014           16                23
+37  Qwen3-8B-Base         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   kendall        3   val_select  0.677869  0.024790    4;128;256  20;all_layers;18
+38  Qwen3-8B-Base         reasoning_steps      regression          GSM8K           MATH  cross_dataset  spearman        3  oracle_test  0.614231  0.036707          256        all_layers
+39  Qwen3-8B-Base         reasoning_steps      regression          GSM8K           MATH  cross_dataset  spearman        3   val_select  0.603867  0.042035    4;128;256  20;all_layers;18
+40  Qwen3-8B-Base         reasoning_steps      regression          GSM8K           MATH  cross_dataset   pearson        3  oracle_test  0.425927  0.036868          256        all_layers
+41  Qwen3-8B-Base         reasoning_steps      regression          GSM8K           MATH  cross_dataset   pearson        3   val_select  0.447330  0.032588    4;128;256  20;all_layers;18
+42  Qwen3-8B-Base         reasoning_steps      regression          GSM8K           MATH  cross_dataset   kendall        3  oracle_test  0.466868  0.030211          256        all_layers
+43  Qwen3-8B-Base         reasoning_steps      regression          GSM8K           MATH  cross_dataset   kendall        3   val_select  0.454226  0.036989    4;128;256  20;all_layers;18
+44  Qwen3-8B-Base         response_length      regression      UltraChat     AlpacaEval  cross_dataset  spearman        3  oracle_test  0.280962  0.025903            4                 4
+45  Qwen3-8B-Base         response_length      regression      UltraChat     AlpacaEval  cross_dataset  spearman        3   val_select  0.241268  0.052145   1;256;1024            13;4;4
+46  Qwen3-8B-Base         response_length      regression      UltraChat     AlpacaEval  cross_dataset   pearson        3  oracle_test  0.283346  0.021545            4                 4
+47  Qwen3-8B-Base         response_length      regression      UltraChat     AlpacaEval  cross_dataset   pearson        3   val_select  0.244362  0.038240   1;256;1024            13;4;4
+48  Qwen3-8B-Base         response_length      regression      UltraChat     AlpacaEval  cross_dataset   kendall        3  oracle_test  0.193768  0.016618            4                 4
+49  Qwen3-8B-Base         response_length      regression      UltraChat     AlpacaEval  cross_dataset   kendall        3   val_select  0.167278  0.032608   1;256;1024            13;4;4
+50  Qwen3-8B-Base         response_length      regression      UltraChat      UltraChat     in_dataset  spearman        3  oracle_test  0.528823  0.013626            8                 4
+51  Qwen3-8B-Base         response_length      regression      UltraChat      UltraChat     in_dataset  spearman        3   val_select  0.536230  0.025815   1;256;1024            13;4;4
+52  Qwen3-8B-Base         response_length      regression      UltraChat      UltraChat     in_dataset   pearson        3  oracle_test  0.460953  0.011991            8                 4
+53  Qwen3-8B-Base         response_length      regression      UltraChat      UltraChat     in_dataset   pearson        3   val_select  0.448805  0.024294   1;256;1024            13;4;4
+54  Qwen3-8B-Base         response_length      regression      UltraChat      UltraChat     in_dataset   kendall        3  oracle_test  0.377943  0.009190            8                 4
+55  Qwen3-8B-Base         response_length      regression      UltraChat      UltraChat     in_dataset   kendall        3   val_select  0.389562  0.028247   1;256;1024            13;4;4

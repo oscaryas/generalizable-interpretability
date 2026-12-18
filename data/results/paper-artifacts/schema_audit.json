@@ -1,7 +1,8 @@
 {
-  "baseline_comparison_rows": 448,
+  "baseline_comparison_rows": 496,
   "baseline_statuses": {
     "8B probes and validation steering partially reproduced; Table A7 not confirmed under the paper's stated AUC": 1,
+    "Figs. 2-3 partially reproduced on Llama-3-8B and Qwen2-7B (base and chat); 22 of 48 cells within 0.05": 1,
     "Qwen3 selected-model baseline reproduced": 1,
     "Table 2 primary baseline regenerated with mixed fidelity": 1,
     "Table 3 partially reproduced; early-layer binary-sentiment winners not recovered": 1,
@@ -24,11 +25,11 @@
     "setup only; release unverified": 1,
     "successful": 3
   },
-  "baseline_studies": 14,
+  "baseline_studies": 15,
   "evaluation_contract_rows": 12,
   "extension_rows": 68,
   "extension_studies": 10,
-  "inventory_rows": 25,
+  "inventory_rows": 26,
   "notes": [
     "Blank fields mean unavailable, not zero.",
     "Metrics in baseline_fidelity.csv are normalized to fractions, except spearman_rho, which lies in [-1, 1].",
@@ -42,7 +43,7 @@
     "positive control": 3,
     "post-freeze positive control": 1,
     "primary anchor": 3,
-    "supporting evidence": 5
+    "supporting evidence": 6
   },
   "schema_version": "1.0.0"
 }

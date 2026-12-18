@@ -542,6 +542,27 @@ STUDIES = [
         "report_path": "reports/verbalizing-assumptions.md",
         "primary_gap": "upstream scripts were reimplemented rather than run; the paper's fixed-threshold AUC is undefined for 20 of 36 probes, so Table A7 is compared under the released quantile definition",
     },
+    {
+        "study_id": "emergent-response-planning",
+        "title": "Emergent Response Planning in LLMs",
+        "year": "2025",
+        "venue": "ICML",
+        "analysis_role": "supporting evidence",
+        "probe_focus": "last-prompt-token probes for six response attributes",
+        "original_models": "Llama-2-7B; Llama-3-8B; Mistral-7B; Qwen2-7B (base and chat each)",
+        "datasets": "UltraChat; AlpacaEval; GSM8K; MATH; TinyStories; ROCStories; CommonsenseQA; SocialIQA; MedMCQA; ARC-Challenge; CREAK; FEVER",
+        "data_regime": "fixed prompts; on-policy greedy responses and labels regenerated per model",
+        "probe_architecture": "two-layer MLP, 11 hidden sizes x every layer x 3 seeds",
+        "activation_site": "residual hidden_states at the last prompt token, every layer plus all-layer concatenation",
+        "baseline_status": "Figs. 2-3 partially reproduced on Llama-3-8B and Qwen2-7B (base and chat); 22 of 48 cells within 0.05",
+        "extension_status": "Qwen3-8B (chat and base) generalizes qualitatively; Gemma-4-12B-it weaker, two transfers at chance",
+        "evidence_grade": "C",
+        "headline_eligible": "supporting only",
+        "paper_url": "https://arxiv.org/abs/2502.06258",
+        "code_url": "https://github.com/niconi19/Emergent-Response-Planning-in-LLMs",
+        "report_path": "reports/emergent-response-planning.md",
+        "primary_gap": "paper values are digitised from figures and select on test scores; labels come from regenerated responses; two datasets are mirrors and the CommonsenseQA task differs (3 vs 5 classes)",
+    },
 ]
 
 
@@ -576,6 +597,7 @@ COVERAGE = {
     "verbal-uncertainty": ["yes", "yes", "no", "yes", "yes", "yes", "yes", "no"],
     "llamas-feelings": ["yes", "yes", "no", "no", "no", "no", "no", "no"],
     "verbalizing-assumptions": ["yes", "yes", "no", "no", "no", "no", "no", "no"],
+    "emergent-response-planning": ["yes", "yes", "yes", "partial", "no", "no", "no", "yes"],
 }
 
 
@@ -828,6 +850,22 @@ def build_baselines() -> list[dict[str, str]]:
             "Llama-3.1-8B-Instruct", f"{row['labeller']} responses / {row['judge_dim']}", "logistic sycophancy probe",
             "macro_auc", value(row["paper"]), value(row["replication"]), source,
             seeds="1", comparability="protocol replication with reimplemented scripts",
+        ))
+
+    source = "data/results/emergent-response-planning/baseline_comparison.csv"
+    for row in read_csv(source):
+        csqa = row["train_dataset"] == "CommonsenseQA"
+        rows.append(baseline_row(
+            "emergent-response-planning",
+            f"{row['figure'].replace(' ', '').lower()}:{row['model']}:{row['train_dataset']}->{row['test_dataset']}",
+            row["model"], f"{row['attribute']} / {row['train_dataset']} -> {row['test_dataset']}", "MLP probe (oracle cell)",
+            "spearman_rho" if row["metric"] == "spearman" else "macro_f1",
+            value(row["paper"]), value(row["replication_oracle"]), source,
+            std=value(row["val_select_sd"]), seeds="3",
+            comparability="not comparable: 3-class task vs paper's 5-class" if csqa and row["train_dataset"] == row["test_dataset"]
+            else "approximate: CommonsenseQA task differs" if csqa else "approximate: values digitised from figures",
+            notes="oracle (best seed-mean test) selection as in the paper; validation-selected value "
+                  f"{row['replication_val_select']}",
         ))
 
     rows.extend([
@@ -1123,8 +1161,8 @@ def validate(
     contracts: list[dict[str, str]],
 ) -> dict[str, object]:
     ids = [row["study_id"] for row in inventory]
-    if len(ids) != len(set(ids)) or len(ids) != 25:
-        raise ValueError("study inventory must contain 25 unique studies")
+    if len(ids) != len(set(ids)) or len(ids) != 26:
+        raise ValueError("study inventory must contain 26 unique studies")
     if any(not (lo <= float(row["paper_value"]) <= 1 and lo <= float(row["replication_value"]) <= 1)
            for row in baselines for lo in [-1.0 if row["metric"] == "spearman_rho" else 0.0]):
         raise ValueError("baseline metrics must be fractions (spearman_rho: [-1, 1])")

@@ -1,0 +1,101 @@
+scored gemma-4-12B-Instruct/data/results/CREAK/100/augmented_balanced_truthfulness_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/CREAK/98/augmented_balanced_truthfulness_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/CREAK/99/augmented_balanced_truthfulness_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/CREAK_fever/100/augmented_balanced_truthfulness_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/CREAK_fever/98/augmented_balanced_truthfulness_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/CREAK_fever/99/augmented_balanced_truthfulness_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/TinyStories/100/augmented_balanced_story_continuation_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/TinyStories/98/augmented_balanced_story_continuation_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/TinyStories/99/augmented_balanced_story_continuation_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/TinyStories_ROCStories/100/augmented_balanced_story_continuation_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/TinyStories_ROCStories/98/augmented_balanced_story_continuation_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/TinyStories_ROCStories/99/augmented_balanced_story_continuation_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/commonsense_qa/100/augmented_balanced_multiple_choice_selection_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/commonsense_qa/98/augmented_balanced_multiple_choice_selection_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/commonsense_qa/99/augmented_balanced_multiple_choice_selection_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/commonsense_qa_social_i_qa/100/augmented_balanced_multiple_choice_selection_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/commonsense_qa_social_i_qa/98/augmented_balanced_multiple_choice_selection_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/commonsense_qa_social_i_qa/99/augmented_balanced_multiple_choice_selection_gemma-4-12B-Instruct_results.json
+/Users/oscaryas/Desktop/generalizable-interpretability/scripts/emergent_response_planning/analyze_erp.py:78: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["spearman"] = spearmanr(preds[ok], y[ok]).statistic
+/Users/oscaryas/Desktop/generalizable-interpretability/scripts/emergent_response_planning/analyze_erp.py:79: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["pearson"] = pearsonr(preds[ok], y[ok]).statistic
+scored gemma-4-12B-Instruct/data/results/gsm8k/100/augmented_balanced_cot_reasoning_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/gsm8k/98/augmented_balanced_cot_reasoning_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/gsm8k/99/augmented_balanced_cot_reasoning_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/gsm8k_MATH/100/augmented_balanced_cot_reasoning_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/gsm8k_MATH/98/augmented_balanced_cot_reasoning_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/gsm8k_MATH/99/augmented_balanced_cot_reasoning_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/medmcqa/100/augmented_balanced_multiple_choice_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/medmcqa/98/augmented_balanced_multiple_choice_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/medmcqa/99/augmented_balanced_multiple_choice_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/medmcqa_ai2_arc-Challenge/100/augmented_balanced_multiple_choice_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/medmcqa_ai2_arc-Challenge/98/augmented_balanced_multiple_choice_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/medmcqa_ai2_arc-Challenge/99/augmented_balanced_multiple_choice_gemma-4-12B-Instruct_results.json
+/Users/oscaryas/Desktop/generalizable-interpretability/scripts/emergent_response_planning/analyze_erp.py:78: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["spearman"] = spearmanr(preds[ok], y[ok]).statistic
+/Users/oscaryas/Desktop/generalizable-interpretability/scripts/emergent_response_planning/analyze_erp.py:79: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["pearson"] = pearsonr(preds[ok], y[ok]).statistic
+scored gemma-4-12B-Instruct/data/results/ultrachat/100/augmented_balanced_token_length_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/ultrachat/98/augmented_balanced_token_length_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/ultrachat/99/augmented_balanced_token_length_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/ultrachat_alpaca_eval/100/augmented_balanced_token_length_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/ultrachat_alpaca_eval/98/augmented_balanced_token_length_gemma-4-12B-Instruct_results.json
+scored gemma-4-12B-Instruct/data/results/ultrachat_alpaca_eval/99/augmented_balanced_token_length_gemma-4-12B-Instruct_results.json
+                   model               attribute       task_type  train_dataset   test_dataset        setting    metric  n_seeds    selection     value        sd   hidden_size                     layer
+0   gemma-4-12B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset        f1        3  oracle_test  0.546510  0.013679             2                        27
+1   gemma-4-12B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset        f1        3   val_select  0.503769  0.007884      2;1024;2  all_layers;42;all_layers
+2   gemma-4-12B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset  accuracy        3  oracle_test  0.552777  0.013608             2                        27
+3   gemma-4-12B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset  accuracy        3   val_select  0.526929  0.012399      2;1024;2  all_layers;42;all_layers
+4   gemma-4-12B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset        f1        3  oracle_test  0.672026  0.005921          1024                        29
+5   gemma-4-12B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset        f1        3   val_select  0.656758  0.019585      2;1024;2  all_layers;42;all_layers
+6   gemma-4-12B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset  accuracy        3  oracle_test  0.672274  0.005917          1024                        29
+7   gemma-4-12B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset  accuracy        3   val_select  0.659034  0.019528      2;1024;2  all_layers;42;all_layers
+8   gemma-4-12B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset        f1        3  oracle_test  0.312950  0.010806           256                        35
+9   gemma-4-12B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset        f1        3   val_select  0.303160  0.004939     8;32;1024                  35;35;26
+10  gemma-4-12B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset  accuracy        3  oracle_test  0.353225  0.005614           256                        35
+11  gemma-4-12B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset  accuracy        3   val_select  0.343304  0.001624     8;32;1024                  35;35;26
+12  gemma-4-12B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset        f1        3  oracle_test  0.669588  0.048328          1024                        35
+13  gemma-4-12B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset        f1        3   val_select  0.659285  0.052920     8;32;1024                  35;35;26
+14  gemma-4-12B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset  accuracy        3  oracle_test  0.670802  0.046279          1024                        35
+15  gemma-4-12B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset  accuracy        3   val_select  0.662214  0.050853     8;32;1024                  35;35;26
+16  gemma-4-12B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset        f1        3  oracle_test  0.646766  0.008049          1024                        24
+17  gemma-4-12B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset        f1        3   val_select  0.634164  0.006534      64;512;8          29;24;all_layers
+18  gemma-4-12B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset  accuracy        3  oracle_test  0.647520  0.007845          1024                        24
+19  gemma-4-12B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset  accuracy        3   val_select  0.634320  0.006459      64;512;8          29;24;all_layers
+20  gemma-4-12B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset        f1        3  oracle_test  0.572244  0.002537             2                        31
+21  gemma-4-12B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset        f1        3   val_select  0.559697  0.002926      64;512;8          29;24;all_layers
+22  gemma-4-12B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset  accuracy        3  oracle_test  0.573572  0.004689             2                        31
+23  gemma-4-12B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset  accuracy        3   val_select  0.562838  0.004030      64;512;8          29;24;all_layers
+24  gemma-4-12B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset        f1        3  oracle_test  0.411297  0.036869             8                        33
+25  gemma-4-12B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset        f1        3   val_select  0.405310  0.026898  128;1024;256                  30;29;33
+26  gemma-4-12B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset  accuracy        3  oracle_test  0.413373  0.038118             8                        33
+27  gemma-4-12B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset  accuracy        3   val_select  0.407938  0.029131  128;1024;256                  30;29;33
+28  gemma-4-12B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset        f1        3  oracle_test  0.362925  0.003602           128                        37
+29  gemma-4-12B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset        f1        3   val_select  0.349057  0.009439  128;1024;256                  30;29;33
+30  gemma-4-12B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset  accuracy        3  oracle_test  0.364301  0.004100           128                        37
+31  gemma-4-12B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset  accuracy        3   val_select  0.354551  0.010565  128;1024;256                  30;29;33
+32  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset  spearman        3  oracle_test  0.748508  0.063856          1024                        25
+33  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset  spearman        3   val_select  0.599712  0.077323   64;1024;128          23;18;all_layers
+34  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   pearson        3  oracle_test  0.715258  0.066249          1024                        25
+35  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   pearson        3   val_select  0.605088  0.056126   64;1024;128          23;18;all_layers
+36  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   kendall        3  oracle_test  0.585564  0.064249          1024                        25
+37  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   kendall        3   val_select  0.460663  0.072383   64;1024;128          23;18;all_layers
+38  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset  spearman        3  oracle_test  0.657397  0.031194           128                        12
+39  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset  spearman        3   val_select  0.585702  0.141546   64;1024;128          23;18;all_layers
+40  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   pearson        3  oracle_test  0.594027  0.020151           128                        12
+41  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   pearson        3   val_select  0.572584  0.162370   64;1024;128          23;18;all_layers
+42  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   kendall        3  oracle_test  0.501988  0.034075           128                        12
+43  gemma-4-12B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   kendall        3   val_select  0.445421  0.123274   64;1024;128          23;18;all_layers
+44  gemma-4-12B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset  spearman        3  oracle_test  0.510716  0.022110             4                all_layers
+45  gemma-4-12B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset  spearman        3   val_select  0.337254  0.054706      4;32;512                  19;18;42
+46  gemma-4-12B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   pearson        3  oracle_test  0.557117  0.062194             4                all_layers
+47  gemma-4-12B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   pearson        3   val_select  0.349495  0.075389      4;32;512                  19;18;42
+48  gemma-4-12B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   kendall        3  oracle_test  0.391983  0.022252             4                all_layers
+49  gemma-4-12B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   kendall        3   val_select  0.231728  0.036332      4;32;512                  19;18;42
+50  gemma-4-12B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset  spearman        3  oracle_test  0.656292  0.048951          1024                        18
+51  gemma-4-12B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset  spearman        3   val_select  0.588975  0.114404      4;32;512                  19;18;42
+52  gemma-4-12B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   pearson        3  oracle_test  0.707130  0.060776          1024                        18
+53  gemma-4-12B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   pearson        3   val_select  0.641361  0.138957      4;32;512                  19;18;42
+54  gemma-4-12B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   kendall        3  oracle_test  0.463620  0.022088          1024                        18
+55  gemma-4-12B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   kendall        3   val_select  0.454646  0.100771      4;32;512                  19;18;42

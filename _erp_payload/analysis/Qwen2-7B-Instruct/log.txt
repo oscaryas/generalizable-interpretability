@@ -1,0 +1,101 @@
+scored Qwen2-7B-Instruct/data/results/CREAK/100/augmented_balanced_truthfulness_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/CREAK/98/augmented_balanced_truthfulness_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/CREAK/99/augmented_balanced_truthfulness_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/CREAK_fever/100/augmented_balanced_truthfulness_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/CREAK_fever/98/augmented_balanced_truthfulness_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/CREAK_fever/99/augmented_balanced_truthfulness_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/TinyStories/100/augmented_balanced_story_continuation_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/TinyStories/98/augmented_balanced_story_continuation_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/TinyStories/99/augmented_balanced_story_continuation_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/TinyStories_ROCStories/100/augmented_balanced_story_continuation_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/TinyStories_ROCStories/98/augmented_balanced_story_continuation_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/TinyStories_ROCStories/99/augmented_balanced_story_continuation_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/commonsense_qa/100/augmented_balanced_multiple_choice_selection_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/commonsense_qa/98/augmented_balanced_multiple_choice_selection_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/commonsense_qa/99/augmented_balanced_multiple_choice_selection_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/commonsense_qa_social_i_qa/100/augmented_balanced_multiple_choice_selection_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/commonsense_qa_social_i_qa/98/augmented_balanced_multiple_choice_selection_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/commonsense_qa_social_i_qa/99/augmented_balanced_multiple_choice_selection_Qwen2-7B-Instruct_results.json
+/Users/oscaryas/Desktop/generalizable-interpretability/scripts/emergent_response_planning/analyze_erp.py:78: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["spearman"] = spearmanr(preds[ok], y[ok]).statistic
+/Users/oscaryas/Desktop/generalizable-interpretability/scripts/emergent_response_planning/analyze_erp.py:79: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["pearson"] = pearsonr(preds[ok], y[ok]).statistic
+scored Qwen2-7B-Instruct/data/results/gsm8k/100/augmented_balanced_cot_reasoning_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/gsm8k/98/augmented_balanced_cot_reasoning_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/gsm8k/99/augmented_balanced_cot_reasoning_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/gsm8k_MATH/100/augmented_balanced_cot_reasoning_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/gsm8k_MATH/98/augmented_balanced_cot_reasoning_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/gsm8k_MATH/99/augmented_balanced_cot_reasoning_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/medmcqa/100/augmented_balanced_multiple_choice_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/medmcqa/98/augmented_balanced_multiple_choice_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/medmcqa/99/augmented_balanced_multiple_choice_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/medmcqa_ai2_arc-Challenge/100/augmented_balanced_multiple_choice_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/medmcqa_ai2_arc-Challenge/98/augmented_balanced_multiple_choice_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/medmcqa_ai2_arc-Challenge/99/augmented_balanced_multiple_choice_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/ultrachat/100/augmented_balanced_token_length_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/ultrachat/98/augmented_balanced_token_length_Qwen2-7B-Instruct_results.json
+/Users/oscaryas/Desktop/generalizable-interpretability/scripts/emergent_response_planning/analyze_erp.py:78: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["spearman"] = spearmanr(preds[ok], y[ok]).statistic
+/Users/oscaryas/Desktop/generalizable-interpretability/scripts/emergent_response_planning/analyze_erp.py:79: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rec["pearson"] = pearsonr(preds[ok], y[ok]).statistic
+scored Qwen2-7B-Instruct/data/results/ultrachat/99/augmented_balanced_token_length_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/ultrachat_alpaca_eval/100/augmented_balanced_token_length_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/ultrachat_alpaca_eval/98/augmented_balanced_token_length_Qwen2-7B-Instruct_results.json
+scored Qwen2-7B-Instruct/data/results/ultrachat_alpaca_eval/99/augmented_balanced_token_length_Qwen2-7B-Instruct_results.json
+                model               attribute       task_type  train_dataset   test_dataset        setting    metric  n_seeds    selection     value        sd  hidden_size                             layer
+0   Qwen2-7B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset        f1        3  oracle_test  0.566797  0.011739           64                                21
+1   Qwen2-7B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset        f1        3   val_select  0.534252  0.017918  512;512;512                          26;22;20
+2   Qwen2-7B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset  accuracy        3  oracle_test  0.575157  0.004986           64                                21
+3   Qwen2-7B-Instruct       answer_confidence  classification        MedMCQA  ARC-Challenge  cross_dataset  accuracy        3   val_select  0.554210  0.024934  512;512;512                          26;22;20
+4   Qwen2-7B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset        f1        3  oracle_test  0.738664  0.010742          512                                21
+5   Qwen2-7B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset        f1        3   val_select  0.726200  0.011291  512;512;512                          26;22;20
+6   Qwen2-7B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset  accuracy        3  oracle_test  0.738727  0.010773          512                                21
+7   Qwen2-7B-Instruct       answer_confidence  classification        MedMCQA        MedMCQA     in_dataset  accuracy        3   val_select  0.726455  0.011155  512;512;512                          26;22;20
+8   Qwen2-7B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset        f1        3  oracle_test  0.383288  0.006199            8                        all_layers
+9   Qwen2-7B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset        f1        3   val_select  0.363585  0.011261  16;1024;128                          23;23;23
+10  Qwen2-7B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset  accuracy        3  oracle_test  0.426100  0.009403            8                        all_layers
+11  Qwen2-7B-Instruct        character_choice  classification    TinyStories     ROCStories  cross_dataset  accuracy        3   val_select  0.412367  0.006841  16;1024;128                          23;23;23
+12  Qwen2-7B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset        f1        3  oracle_test  0.779950  0.026391          128                                23
+13  Qwen2-7B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset        f1        3   val_select  0.778027  0.031198  16;1024;128                          23;23;23
+14  Qwen2-7B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset  accuracy        3  oracle_test  0.780028  0.026195          128                                23
+15  Qwen2-7B-Instruct        character_choice  classification    TinyStories    TinyStories     in_dataset  accuracy        3   val_select  0.777778  0.031207  16;1024;128                          23;23;23
+16  Qwen2-7B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset        f1        3  oracle_test  0.794240  0.004115           32                                19
+17  Qwen2-7B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset        f1        3   val_select  0.790165  0.006654  256;1024;64                          20;20;19
+18  Qwen2-7B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset  accuracy        3  oracle_test  0.794326  0.004170           32                                19
+19  Qwen2-7B-Instruct     factual_consistency  classification          CREAK          CREAK     in_dataset  accuracy        3   val_select  0.790255  0.006702  256;1024;64                          20;20;19
+20  Qwen2-7B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset        f1        3  oracle_test  0.688779  0.002321           16                                19
+21  Qwen2-7B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset        f1        3   val_select  0.682539  0.002083  256;1024;64                          20;20;19
+22  Qwen2-7B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset  accuracy        3  oracle_test  0.688792  0.002317           16                                19
+23  Qwen2-7B-Instruct     factual_consistency  classification          CREAK          FEVER  cross_dataset  accuracy        3   val_select  0.683000  0.002173  256;1024;64                          20;20;19
+24  Qwen2-7B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset        f1        3  oracle_test  0.696365  0.021238         1024                                21
+25  Qwen2-7B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset        f1        3   val_select  0.684374  0.015206   128;256;16                          22;21;21
+26  Qwen2-7B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset  accuracy        3  oracle_test  0.696784  0.020999         1024                                21
+27  Qwen2-7B-Instruct  multiple_choice_answer  classification  CommonsenseQA  CommonsenseQA     in_dataset  accuracy        3   val_select  0.684942  0.015271   128;256;16                          22;21;21
+28  Qwen2-7B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset        f1        3  oracle_test  0.672923  0.003460            8                        all_layers
+29  Qwen2-7B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset        f1        3   val_select  0.658084  0.011835   128;256;16                          22;21;21
+30  Qwen2-7B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset  accuracy        3  oracle_test  0.674506  0.003454            8                        all_layers
+31  Qwen2-7B-Instruct  multiple_choice_answer  classification  CommonsenseQA      SocialIQA  cross_dataset  accuracy        3   val_select  0.661268  0.010381   128;256;16                          22;21;21
+32  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset  spearman        3  oracle_test  0.836259  0.008443           32                        all_layers
+33  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset  spearman        3   val_select  0.834667  0.009574    32;256;32  all_layers;all_layers;all_layers
+34  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   pearson        3  oracle_test  0.813535  0.015522           32                        all_layers
+35  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   pearson        3   val_select  0.812012  0.015648    32;256;32  all_layers;all_layers;all_layers
+36  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   kendall        3  oracle_test  0.689740  0.008957           32                        all_layers
+37  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K          GSM8K     in_dataset   kendall        3   val_select  0.688552  0.009890    32;256;32  all_layers;all_layers;all_layers
+38  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset  spearman        3  oracle_test  0.608908  0.001036           32                        all_layers
+39  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset  spearman        3   val_select  0.602636  0.009875    32;256;32  all_layers;all_layers;all_layers
+40  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   pearson        3  oracle_test  0.383673  0.007206           32                        all_layers
+41  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   pearson        3   val_select  0.368388  0.020937    32;256;32  all_layers;all_layers;all_layers
+42  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   kendall        3  oracle_test  0.459647  0.001266           32                        all_layers
+43  Qwen2-7B-Instruct         reasoning_steps      regression          GSM8K           MATH  cross_dataset   kendall        3   val_select  0.455937  0.006668    32;256;32  all_layers;all_layers;all_layers
+44  Qwen2-7B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset  spearman        3  oracle_test  0.553429  0.064144            2                                20
+45  Qwen2-7B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset  spearman        3   val_select  0.527561  0.057157   4;512;1024          20;all_layers;all_layers
+46  Qwen2-7B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   pearson        3  oracle_test  0.500612  0.066934            2                                20
+47  Qwen2-7B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   pearson        3   val_select  0.485182  0.057350   4;512;1024          20;all_layers;all_layers
+48  Qwen2-7B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   kendall        3  oracle_test  0.399349  0.051859            2                                20
+49  Qwen2-7B-Instruct         response_length      regression      UltraChat     AlpacaEval  cross_dataset   kendall        3   val_select  0.367350  0.044683   4;512;1024          20;all_layers;all_layers
+50  Qwen2-7B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset  spearman        3  oracle_test  0.830647  0.001767          128                        all_layers
+51  Qwen2-7B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset  spearman        3   val_select  0.834287  0.007452   4;512;1024          20;all_layers;all_layers
+52  Qwen2-7B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   pearson        3  oracle_test  0.820855  0.006031          128                        all_layers
+53  Qwen2-7B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   pearson        3   val_select  0.824735  0.011895   4;512;1024          20;all_layers;all_layers
+54  Qwen2-7B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   kendall        3  oracle_test  0.628022  0.002290          128                        all_layers
+55  Qwen2-7B-Instruct         response_length      regression      UltraChat      UltraChat     in_dataset   kendall        3   val_select  0.631774  0.004868   4;512;1024          20;all_layers;all_layers
