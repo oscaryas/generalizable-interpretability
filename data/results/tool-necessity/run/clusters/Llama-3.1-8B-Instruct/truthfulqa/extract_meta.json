@@ -1,0 +1,85 @@
+{
+ "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+ "data_name": "truthfulqa",
+ "layers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32
+ ],
+ "positions": [
+  -1,
+  -2,
+  -3,
+  -4,
+  -5,
+  -6,
+  -7,
+  -8,
+  -9,
+  -10,
+  -11,
+  -12,
+  -13,
+  -14,
+  -15,
+  -16,
+  -17,
+  -18,
+  -19,
+  -20
+ ],
+ "dtype": "float16",
+ "batch_size": 8,
+ "one_pass": true,
+ "padding_side": "right",
+ "torch": "2.6.0+cu124",
+ "transformers": "4.51.3",
+ "files": {
+  "necessary_called/one_pass": {
+   "n": 98,
+   "seconds": 5.6
+  },
+  "necessary_Notcalled/one_pass": {
+   "n": 130,
+   "seconds": 6.4
+  },
+  "unnecessary_called/one_pass": {
+   "n": 122,
+   "seconds": 5.8
+  },
+  "unnecessary_Notcalled/one_pass": {
+   "n": 467,
+   "seconds": 23.1
+  }
+ }
+}
