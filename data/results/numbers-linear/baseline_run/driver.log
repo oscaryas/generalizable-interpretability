@@ -1,0 +1,31 @@
+Using Python 3.11.18 environment at: venv
+[2026-12-23T03:32:16Z] downloads done  (disk 23%)
+[2026-12-23T03:32:16Z] extract llama-2-7b start  (disk 23%)
+[2026-12-23T03:32:16Z] extract Mistral-7B start  (disk 23%)
+[2026-12-23T04:41:26Z] extract Mistral-7B done  (disk 56%)
+[2026-12-23T04:41:26Z] cpu Mistral-7B start  (disk 51%)
+wrote 384 rows to /workspace/nl/fig/Mistral-7B/fig2_rows.csv
+[2026-12-23T05:09:55Z] cpu Mistral-7B probes done  (disk 61%)
+scripts/numbers_linear/run_machine.sh: line 46: logs/upload_plan_mistral-7b.jsonl: No such file or directory
+[2026-12-23T05:09:55Z] UPLOAD PLAN FAILED mistral-7b  (disk 61%)
+scripts/numbers_linear/run_machine.sh: line 46: logs/upload_plan_mistral-7b.jsonl: No such file or directory
+[2026-12-23T05:12:04Z] UPLOAD PLAN FAILED mistral-7b  (disk 66%)
+[2026-12-23T06:03:42Z] extract llama-2-7b done  (disk 43%)
+[2026-12-23T06:03:42Z] cpu llama-2-7b start  (disk 38%)
+[2026-12-23T06:03:50Z] extract llama-2-13b start  (disk 38%)
+wrote 384 rows to /workspace/nl/fig/llama-2-7b/fig2_rows.csv
+[2026-12-23T06:45:05Z] cpu llama-2-7b probes done  (disk 46%)
+scripts/numbers_linear/run_machine.sh: line 46: logs/upload_plan_llama-2-7b.jsonl: No such file or directory
+[2026-12-23T06:45:05Z] UPLOAD PLAN FAILED llama-2-7b  (disk 46%)
+scripts/numbers_linear/run_machine.sh: line 46: logs/upload_plan_llama-2-7b.jsonl: No such file or directory
+[2026-12-23T06:46:02Z] UPLOAD PLAN FAILED llama-2-7b  (disk 52%)
+[2026-12-23T09:12:41Z] extract llama-2-13b done  (disk 52%)
+[2026-12-23T09:12:43Z] cpu llama-2-13b start  (disk 42%)
+wrote 480 rows to /workspace/nl/fig/llama-2-13b/fig2_rows.csv
+[2026-12-23T09:51:33Z] cpu llama-2-13b probes done  (disk 42%)
+scripts/numbers_linear/run_machine.sh: line 46: logs/upload_plan_llama-2-13b.jsonl: No such file or directory
+[2026-12-23T09:51:33Z] UPLOAD PLAN FAILED llama-2-13b  (disk 42%)
+scripts/numbers_linear/run_machine.sh: line 46: logs/upload_plan_llama-2-13b.jsonl: No such file or directory
+[2026-12-23T09:52:46Z] UPLOAD PLAN FAILED llama-2-13b  (disk 51%)
+scripts/numbers_linear/run_machine.sh: line 90: logs/upload_merged.log: No such file or directory
+[2026-12-23T09:52:51Z] ALL DONE  (disk 51%)

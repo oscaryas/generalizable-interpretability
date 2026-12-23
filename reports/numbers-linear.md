@@ -1,9 +1,10 @@
 # Language Models Encode the Value of Numbers Linearly
 
-> **Status: draft, release audit and run plan (22 Dec 2026).** No GPU run yet. The release audit is
-> done, a CPU smoke test of the authors' pipeline passed end to end on a 160M Llama-tokenizer model, and the
-> GPU baseline (Llama-2-7B, Llama-2-13B, Mistral-7B) is planned but not started. There are no replication
-> numbers in this report yet.
+> **Status: baseline replicated (23 Dec 2026).** Llama-2-7B, Llama-2-13B and Mistral-7B were run with the
+> authors' code at the pinned commit on one A100 80 GB, in fp32 as upstream does. All 1,248 Fig 2/3 cells
+> (ρ, R², AAcc, MSE × a, b, o × every layer) match the paper: mean |Δ| 0.0016. The largest deviation is one
+> cell, Mistral-7B AAcc on a at the last layer (+0.069). The cells that can discriminate (Fig 3 MSE and AAcc,
+> R² on o, including Llama-2-13B's 0.66 dip) match as closely as the saturated ones. No extension run yet.
 
 ## Sources
 
@@ -11,12 +12,13 @@
 | :--- | :--- |
 | Paper | [arXiv 2401.03735](https://arxiv.org/abs/2401.03735) (v1 8 Jan 2024; v4 14 Nov 2024, used here), Zhu, Dai, Sui. Published at COLING 2025, pp. 693–709: [2025.coling-main.47](https://aclanthology.org/2025.coling-main.47/) |
 | Code | [solitaryzero/NumProbe](https://github.com/solitaryzero/NumProbe) |
-| Commit | Not recorded (no baseline run yet). Inspected snapshot `58d665128a73981d97dca0c9108441a5dce9e8cc` ("initial commit", 14 Nov 2024; the repo's only commit, no tags), from the vendored clone (`data/vendored_repos.json`). It is the code the smoke test ran, not yet confirmed as the commit of a baseline run |
+| Commit | `58d665128a73981d97dca0c9108441a5dce9e8cc` ("initial commit", 14 Nov 2024; the repo's only commit, no tags). The baseline machine checked it out from GitHub and verified `git rev-parse HEAD`; the same SHA is vendored in `external/numbers-linear/` (`data/vendored_repos.json`) |
 | License | MIT (GitHub API `spdx_id`; LICENSE file present) |
 | Data / weights | Released in the repo: `data/raw.jsonl` (Fig 2/3; 9,000 rows, sha256 `03e8a841d235954365adad65a7603668ba4e8ec15e0cc34165dc9eb59d2d8e2f`). Other files: `4.jsonl` `014694aa…`, `8.jsonl` `1927c0dd…`, `control.jsonl` `f97ff275…`, `hard.jsonl` `dff05d48…`, `subtraction.jsonl` `bfde318e…`. Weights (pinned here, not by upstream): `meta-llama/Llama-2-7b-hf@01c7f73d771dfac7d292323805ebc428287df4f9`, `meta-llama/Llama-2-13b-hf@5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1`, `mistralai/Mistral-7B-v0.1@27d67f1b5f57dc0953326b2601d68371d40ea8da`. Smoke-test model: `JackFram/llama-160m@aca9b687d1425f863dcf5de9a4c96e3fe36266dd` |
-| Activation cache | None yet. Planned: `hf://buckets/JinesisAutoInterp/generalizable-interpretability/numbers-linear/baseline/<model>/public/` |
+| Activation cache | Public code (upstream extraction, restaged): `hf://buckets/JinesisAutoInterp/generalizable-interpretability/numbers-linear/baseline/{llama-2-7b,llama-2-13b,mistral-7b}/public/`. Each holds `cache/raw__{train,val,test}__{n1,n2,last}/layer_XX.npy` (fp32, `hidden_states[XX]`, XX = 00..L, one JSON sidecar per layer with revision, commit and sha256, plus `index.npz`), `probes/fig2/ridge_<target>_<site>_layer_XX.pth` (`nn.Linear(hidden, 1)` copies of the upstream ridge probes, with sidecars), and `run/` (upstream `*_processed.data` with generations and parsed answers, `results.json` per target, `coefficient_scores.json`, logs). Sizes 14.6 / 22.7 / 14.6 GB, upload verified by a size-only re-plan with 0 pending files. Merged figures and all logs: `.../numbers-linear/baseline/merged/public/` |
 | Paper values | `data/results/numbers-linear/paper_targets.csv`: Fig 2 (ρ, R²; 6 panels × 3 models, 624 rows) and Fig 3 (AAcc, MSE; 624 rows), read from the vector figure PDFs in the arXiv source (tarball sha256 `bd348c36…b479a`). Fig 2 by `data/results/candidate-targets/build_candidate_targets.py`, Fig 3 by `scripts/numbers_linear/digitize_fig3.py`. Exact up to float rounding (`value_type = vector_pdf`) |
-| Run entry points | Upstream `scripts/get_embeds.sh`, `refactor_embeds.sh`, `probe.sh`, `analyze.sh`, `draw.sh` (the `src/` scripts they call). Ours: `scripts/numbers_linear/smoke_test.sh` (run), `gpu_run.sh` (draft, not run), `fig2_rows.py`, `restage_cache.py`, `trivial_baselines.py`, `check_tokenizers.py`, `requirements.txt` |
+| Run entry points | Upstream `src/get_embeds.py`, `refactor_embeds.py`, `prober.py`, `analysis.py`, `draw.py` with the arguments of `scripts/{get_embeds,refactor_embeds,probe,analyze,draw}.sh`, unmodified, driven by `scripts/numbers_linear/run_machine.sh` through the runtime shim `compact_shim.py` (storage only, see Deviations). Upload and cleanup: `upload_model.sh`. Scoring: `fig2_rows.py`, `compare.py`, figure `figures.py`. Also `smoke_test.sh`, `restage_cache.py`, `export_probes.py`, `trivial_baselines.py`, `check_tokenizers.py`, `requirements.txt`. `gpu_run.sh` is the superseded draft plan |
+| Run | 23 Dec 2026, 03:26–09:56 UTC, one Vast.ai A100 SXM4 80 GB (256 vCPU, 1 TB RAM), $1.41/h, about 6.5 h ≈ **$9.2** for this machine. Environment pins as `requirements.txt`; the machine's `pip freeze` is in `data/results/numbers-linear/baseline_run/pip_freeze.txt` (torch 2.5.1 + CUDA 12.4 wheels, transformers 4.46.2, scikit-learn 1.3.2, numpy 1.26.4) |
 
 Registry: `data/upstream_repos.csv`.
 
@@ -180,28 +182,82 @@ confirms both the restaging and the layer mapping (upstream ℓ = `hidden_states
 
 ## Replication
 
-Not run. GPU plan:
+Independent rerun from the models (not a released-artifact diagnostic: nothing was released). Upstream
+code at `58d6651`, the paper's three models at pinned revisions, `raw.jsonl` with its fixed splits, fp32,
+greedy decoding with 30 new tokens, `Ridge(alpha=0.1)` on log2, and test-split metrics with upstream's own
+definitions. The paper values are the vector-exact Fig 2/3 curves (`paper_targets.csv`). Cells:
+`data/results/numbers-linear/fig2_fig3_replication.csv`. Per-panel summary: `fig2_fig3_summary.csv`. Raw
+upstream rows: `baseline_run/fig2_rows_<model>.csv`. Figure: `figures/numbers-linear/paper_vs_replication.png`.
 
-### Run plan
+### Deviations from the authors' run
 
-`scripts/numbers_linear/gpu_run.sh` (draft) runs upstream unchanged per model: `get_embeds.py` (fp32,
-greedy, 30 new tokens, batch 1) → `refactor_embeds.py` → `prober.py` → `analysis.py --split test
---target all` → `fig2_rows.py`. It then restages the three Fig-2 sites into the bucket layout
-(`restage_cache.py`), and finally runs `draw.py --tasks main,accuracy`. Each model's CPU stage (ridge fits)
-runs in the background while the next model extracts.
+1. **Storage only (`compact_shim.py`).** Upstream `get_embeds.py` writes every prompt position. The
+   shim wraps its `np.save` at runtime to keep positions from the last digit of a onward, which are the
+   only ones `prober.py` and `analysis.py` read. It pads them back with zero rows when they are read. No
+   upstream file is edited. On the CPU smoke slice, `results.json` for a, b and o and
+   `coefficient_scores.json` were byte-identical with and without the shim. It cut the dump to about
+   70 GB per 7B model, which fits the 250 GB disk.
+2. **Concurrency.** Llama-2-7B and Mistral-7B were extracted at the same time on the one GPU (two
+   processes, batch 1 each). Llama-2-13B ran after them. Each prompt is still processed alone, so the
+   computation is the same as running the models one after another.
+3. **Environment.** Our pins (`requirements.txt`). Upstream declares none; scikit-learn ≤ 1.3 is required
+   (Release Audit).
+4. **Hardware.** A100 SXM4 instead of 4× RTX 3090. Every model fits on one card in fp32, so nothing was
+   sharded.
 
-| Item | Estimate |
-| :--- | :--- |
-| Prompts | 9,000 per model (all splits; train is needed for the probes), 3 models |
-| Extraction size (raw upstream dump, fp32, all positions, L+1 layers) | Mean prompt ≈ 27 tokens. Llama-2-7B ≈ 9,000 × 27 × 4,096 × 4 B × 33 ≈ 131 GB; Mistral-7B ≈ 136 GB; Llama-2-13B ≈ 9,000 × 27 × 5,120 × 4 B × 41 ≈ 204 GB. About 470 GB in total; peak on disk about 400 GB when one model's dump overlaps the next, plus weights |
-| Restaged cache (3 sites: `<n1>`, `<n2>`, last; fp32, every layer) | ≈ 14.6 GB (7B), 22.7 GB (13B), 14.6 GB (Mistral): about 52 GB to the bucket |
-| GPU | 1× A100 80 GB (fp32 13B = 52 GB of weights; it does not fit on a 40 GB card). Disk ≥ 600 GB. Vast.ai through remote-kernels; verified 80 GB A100 offers were about $0.80/h on 22 Dec 2026 |
-| GPU time | Batch-1 fp32 `generate` with hidden-state output: about 1 s/prompt (7B), 1.5 s/prompt (13B). Extraction ≈ 2.5 h + 2.5 h + 3.75 h ≈ 9 h (range 7–12 h; the paper reports 10–20 GPU-hours per model on RTX 3090s) |
-| CPU stage | Per model about 1,150 ridge fits (7,200 × 4,096, up to 10 positions × 4 targets × 32/40 layers), and `prober.py` re-reads each layer's ~3.2 GB train dump 4 times. Estimate 1–2 h, overlapped with the next extraction except for the last model |
-| Wall clock / cost | About 11–14 h on one A100 80 GB ≈ **$10–15**; budget $20 including setup and a retry |
-| Precision | fp32, as the code does. bf16 would be a deviation from the authors' setup: it needs a patch and changes o's labels (generation). If speed matters, run bf16 only as a labelled ablation |
+### Paper vs. replication
 
-### What the metrics can detect
+| Model | Fig 2 cells, max \|Δ\| (ρ, R² × a, b, o) | MSE on a, min: paper / repl. | AAcc on a, max | R² on o, min | R² on o, max | MSE on o, max |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Llama-2-7B | 0.0002 | 0.0204 (L4) / 0.0212 (L4) | 0.201 (L14) / 0.197 (L14) | 0.9150 (L24) / 0.9151 (L24) | 0.9664 (L4) / 0.9665 (L5) | 5.950 / 5.957 (L24) |
+| Llama-2-13B | 0.0009 | 0.0164 (L4) / 0.0173 (L4) | 0.201 (L5) / 0.202 (L5) | **0.6623 (L33) / 0.6625 (L33)** | 0.8910 (L10) / 0.8911 (L10) | 17.466 / 17.468 (L33) |
+| Mistral-7B | 0.0001 | 0.0007 (L30) / 0.0015 (L30) | 0.368 (L28) / 0.370 (L28) | 0.9228 (L0) / 0.9229 (L0) | 0.9998 (L16) / 0.9999 (L16) | 5.701 / 5.707 (L0) |
+
+Over all 1,248 cells (3 models × 4 metrics × 3 targets × every layer):
+
+- **Fig 2 (ρ, R²):** mean |Δ| 0.00004; largest 0.0009 (Llama-2-13B R² on o, layer 32).
+- **Fig 3 AAcc:** mean |Δ| 0.003. 311 of 312 cells are within 0.017. The outlier is **Mistral-7B AAcc on
+  a at the last layer: paper 0.282, replication 0.351 (+0.069), the worst cell**. The neighbouring layers
+  match within 0.011. At the same layer the replication's MSE is also lower than the paper's, even after
+  the digitization offset (next item) is added back: 0.0031 vs 0.0047. So Mistral's last layer
+  (`hidden_states[32]`, after the final RMSNorm) decodes slightly better in our run. The cause is not
+  established; fp32 kernel or library differences would be amplified at that site, but this was not
+  tested.
+- **Fig 3 MSE:** mean |Δ| 0.003. The replication sits above the paper by a near-constant amount in every
+  model and layer: median +0.00082 (a), +0.00085 (b), +0.0058 (o). That is about 0.03 % of each panel's
+  y-axis range, the same fraction in every panel, so it is a y-intercept error in the vector digitization,
+  not a difference in the probes. After subtracting it, the largest MSE deviation is 0.004 on a/b
+  (Llama-2-13B) and 0.04 on o (Llama-2-13B, where MSE runs 5.6–17.5). The offset matters only where the
+  MSE itself is about 0.001, at Mistral's late layers. That is why the paper and replication curves for
+  Mistral look different on a log axis (paper 0.0007, replication 0.0015 at layer 30).
+- **Shape:** the best layer agrees in every discriminative panel: MSE minimum at layer 4 (Llama-2-7B),
+  layers 3–4 (13B) and layer 30 (Mistral); AAcc peak at 14 / 5 / 28; R²(o) dip at 24 / 33 / 0.
+- **Generations:** the o labels the model generated are close enough to the authors' that R² on o matches
+  within 0.0009 at every layer. Test answers that parse: 899 / 899 / 900 of 900; exactly correct: 347 /
+  516 / 751 (Llama-2-7B / 13B / Mistral).
+
+Against the model-free references (`trivial_baselines.csv`):
+
+- **ρ and R² for a and b** do not discriminate. The digit-count predictor already scores 0.9991 / 0.990,
+  and on the smoke test a 160M model with 360 training prompts scores 0.9997 / 0.996.
+- **MSE** does discriminate. The best-layer probes have MSE 2.8 % (Llama-2-7B), 2.3 % (13B) and 0.2 %
+  (Mistral) of the digit-count predictor's 0.76. That gives an approximate within-length R² of 0.97 /
+  0.98 / 0.998: the probes recover the value within a digit count, not just its length.
+- **AAcc** (0.20 / 0.20 / 0.37 against 0.009) shows the same thing. It also shows that the encoding is
+  far from exact: even at Mistral's best layer, 63 % of operands are decoded more than 1 % off.
+
+**Verdict: Replicated.** All three models, all four metrics, all three targets, every layer. Mean |Δ| is
+0.0016 and the largest is 0.069 (Mistral AAcc on a, last layer, the one cell outside 0.02). This covers
+the discriminative cells: Fig 3 MSE and AAcc, and Llama-2-13B's R²(o) dip to 0.66. The pre-registered
+rule is met in every model; the only miss is that one last-layer AAcc cell (0.069 > 0.05). Comparability:
+direct for Fig 2 and Fig 3 AAcc (vector-exact paper values). For Fig 3 MSE it is direct up to a
+documented digitization offset of about 0.03 % of the axis range. The run used the released code path,
+unchanged, with a storage-only shim. Not covered: Fig 4–5 (patterns and position heatmaps), the MLP
+probes, subtraction and the other appendices, and the intervention sections (out of scope). The run also
+does not address what the replication shows about the claim: high ρ/R² is mostly digit count, and
+"linear" holds to about 3–11 % RMS relative error at the best layer (√MSE in log2 units), not exact values.
+
+### What the metrics can detect (written before the run)
 
 The ρ and R² panels for a and b saturate. A probe that knows only the digit count already reaches ρ = 0.9991
 and R² = 0.990 (`trivial_baselines.csv`), and the paper's curves sit between 0.991 and 1.000 after layer 0.
@@ -225,7 +281,7 @@ greedy answer change the labels themselves.
 
 ## Cross-model Extension
 
-Not run; only after the baseline is recovered (spec §2.6). Proposal:
+Not run. The baseline is recovered, so an extension may now run (spec §2.6). Proposal:
 
 - **Held fixed:** `raw.jsonl` and its splits, prompt string, the three feature sites, Ridge α = 0.1 on
   log2, test-split metrics with upstream's definitions, fp32, greedy 30 tokens.
@@ -242,9 +298,21 @@ Not run; only after the baseline is recovered (spec §2.6). Proposal:
 
 ## Blockers and open items
 
-- Nothing blocks the run. Llama-2 weights are gated; access works with the project HF token (tokenizers
-  downloaded on 22 Dec 2026).
-- Not verified: the GPU timings above, which are estimates and not measured; whether the authors'
-  transformers version produced the same greedy answers (it affects only o); and whether the paper's
-  figures used the same `raw.jsonl` as released (assumed, since `get_embeds.sh` reads it).
-- Not yet registered in the README or the cross-study tables (spec §2.9). That waits for a verdict.
+- None blocking.
+- **Run notes.**
+  - The first launch failed at once because the image has no `/usr/bin/time`. It was removed from the
+    driver and relaunched, with about 1 minute lost.
+  - The driver's upload step wrote its log to a relative path after a `cd`, so its own uploads failed.
+  - Each model was instead uploaded by `upload_model.sh` (dry-run plan, sync, size-only verify) before its
+    dump was deleted.
+  - Both bugs are fixed in the committed `run_machine.sh`, which has not been rerun.
+- **Not verified:**
+  - the cause of the Mistral last-layer AAcc gap;
+  - the paper's overall o accuracy (appendix figure, not digitized), so it is not compared;
+  - that the paper used this exact `raw.jsonl`. This is assumed, because `get_embeds.sh` reads it and
+    every curve matches.
+- **Figure audit.** `scripts/figstyle.py`'s audit reports "outside canvas" and overlap problems for
+  `paper_vs_replication.png`. The rendered PNG was checked by eye and shows no clipping or overlap. I did
+  not find out why the audit flags it.
+- **Not yet registered** in the README or the cross-study tables (spec §2.9); the coordinator registers the
+  study.

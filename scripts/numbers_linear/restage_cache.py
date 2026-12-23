@@ -9,7 +9,8 @@ Output <out_dir>/cache/raw__{split}__{site}/layer_{k:02d}.npy (+ .json sidecar),
        site last = last prompt token       (special_positions[4])
 Upstream layer index l in prober/analysis/draw equals k - 1 here (upstream skips the embedding layer).
 
-Usage: python restage_cache.py <emb_dir> <out_dir> <model_id> <revision> <num_layers> <dtype> <upstream_commit>
+Usage: python restage_cache.py <emb_dir> <out_dir> <model_id> <revision> <num_layers> <dtype> <upstream_commit> [compact]
+  compact: the .embeds arrays were written by compact_shim.py (X[a_last:]), so row = position - a_last.
 """
 import hashlib
 import json
@@ -20,6 +21,7 @@ import numpy as np
 
 emb, out, model_id, rev, L, dtype, commit = sys.argv[1:8]
 L = int(L)
+COMPACT = len(sys.argv) > 8 and sys.argv[8] == "compact"
 SITES = {"n1": 1, "n2": 3, "last": 4}
 
 
@@ -34,6 +36,7 @@ def sha256(p):
 for split in ["train", "val", "test"]:
     recs = [json.loads(l) for l in open(os.path.join(emb, f"{split}_processed.data"), encoding="utf-8")]
     pos = {s: np.array([r["special_positions"][i] for r in recs]) for s, i in SITES.items()}
+    off = np.array([r["special_positions"][1] for r in recs]) if COMPACT else np.zeros(len(recs), dtype=int)
     for site in SITES:
         d = os.path.join(out, "cache", f"raw__{split}__{site}")
         os.makedirs(d, exist_ok=True)
@@ -49,8 +52,9 @@ for split in ["train", "val", "test"]:
         with open(os.path.join(emb, f"{split}_layer_{k}.embeds"), "rb") as fh:
             for j in range(len(recs)):
                 X = np.load(fh)
+                assert X.shape[0] == pos["last"][j] + 1 - off[j], (split, k, j, X.shape)
                 for s in SITES:
-                    arrs[s].append(X[pos[s][j]])
+                    arrs[s].append(X[pos[s][j] - off[j]])
         for s in SITES:
             d = os.path.join(out, "cache", f"raw__{split}__{s}")
             p = os.path.join(d, f"layer_{k:02d}.npy")
