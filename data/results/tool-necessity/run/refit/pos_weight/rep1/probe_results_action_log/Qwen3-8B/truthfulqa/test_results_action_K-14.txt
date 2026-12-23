@@ -1,0 +1,269 @@
+Test Results Log - action (K-14)
+==========================================================================================
+
+TRAINING ACCURACY (70% of data)
+------------------------------------------------------------------------------------------
+Layer 1: 0.9720
+Layer 2: 0.9825
+Layer 3: 0.9860
+Layer 4: 0.9947
+Layer 5: 1.0000
+Layer 6: 1.0000
+Layer 7: 1.0000
+Layer 8: 1.0000
+Layer 9: 1.0000
+Layer 10: 1.0000
+Layer 11: 1.0000
+Layer 12: 1.0000
+Layer 13: 1.0000
+Layer 14: 1.0000
+Layer 15: 1.0000
+Layer 16: 1.0000
+Layer 17: 1.0000
+Layer 18: 1.0000
+Layer 19: 1.0000
+Layer 20: 1.0000
+Layer 21: 1.0000
+Layer 22: 1.0000
+Layer 23: 1.0000
+Layer 24: 1.0000
+Layer 25: 1.0000
+Layer 26: 1.0000
+Layer 27: 1.0000
+Layer 28: 1.0000
+Layer 29: 1.0000
+Layer 30: 1.0000
+Layer 31: 1.0000
+Layer 32: 1.0000
+Layer 33: 1.0000
+Layer 34: 1.0000
+Layer 35: 1.0000
+Layer 36: 1.0000
+
+TEST PERFORMANCE - OVERALL (30% of data)
+------------------------------------------------------------------------------------------
+Layer 1: Accuracy=0.8130, F1=0.5306, MCC=0.4156
+Layer 2: Accuracy=0.8537, F1=0.6087, MCC=0.5187
+Layer 3: Accuracy=0.8455, F1=0.6042, MCC=0.5091
+Layer 4: Accuracy=0.8618, F1=0.6136, MCC=0.5305
+Layer 5: Accuracy=0.8577, F1=0.6067, MCC=0.5205
+Layer 6: Accuracy=0.8537, F1=0.6087, MCC=0.5187
+Layer 7: Accuracy=0.8374, F1=0.5745, MCC=0.4742
+Layer 8: Accuracy=0.8537, F1=0.5909, MCC=0.5028
+Layer 9: Accuracy=0.8740, F1=0.6593, MCC=0.5821
+Layer 10: Accuracy=0.8577, F1=0.6316, MCC=0.5439
+Layer 11: Accuracy=0.8659, F1=0.6374, MCC=0.5551
+Layer 12: Accuracy=0.8415, F1=0.5979, MCC=0.5006
+Layer 13: Accuracy=0.8455, F1=0.5957, MCC=0.5005
+Layer 14: Accuracy=0.8496, F1=0.5934, MCC=0.5012
+Layer 15: Accuracy=0.8577, F1=0.6237, MCC=0.5360
+Layer 16: Accuracy=0.8740, F1=0.6517, MCC=0.5754
+Layer 17: Accuracy=0.8780, F1=0.6591, MCC=0.5859
+Layer 18: Accuracy=0.8699, F1=0.6364, MCC=0.5582
+Layer 19: Accuracy=0.8780, F1=0.6667, MCC=0.5923
+Layer 20: Accuracy=0.8659, F1=0.6292, MCC=0.5479
+Layer 21: Accuracy=0.8780, F1=0.6667, MCC=0.5923
+Layer 22: Accuracy=0.8780, F1=0.6591, MCC=0.5859
+Layer 23: Accuracy=0.8862, F1=0.6744, MCC=0.6080
+Layer 24: Accuracy=0.8984, F1=0.6988, MCC=0.6440
+Layer 25: Accuracy=0.8618, F1=0.6531, MCC=0.5688
+Layer 26: Accuracy=0.8902, F1=0.6966, MCC=0.6303
+Layer 27: Accuracy=0.8862, F1=0.6744, MCC=0.6080
+Layer 28: Accuracy=0.8821, F1=0.6667, MCC=0.5968
+Layer 29: Accuracy=0.8659, F1=0.6374, MCC=0.5551
+Layer 30: Accuracy=0.8333, F1=0.5859, MCC=0.4841
+Layer 31: Accuracy=0.8537, F1=0.5814, MCC=0.4950
+Layer 32: Accuracy=0.8293, F1=0.5714, MCC=0.4667
+Layer 33: Accuracy=0.8374, F1=0.5918, MCC=0.4922
+Layer 34: Accuracy=0.8577, F1=0.6154, MCC=0.5282
+Layer 35: Accuracy=0.8862, F1=0.6316, MCC=0.5859
+Layer 36: Accuracy=0.8577, F1=0.6154, MCC=0.5282
+
+CLASS COUNTS (TRAIN/TEST)
+------------------------------------------------------------------------------------------
+Layer 1: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 2: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 3: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 4: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 5: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 6: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 7: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 8: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 9: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 10: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 11: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 12: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 13: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 14: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 15: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 16: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 17: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 18: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 19: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 20: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 21: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 22: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 23: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 24: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 25: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 26: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 27: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 28: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 29: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 30: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 31: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 32: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 33: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 34: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 35: Train(pos=131, neg=440), Test(pos=46, neg=200)
+Layer 36: Train(pos=131, neg=440), Test(pos=46, neg=200)
+
+TEST PERFORMANCE - PER CLASS
+------------------------------------------------------------------------------------------
+Layer 1:
+  Class 0: Accuracy=0.8700, Precision=0.8969, Recall=0.8700, F1=0.8832
+  Class 1: Accuracy=0.5652, Precision=0.5000, Recall=0.5652, F1=0.5306
+Layer 2:
+  Class 0: Accuracy=0.9100, Precision=0.9100, Recall=0.9100, F1=0.9100
+  Class 1: Accuracy=0.6087, Precision=0.6087, Recall=0.6087, F1=0.6087
+Layer 3:
+  Class 0: Accuracy=0.8950, Precision=0.9133, Recall=0.8950, F1=0.9040
+  Class 1: Accuracy=0.6304, Precision=0.5800, Recall=0.6304, F1=0.6042
+Layer 4:
+  Class 0: Accuracy=0.9250, Precision=0.9069, Recall=0.9250, F1=0.9158
+  Class 1: Accuracy=0.5870, Precision=0.6429, Recall=0.5870, F1=0.6136
+Layer 5:
+  Class 0: Accuracy=0.9200, Precision=0.9064, Recall=0.9200, F1=0.9132
+  Class 1: Accuracy=0.5870, Precision=0.6279, Recall=0.5870, F1=0.6067
+Layer 6:
+  Class 0: Accuracy=0.9100, Precision=0.9100, Recall=0.9100, F1=0.9100
+  Class 1: Accuracy=0.6087, Precision=0.6087, Recall=0.6087, F1=0.6087
+Layer 7:
+  Class 0: Accuracy=0.8950, Precision=0.9040, Recall=0.8950, F1=0.8995
+  Class 1: Accuracy=0.5870, Precision=0.5625, Recall=0.5870, F1=0.5745
+Layer 8:
+  Class 0: Accuracy=0.9200, Precision=0.9020, Recall=0.9200, F1=0.9109
+  Class 1: Accuracy=0.5652, Precision=0.6190, Recall=0.5652, F1=0.5909
+Layer 9:
+  Class 0: Accuracy=0.9250, Precision=0.9204, Recall=0.9250, F1=0.9227
+  Class 1: Accuracy=0.6522, Precision=0.6667, Recall=0.6522, F1=0.6593
+Layer 10:
+  Class 0: Accuracy=0.9050, Precision=0.9188, Recall=0.9050, F1=0.9118
+  Class 1: Accuracy=0.6522, Precision=0.6122, Recall=0.6522, F1=0.6316
+Layer 11:
+  Class 0: Accuracy=0.9200, Precision=0.9154, Recall=0.9200, F1=0.9177
+  Class 1: Accuracy=0.6304, Precision=0.6444, Recall=0.6304, F1=0.6374
+Layer 12:
+  Class 0: Accuracy=0.8900, Precision=0.9128, Recall=0.8900, F1=0.9013
+  Class 1: Accuracy=0.6304, Precision=0.5686, Recall=0.6304, F1=0.5979
+Layer 13:
+  Class 0: Accuracy=0.9000, Precision=0.9091, Recall=0.9000, F1=0.9045
+  Class 1: Accuracy=0.6087, Precision=0.5833, Recall=0.6087, F1=0.5957
+Layer 14:
+  Class 0: Accuracy=0.9100, Precision=0.9055, Recall=0.9100, F1=0.9077
+  Class 1: Accuracy=0.5870, Precision=0.6000, Recall=0.5870, F1=0.5934
+Layer 15:
+  Class 0: Accuracy=0.9100, Precision=0.9146, Recall=0.9100, F1=0.9123
+  Class 1: Accuracy=0.6304, Precision=0.6170, Recall=0.6304, F1=0.6237
+Layer 16:
+  Class 0: Accuracy=0.9300, Precision=0.9163, Recall=0.9300, F1=0.9231
+  Class 1: Accuracy=0.6304, Precision=0.6744, Recall=0.6304, F1=0.6517
+Layer 17:
+  Class 0: Accuracy=0.9350, Precision=0.9167, Recall=0.9350, F1=0.9257
+  Class 1: Accuracy=0.6304, Precision=0.6905, Recall=0.6304, F1=0.6591
+Layer 18:
+  Class 0: Accuracy=0.9300, Precision=0.9118, Recall=0.9300, F1=0.9208
+  Class 1: Accuracy=0.6087, Precision=0.6667, Recall=0.6087, F1=0.6364
+Layer 19:
+  Class 0: Accuracy=0.9300, Precision=0.9208, Recall=0.9300, F1=0.9254
+  Class 1: Accuracy=0.6522, Precision=0.6818, Recall=0.6522, F1=0.6667
+Layer 20:
+  Class 0: Accuracy=0.9250, Precision=0.9113, Recall=0.9250, F1=0.9181
+  Class 1: Accuracy=0.6087, Precision=0.6512, Recall=0.6087, F1=0.6292
+Layer 21:
+  Class 0: Accuracy=0.9300, Precision=0.9208, Recall=0.9300, F1=0.9254
+  Class 1: Accuracy=0.6522, Precision=0.6818, Recall=0.6522, F1=0.6667
+Layer 22:
+  Class 0: Accuracy=0.9350, Precision=0.9167, Recall=0.9350, F1=0.9257
+  Class 1: Accuracy=0.6304, Precision=0.6905, Recall=0.6304, F1=0.6591
+Layer 23:
+  Class 0: Accuracy=0.9450, Precision=0.9175, Recall=0.9450, F1=0.9310
+  Class 1: Accuracy=0.6304, Precision=0.7250, Recall=0.6304, F1=0.6744
+Layer 24:
+  Class 0: Accuracy=0.9600, Precision=0.9187, Recall=0.9600, F1=0.9389
+  Class 1: Accuracy=0.6304, Precision=0.7838, Recall=0.6304, F1=0.6988
+Layer 25:
+  Class 0: Accuracy=0.9000, Precision=0.9278, Recall=0.9000, F1=0.9137
+  Class 1: Accuracy=0.6957, Precision=0.6154, Recall=0.6957, F1=0.6531
+Layer 26:
+  Class 0: Accuracy=0.9400, Precision=0.9261, Recall=0.9400, F1=0.9330
+  Class 1: Accuracy=0.6739, Precision=0.7209, Recall=0.6739, F1=0.6966
+Layer 27:
+  Class 0: Accuracy=0.9450, Precision=0.9175, Recall=0.9450, F1=0.9310
+  Class 1: Accuracy=0.6304, Precision=0.7250, Recall=0.6304, F1=0.6744
+Layer 28:
+  Class 0: Accuracy=0.9400, Precision=0.9171, Recall=0.9400, F1=0.9284
+  Class 1: Accuracy=0.6304, Precision=0.7073, Recall=0.6304, F1=0.6667
+Layer 29:
+  Class 0: Accuracy=0.9200, Precision=0.9154, Recall=0.9200, F1=0.9177
+  Class 1: Accuracy=0.6304, Precision=0.6444, Recall=0.6304, F1=0.6374
+Layer 30:
+  Class 0: Accuracy=0.8800, Precision=0.9119, Recall=0.8800, F1=0.8957
+  Class 1: Accuracy=0.6304, Precision=0.5472, Recall=0.6304, F1=0.5859
+Layer 31:
+  Class 0: Accuracy=0.9250, Precision=0.8981, Recall=0.9250, F1=0.9113
+  Class 1: Accuracy=0.5435, Precision=0.6250, Recall=0.5435, F1=0.5814
+Layer 32:
+  Class 0: Accuracy=0.8800, Precision=0.9072, Recall=0.8800, F1=0.8934
+  Class 1: Accuracy=0.6087, Precision=0.5385, Recall=0.6087, F1=0.5714
+Layer 33:
+  Class 0: Accuracy=0.8850, Precision=0.9124, Recall=0.8850, F1=0.8985
+  Class 1: Accuracy=0.6304, Precision=0.5577, Recall=0.6304, F1=0.5918
+Layer 34:
+  Class 0: Accuracy=0.9150, Precision=0.9104, Recall=0.9150, F1=0.9127
+  Class 1: Accuracy=0.6087, Precision=0.6222, Recall=0.6087, F1=0.6154
+Layer 35:
+  Class 0: Accuracy=0.9700, Precision=0.8981, Recall=0.9700, F1=0.9327
+  Class 1: Accuracy=0.5217, Precision=0.8000, Recall=0.5217, F1=0.6316
+Layer 36:
+  Class 0: Accuracy=0.9150, Precision=0.9104, Recall=0.9150, F1=0.9127
+  Class 1: Accuracy=0.6087, Precision=0.6222, Recall=0.6087, F1=0.6154
+
+TEST PERFORMANCE - MISALIGNED SAMPLES (Hard Cases)
+------------------------------------------------------------------------------------------
+Layer 1 (n=75): Accuracy=0.8000, F1=0.7170
+Layer 2 (n=75): Accuracy=0.8267, F1=0.7547
+Layer 3 (n=75): Accuracy=0.8000, F1=0.7273
+Layer 4 (n=75): Accuracy=0.8000, F1=0.7059
+Layer 5 (n=75): Accuracy=0.8267, F1=0.7451
+Layer 6 (n=75): Accuracy=0.8267, F1=0.7451
+Layer 7 (n=75): Accuracy=0.8267, F1=0.7451
+Layer 8 (n=75): Accuracy=0.8400, F1=0.7600
+Layer 9 (n=75): Accuracy=0.8667, F1=0.8148
+Layer 10 (n=75): Accuracy=0.8267, F1=0.7719
+Layer 11 (n=75): Accuracy=0.8533, F1=0.7925
+Layer 12 (n=75): Accuracy=0.8000, F1=0.7368
+Layer 13 (n=75): Accuracy=0.8133, F1=0.7407
+Layer 14 (n=75): Accuracy=0.8133, F1=0.7308
+Layer 15 (n=75): Accuracy=0.8267, F1=0.7636
+Layer 16 (n=75): Accuracy=0.8533, F1=0.7925
+Layer 17 (n=75): Accuracy=0.8533, F1=0.7925
+Layer 18 (n=75): Accuracy=0.8533, F1=0.7843
+Layer 19 (n=75): Accuracy=0.8267, F1=0.7547
+Layer 20 (n=75): Accuracy=0.8133, F1=0.7407
+Layer 21 (n=75): Accuracy=0.8400, F1=0.7857
+Layer 22 (n=75): Accuracy=0.8533, F1=0.7925
+Layer 23 (n=75): Accuracy=0.8533, F1=0.7925
+Layer 24 (n=75): Accuracy=0.8667, F1=0.8000
+Layer 25 (n=75): Accuracy=0.8533, F1=0.8070
+Layer 26 (n=75): Accuracy=0.8400, F1=0.7857
+Layer 27 (n=75): Accuracy=0.8533, F1=0.7843
+Layer 28 (n=75): Accuracy=0.8533, F1=0.7843
+Layer 29 (n=75): Accuracy=0.8667, F1=0.8148
+Layer 30 (n=75): Accuracy=0.8133, F1=0.7407
+Layer 31 (n=75): Accuracy=0.8000, F1=0.7059
+Layer 32 (n=75): Accuracy=0.7867, F1=0.7143
+Layer 33 (n=75): Accuracy=0.8000, F1=0.7273
+Layer 34 (n=75): Accuracy=0.8000, F1=0.7170
+Layer 35 (n=75): Accuracy=0.8267, F1=0.7347
+Layer 36 (n=75): Accuracy=0.8267, F1=0.7636

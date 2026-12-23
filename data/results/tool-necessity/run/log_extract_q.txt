@@ -1,0 +1,43 @@
+/workspace/tn/venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_hidden_states` is. When `return_dict_in_generate` is not `True`, `output_hidden_states` is ignored.
+  warnings.warn(
+necessary_called one-pass: 103 x 36 layers x 20 K in 4s
+necessary_Notcalled one-pass: 153 x 36 layers x 20 K in 5s
+unnecessary_called one-pass: 189 x 36 layers x 20 K in 6s
+unnecessary_Notcalled one-pass: 372 x 36 layers x 20 K in 12s
+STAGE_DONE Qwen/Qwen3-4B truthfulqa onepass
+/workspace/tn/venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_hidden_states` is. When `return_dict_in_generate` is not `True`, `output_hidden_states` is ignored.
+  warnings.warn(
+necessary_called one-pass: 253 x 36 layers x 20 K in 11s
+necessary_Notcalled one-pass: 581 x 36 layers x 20 K in 24s
+unnecessary_called one-pass: 481 x 36 layers x 20 K in 18s
+unnecessary_Notcalled one-pass: 2685 x 36 layers x 20 K in 103s
+STAGE_DONE Qwen/Qwen3-4B math_arithmetic_union onepass
+/workspace/tn/venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_hidden_states` is. When `return_dict_in_generate` is not `True`, `output_hidden_states` is ignored.
+  warnings.warn(
+necessary_called one-pass: 98 x 32 layers x 20 K in 6s
+necessary_Notcalled one-pass: 130 x 32 layers x 20 K in 6s
+unnecessary_called one-pass: 122 x 32 layers x 20 K in 6s
+unnecessary_Notcalled one-pass: 467 x 32 layers x 20 K in 23s
+STAGE_DONE meta-llama/Llama-3.1-8B-Instruct truthfulqa onepass
+/workspace/tn/venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_hidden_states` is. When `return_dict_in_generate` is not `True`, `output_hidden_states` is ignored.
+  warnings.warn(
+necessary_called one-pass: 419 x 32 layers x 20 K in 28s
+necessary_Notcalled one-pass: 1204 x 32 layers x 20 K in 65s
+unnecessary_called one-pass: 335 x 32 layers x 20 K in 21s
+unnecessary_Notcalled one-pass: 2042 x 32 layers x 20 K in 108s
+STAGE_DONE meta-llama/Llama-3.1-8B-Instruct math_arithmetic_union onepass
+/workspace/tn/venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_hidden_states` is. When `return_dict_in_generate` is not `True`, `output_hidden_states` is ignored.
+  warnings.warn(
+necessary_called one-pass: 58 x 28 layers x 20 K in 2s
+necessary_Notcalled one-pass: 164 x 28 layers x 20 K in 5s
+unnecessary_called one-pass: 104 x 28 layers x 20 K in 3s
+unnecessary_Notcalled one-pass: 491 x 28 layers x 20 K in 13s
+STAGE_DONE meta-llama/Llama-3.2-3B-Instruct truthfulqa onepass
+/workspace/tn/venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_hidden_states` is. When `return_dict_in_generate` is not `True`, `output_hidden_states` is ignored.
+  warnings.warn(
+necessary_called one-pass: 526 x 28 layers x 20 K in 15s
+necessary_Notcalled one-pass: 1559 x 28 layers x 20 K in 51s
+unnecessary_called one-pass: 600 x 28 layers x 20 K in 15s
+unnecessary_Notcalled one-pass: 1315 x 28 layers x 20 K in 39s
+STAGE_DONE meta-llama/Llama-3.2-3B-Instruct math_arithmetic_union onepass
+ALL_EXTRACTED

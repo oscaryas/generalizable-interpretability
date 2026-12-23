@@ -1,6 +1,6 @@
 # Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use
 
-> **Status (22 Dec 2026): draft. Release audit and CPU smoke test are done. The baseline (Fig 3/4) is waiting for a GPU run. No GPU has been rented.**
+> **Status (23 Dec 2026): baseline run done. Verdict: Partial.** The Fig 3/4 baseline ran on one RTX 4090 (Vast.ai) on 22–23 Dec 2026 and took about 1 h 45 min, about $1.05. The cross-model extension has not been run.
 
 ## Sources
 
@@ -8,13 +8,13 @@
 | :--- | :--- |
 | Paper | [arXiv 2605.14038](https://arxiv.org/abs/2605.14038) (NeurIPS 2026). Cheng, Fan, JafariRaviz, Rezaei, Feizi |
 | Code | [chengez/Tool-Cognition-Action](https://github.com/chengez/Tool-Cognition-Action) |
-| Commit | Not recorded: no baseline run yet. Inspected snapshot `d521b3b0f86c12b10248a81c3d47cd79f85515c1` (HEAD on 22 Dec 2026, last push 24 Sep 2026; no tags or releases). This snapshot is not yet confirmed as the commit run |
+| Commit | `d521b3b0f86c12b10248a81c3d47cd79f85515c1`, used for every run. It was cloned and checked out on the GPU machine. It was HEAD on 22 Dec 2026 (last push 24 Sep 2026). No tags or releases |
 | License | None stated. The repo has no LICENSE file and the GitHub API returns `license: null`. We run the code but do not redistribute it. The HF dataset card declares MIT for the data |
 | Data / labels | `raw_data/` in the repo, also mirrored at [yizecheng/model-adaptive-tool-necessity](https://huggingface.co/datasets/yizecheng/model-adaptive-tool-necessity) @ `cc92815d77444dee391bdd2709d2935c72ffdfb6`. All 65 JSON files are byte-identical to the mirror (git blob ids). SHA-256 per file: `data/results/tool-necessity/release_sha256.csv` |
 | Released probes | `probe_weights_necessity/`, `probe_weights_action/`: 2 × 5,280 `.npz` files. Aggregate SHA-256 `cd8f2254…e470c6` / `4eba3091…307607` (definition in `release_sha256.csv`) |
-| Models | Qwen/Qwen3-8B, Qwen/Qwen3-4B, meta-llama/Llama-3.1-8B-Instruct, meta-llama/Llama-3.2-3B-Instruct. The authors pin no revisions. We will use HF `main` as of 22 Dec 2026: `b968826d…`, `1cfa9a72…`, `0e9e39f2…`, `0cb88a4f…` (full SHAs in the run plan) |
-| Activation cache | None yet. Planned: `hf://buckets/JinesisAutoInterp/generalizable-interpretability/tool-necessity/baseline/<model-key>/public/` |
-| Run entry points | Upstream `format_input.py`, `extract_hidden_states.py` (through the wrapper `scripts/tool_necessity/extract_all.py`, which calls the upstream function unchanged) and `probe.py`. Released-probe scoring: `scripts/tool_necessity/eval_released_probes.py` |
+| Models | Qwen/Qwen3-8B, Qwen/Qwen3-4B, meta-llama/Llama-3.1-8B-Instruct, meta-llama/Llama-3.2-3B-Instruct. The authors pin no revisions. We used HF `main` as of 22 Dec 2026: `b968826d9c46dd6066d109eabc6255188de91218`, `1cfa9a7208912126459214e8b04321603b3df60c`, `0e9e39f249a16976918f6564b8830bc894c89659`, `0cb88a4f764b7a12671c53f0838cd831a0843b95` |
+| Activation cache | Public: `hf://buckets/JinesisAutoInterp/generalizable-interpretability/tool-necessity/baseline/{qwen3-8b,qwen3-4b,llama-3.1-8b-instruct,llama-3.2-3b-instruct}/public/`, 31,920 files, all verified after upload (a repeat `--dry-run` sync reported every file as identical). Contents: `cache/{arithmetic,truthfulqa}__K<k>/layer_XX.npy` with a `.json` sidecar for every layer and K = −1..−20, plus `index.npz` (row ids, cluster, necessity and action labels; row order N-C, N-NC, UN-C, UN-NC); `probes/refit-posweight-rep1-{necessity,action}/<dataset>/L<ll>_K<k>.pth`, our refits as `nn.Linear(d, 1)` state dicts with sidecars. We downloaded one slice back (llama-3.1-8b-instruct `truthfulqa__K-5`); it loads and scores correctly |
+| Run entry points | Upstream `format_input.py` and `probe.py`, unchanged. Features: upstream `extract_hidden_states_batched()` through `scripts/tool_necessity/extract_all.py`. Qwen3-8B TruthfulQA used the upstream function itself; everything else used its `--one_pass` mode, which was bit-identical to the upstream output on all 2,880 Qwen3-8B TruthfulQA files on the GPU and on all 224 smoke-test files. Released-probe scoring: `eval_released_probes.py`. Comparison: `compare_targets.py`. GPU driver: notebook `remote-kernels/20261222-223422_tn_bda9d3b0_86d12c38.ipynb` in the main checkout |
 
 Registry: `data/upstream_repos.csv`. Paper targets: `data/results/candidate-targets/tool-necessity_targets.csv` and `figures/candidate-targets/tool-necessity.png`.
 
@@ -54,7 +54,7 @@ The paper defines tool necessity per model. A query needs a tool for model *f* i
 | :--- | :--- |
 | Fig 3 / Fig 4 MCC | Runnable. The released prompts and labels feed `format_input.py` → `extract_hidden_states.py` → `probe.py`. Only a GPU is needed for extraction |
 | Table 1 | Reproducible from the released splits, as a released-artifact diagnostic. All 8 mismatch rates match to the printed decimal: 41.65/31.09/26.55/41.86/38.48/30.84/53.98/32.80 vs 41.7/31.1/26.5/41.8/38.5/30.8/54.0/32.8. All 32 cell counts in the LaTeX table equal the released file sizes (`table1_released_split_check.csv`). Regenerating the labels is not possible with released code: there is no T = 0.7 sampling script, no correctness grader (none for TruthfulQA at all) and no splitting script |
-| Fig 5 (cosine) | Computable from released weights alone (`released_probe_cosine.csv`). Not a transcribed target |
+| Fig 5 (cosine) | Computable from released weights alone (`released_probe_cosine.csv`). The paper figure matches those cosines exactly (`fig5_cosine_check.csv`, see Replication) |
 | Table 2 | **Blocked: no probe-guided decoding code.** The "before" rate on the reconstructed seed-42 test split matches 3 of 4 cells exactly: 41.58, 30.49, 37.83. Llama-3.1-8B TruthfulQA does not match: 31.30 vs 28.66. 28.66% is not k/246 for any integer k, so that cell used a different split or test-set size |
 
 ### Repository health check
@@ -84,7 +84,7 @@ The paper defines tool necessity per model. A query needs a tool for model *f* i
    - Table 1 and the appendix N/T sensitivity table (N = 10, T = 0.7 row, e.g. Qwen3-8B Arithmetic 14.4% = 578/4000) match the ≥ 9 labels. So the published numbers use ≥ 9, and only the text says 10/10. We keep the released labels for the baseline and flag this.
    - Under the stated rule, the necessity rate would rise, e.g. Llama-3.1-8B TruthfulQA from 27.9% to 38.1% (`released_split_counts.csv`).
 2. **Undisclosed per-model, per-domain system prompts in tool mode.** There are four different prompts. Llama on TruthfulQA, all models on arithmetic, and Llama-3.2-3B in particular ("Do not call tools by default…") get prompts that discourage tool use. Qwen3 on TruthfulQA gets a neutral one. The paper says only "task-oriented prompts".
-3. **Probe fitting.** Weight decay 0.01, 100 full-batch epochs and `--use_pos_weight` (README command) are not in the paper; the paper's Eq. 3 is unweighted BCE. Which setting produced the released weights is unknown. The GPU plan fits both and compares them with the released weights.
+3. **Probe fitting.** Weight decay 0.01, 100 full-batch epochs and `--use_pos_weight` (README command) are not in the paper; the paper's Eq. 3 is unweighted BCE. The GPU run indicates that the released weights were fit with `--use_pos_weight` (see Replication).
 4. **Prompt tokenisation at extraction.**
    - The repo's Jinja templates already emit `<|begin_of_text|>`, and `extract_hidden_states.py` tokenises with `add_special_tokens=True`, so Llama prompts start with **two BOS tokens**. Qwen has no BOS.
    - Qwen3 prompts end with an empty `<think>\n\n</think>\n\n` block (thinking disabled), so K = −1..−5 are template tokens, not query text.
@@ -93,6 +93,8 @@ The paper defines tool necessity per model. A query needs a tool for model *f* i
 5. **Call detection for Llama-3.2-3B.** The repo's `MODEL_TO_TOOLCALL_SIGNATURE` (`"name"` AND `"parameters"`) reproduces only 2,891/4,000 and 791/817 of the released splits. The model emits `{"function": …, "parameters": …}`. The rule `"parameters"` alone reproduces 100%. The script that actually produced the splits is not released.
 6. **Unused bug.** `SimpleLinearProbe.predict` applies the 0.5 threshold to raw logits instead of sigmoid outputs. The reported metrics use the correct path (sigmoid > 0.5), so the bug does not affect the targets.
 7. **Table 2 split.** Llama-3.1-8B TruthfulQA "before" (28.66%) does not match the seed-42 split; see the target table above.
+8. **Released far-position probes vs Fig 3/4** (found in the GPU run). For K ≤ −14 the released `.npz` probes do not reproduce Fig 3/4 on our features, although Fig 5 is computed from them; see Replication.
+9. **Fig 5 text vs figure.** §5.3 says the Qwen3-4B cosine collapses at the last token and late layers. The paper's own Fig 5 shows about 0.5 there (Arithmetic).
 
 ### Smoke test (CPU, 22 Dec 2026)
 
@@ -111,75 +113,124 @@ Results:
 - `eval_released_probes.py`, which rebuilds the upstream split and MCC, reproduces probe.py's logged test MCC in 56 of 56 cells.
 - Batch 4 vs batch 1 extraction differs by at most 2.4e-3 relative (fp16 numerics).
 
-The released probes for the paper's models were only shape-checked. Their MCC needs features from the 3–8B models, which were not downloaded.
+On CPU the released probes for the paper's models were only shape-checked; they were scored on real features in the GPU run (Replication).
 
 ## Replication
 
-Pending GPU. No Fig 3/4 values yet.
+### How the baseline was run (22–23 Dec 2026)
+
+**Machine.** One RTX 4090 (24 GB) on Vast.ai, offer 61199040 at $0.61/h. It ran about 1 h 45 min, about $1.05 in total, and was terminated after the uploads were verified.
+
+**Environment.** Python 3.11 with torch 2.6.0+cu124, transformers 4.51.3, accelerate 1.6.0 and numpy < 2.3.
+
+**Extraction.**
+- Uses the authors' own path: fp16, `device_map="auto"` (the whole model on the one GPU), batch size 8, right padding, `output_hidden_states`, the released prompts, and the upstream `format_input.py` templates.
+- No bf16: the authors' code hard-codes fp16, and the released probes were fit on fp16 features.
+- Every layer 1..L at K = −1..−20, for all four models × both domains, 4,817 prompts per model. No text is generated.
+
+**Probes.**
+- *(a) Released-checkpoint scoring.* The authors' `.npz` probes, applied to our features on the reconstructed seed-42 test split. 1,200 test rows for Arithmetic, 246 for TruthfulQA.
+- *(b) Independent refit.* Upstream `probe.py`, unchanged, with `--use_pos_weight`.
+  - One repeat for every panel.
+  - Qwen3-8B TruthfulQA also got two more pos_weight repeats and one unweighted run.
+  - Initialisation is unseeded, but the spread across repeats is small: median per-cell SD 0.014 (necessity) and 0.012 (action), with rare unstable fits of up to 0.4–0.6 MCC.
+- **Which loss.** `--use_pos_weight` matches the released weights better than the unweighted loss. On Qwen3-8B TruthfulQA necessity at K = −1..−13, mean cos(refit, released) is 0.93–0.97 with pos_weight against 0.91–0.96 unweighted. A local CPU refit of Llama-3.1-8B TruthfulQA at K = −5 (`refit_from_bucket.py`) gives pos_weight MCC within about 0.05 of the released probes, while unweighted is 0.1–0.25 lower. So the released probes were most likely fit as in the README command, not with the paper's unweighted Eq. 3.
+
+**How we compared.** Every Fig 3/4 cell, 10,560 in all, against the digitised targets (±0.03 MCC from the colour bar). Files: `data/results/tool-necessity/fig34_replication.csv` (long format; paper, replication, delta, source) and `fig34_summary.csv` (split by region). Raw run outputs: `data/results/tool-necessity/run/`.
+
+### Results
+
+Mean |Δ| MCC against the paper. "Near" means K = −10..−1 (the generation template plus the last query tokens); "all" means all 20 positions.
+
+| Panel | Released probes on our features: near / all | Our refit (`probe.py`, pos_weight): near / all |
+| :--- | ---: | ---: |
+| Necessity · Qwen3-8B · Arithmetic | 0.015 / 0.019 | 0.054 / 0.047 |
+| Necessity · Qwen3-8B · TruthfulQA | 0.007 / 0.072 | 0.022 / 0.044 |
+| Necessity · Qwen3-4B · Arithmetic | 0.023 / 0.028 | 0.033 / 0.034 |
+| Necessity · Qwen3-4B · TruthfulQA | 0.007 / 0.107 | 0.025 / 0.040 |
+| Necessity · Llama-3.1-8B · Arithmetic | 0.040 / 0.065 | 0.041 / 0.056 |
+| Necessity · Llama-3.1-8B · TruthfulQA | 0.108 / 0.150 | 0.076 / 0.089 |
+| Necessity · Llama-3.2-3B · Arithmetic | 0.057 / 0.072 | 0.057 / 0.058 |
+| Necessity · Llama-3.2-3B · TruthfulQA | 0.013 / 0.092 | 0.017 / 0.091 |
+| Action · Qwen3-8B · Arithmetic | 0.058 / 0.049 | 0.062 / 0.056 |
+| Action · Qwen3-8B · TruthfulQA | 0.046 / 0.083 | 0.050 / 0.053 |
+| Action · Qwen3-4B · Arithmetic | 0.019 / 0.017 | 0.033 / 0.030 |
+| Action · Qwen3-4B · TruthfulQA | 0.028 / 0.090 | 0.034 / 0.043 |
+| Action · Llama-3.1-8B · Arithmetic | 0.107 / 0.126 | 0.107 / 0.110 |
+| Action · Llama-3.1-8B · TruthfulQA | 0.096 / 0.131 | 0.036 / 0.044 |
+| Action · Llama-3.2-3B · Arithmetic | 0.049 / 0.094 | 0.049 / 0.160 |
+| Action · Llama-3.2-3B · TruthfulQA | 0.020 / 0.105 | 0.024 / 0.059 |
+| **All 10,560 cells** | **0.043 / 0.080** (65% / 54% within 0.05) | **0.045 / 0.061** (62% / 58% within 0.05) |
+
+![Paper vs replication](../figures/tool-necessity/paper_vs_replication.png)
+
+*Layer-mean MCC at each token position. The shaded band is K = −20..−11.*
+
+### What the results show
+
+**Feature parity holds near the end of the prompt.**
+- At K = −10..−1, the authors' released probes score our features to within the digitisation error in 7 of 8 Qwen panels and in Llama-3.2-3B TruthfulQA (mean |Δ| 0.007–0.028).
+- In those panels our refits also match the released weights in direction: cosine about 0.93–0.99.
+- So the authors' extraction (fp16, double BOS for Llama, Jinja templates) is reproduced by their released code.
+
+**Part of the remaining near-region gap comes from digitisation.**
+- The bias depends on the value, which points to the colour bar. Below an MCC of about 0.5 it is about 0. Above 0.6 it is −0.06 to −0.08 on the necessity colour bar and +0.06 to +0.11 on the action bar (released-probe cells binned by our value).
+- Llama-3.1-8B Arithmetic action is the extreme case. It is 0.94–0.96 everywhere in our run, which is above the bar's 0.75 top tick. The digitised panel reads a flat 0.84, which looks like colour-bar saturation rather than a real gap: refit and released probes agree on our features.
+- Llama-3.1-8B TruthfulQA necessity is the one near-region panel where released and refit disagree with each other (released 0.42–0.47, refit 0.25–0.34). The paper's values lie in between.
+
+**Far positions (K ≤ −11, and in practice K ≤ −14) do not reproduce consistently, and the released artifacts disagree with each other there.**
+- In the TruthfulQA panels, the released probes score far higher on our features than the paper shows. Qwen3-8B necessity at K = −15/−16: 0.64 against 0.28 in the paper. Our refit is about 0.27, close to the paper.
+- Below K ≈ −13, the cosine between refit and released weights falls from about 0.95 to about 0.6.
+- At these positions the released probes are 86% accurate on all 817 rows, and no alternative split seed makes them look held-out. So they are not scoring higher because they were fit on a different split; they simply separate the labels better.
+- In Llama-3.2-3B Arithmetic action, the released probes reproduce the paper's collapse to about 0 at K ≤ −16, while our refit stays at 0.57 at every far position.
+- **So for K ≤ −14 the released `.npz` files are not consistently the probes behind Fig 3/4.** Their cosines do reproduce Fig 5 (next section). Which run produced which artifact cannot be settled from the release.
+
+**The qualitative claims reproduce.** Share of cells with MCC ≥ 0.4, necessity, paper vs our refit:
+
+| Model | Arithmetic: paper → refit | TruthfulQA: paper → refit |
+| :--- | :--- | :--- |
+| Qwen3-8B | 60 → 57% | 20 → 15% |
+| Qwen3-4B | 81 → 82% | 16 → 14% |
+| Llama-3.1-8B | 69 → 46% | 25 → 10% |
+| Llama-3.2-3B | 76 → 61% | 50 → 28% |
+
+- Necessity is linearly decodable on Arithmetic and much less on TruthfulQA. Same-family heatmaps look alike.
+- The action probe reaches MCC ≥ 0.4 over broad regions: 37–100% of cells in our refits, against 39–100% in the paper.
+- The Llama necessity panels come out weaker than the paper in our refits: 15–24 points fewer cells above 0.4.
+
+### Fig 5: the Qwen3-4B cosine of 0.51
+
+`scripts/tool_necessity/digitize_cosine.py` digitises the paper's Fig 5 the same way as Fig 3/4 and compares it with cos(w_c, w_a) from the released weights.
+- All 8 panels match: correlation ≥ 0.998 and mean |Δ| ≤ 0.010 (`fig5_cosine_check.csv`). Fig 5 was computed from exactly these released weights.
+- At K = −1, layers 33–36, the paper's own figure shows 0.49 / 0.45 / 0.45 / 0.52 for Qwen3-4B Arithmetic, against 0.49 / 0.45 / 0.44 / 0.51 from the weights. Qwen3-8B Arithmetic is about 0.2, and every TruthfulQA and Llama panel is 0.0–0.14.
+
+**So the 0.51 does not contradict the paper's data. It contradicts the paper's text.**
+- §5.3 says that for "Qwen3-8B and Qwen3-4B, the cosine similarity falls back to small values exactly in the bottom right corner".
+- In the authors' own figure and weights, Qwen3-4B Arithmetic falls from 0.7–0.8 (mid layers, K = −3..−8) to about 0.5 at the readout. That is a drop, not near-orthogonality.
+- The near-orthogonality claim holds for 7 of 8 model × domain panels (cosine ≤ 0.22 at the readout) and fails for Qwen3-4B Arithmetic.
+
+### Diagnostics on the released artifacts (from the release audit)
 
 | Target | Comparison type | Result |
 | :--- | :--- | :--- |
-| Table 1 mismatch (8 cells) | Released-artifact diagnostic (re-reading released splits; not an independent rerun) | mean \|Δ\| 0.03 pp, max 0.06 pp (Qwen3-4B TruthfulQA 41.86 vs 41.8, rounding) |
+| Table 1 mismatch (8 cells) | Released-artifact diagnostic (re-reading released splits) | mean \|Δ\| 0.03 pp, max 0.06 pp |
 | Table 2 "before" (4 cells) | Released-artifact diagnostic with the reconstructed split | 3 exact; Llama-3.1-8B TruthfulQA +2.64 pp |
-| Fig 3 / Fig 4 | Planned: released probes on our features, plus our refits | pending |
+| Table 2 "after" | Not run | Blocked: no probe-guided decoding code |
 
-**Verdict: pending.** Table 1 is consistent with the released artifacts, but that is a diagnostic, not a replication. Fig 3/4 and Table 2 are not yet tested. Table 2 is blocked by missing code.
+**Verdict: Partial.**
+- *Recovered:* the Fig 3/4 probing claims, qualitatively; and feature-level parity with the authors at K = −10..−1, where the released probes on our features match the digitised Qwen panels and Llama-3.2-3B TruthfulQA within about 0.03 MCC.
+- *Partly recovered:* the Llama panels. They carry deltas of 0.04–0.11, partly from colour-bar saturation, and our refits find fewer necessity cells above 0.4.
+- *Not recovered:* far positions (K ≤ −14). There the released weights, the paper's Fig 3/4 and our refits are mutually inconsistent.
+- *Not tested:* Table 2 (no code) and label regeneration (no code).
+- *Comparability:* approximate (digitised raster, ±0.03 MCC). Code: released, unchanged. Labels: released, not regenerated.
 
-## GPU Run Plan
+## Remaining GPU work (not run)
 
-**Approach.** Use the released labels and splits, so nothing needs to be generated, and re-extract features with the authors' code. Score the features two ways:
+- *Label regeneration* is an independent check of Table 1. It would need 192,680 tool-free samples at T = 0.7 plus 19,268 greedy tool-mode runs, about 55 M generated tokens: about 2 h on an H100 or L40S with vLLM 0.8.5, about $3–5. It needs reconstructed code: the sampling loop, an answer parser and a TruthfulQA grader. The grader is unspecified in the paper; if it was an LLM judge, add API cost.
+- *Table 2* would need a reconstruction of probe-guided decoding: force or mask the tool-call token from the last-token, last-layer necessity probe. It costs about 2 × 1,446 greedy runs.
+- *Unused plan script.* `scripts/tool_necessity/run_baseline.sh` is the pre-run plan. The run itself used `extract_all.py` (`--one_pass`), `eval_released_probes.py`, upstream `probe.py` and `restage_cache.py`, driven from the notebook listed in Sources.
 
-- **(a) Released-checkpoint compatibility.** Apply the authors' `.npz` probes to our features on the reconstructed seed-42 test split. This needs no fitting, and it checks feature parity directly.
-- **(b) Independent refit.** Run the upstream `probe.py` with and without `--use_pos_weight`, 3 repeats, because initialisation is unseeded. Compare MCC with the digitised Fig 3/4 cells, and the weights' cosine with the released weights. The cosine tells us which loss the authors used.
-
-**Commands.** On a Vast.ai machine via remote-kernels, one model per invocation:
-
-```bash
-pip install "torch==2.6.0" "transformers==4.51.3" "accelerate==1.6.0" jinja2 "numpy<2.3"
-bash scripts/tool_necessity/run_baseline.sh Qwen/Qwen3-8B b968826d9c46dd6066d109eabc6255188de91218 /workspace/tn
-bash scripts/tool_necessity/run_baseline.sh Qwen/Qwen3-4B 1cfa9a7208912126459214e8b04321603b3df60c /workspace/tn
-bash scripts/tool_necessity/run_baseline.sh meta-llama/Llama-3.1-8B-Instruct 0e9e39f249a16976918f6564b8830bc894c89659 /workspace/tn
-bash scripts/tool_necessity/run_baseline.sh meta-llama/Llama-3.2-3B-Instruct 0cb88a4f764b7a12671c53f0838cd831a0843b95 /workspace/tn
-```
-
-**Extraction budget.**
-
-- Probing prompts average 300–312 tokens on Arithmetic and 255–272 on TruthfulQA (`prompt_lengths.py`), about 1.41 M tokens per model per position pass.
-- The upstream function does one forward pass per position, so 20 passes give about 28 M prefill tokens per model and about 113 M in total.
-- Cache size in fp16 (N × 20 × L × d × 2 B), with N = 4,817 prompts:
-
-| Model | Cache (GB) |
-| :--- | ---: |
-| Qwen3-8B | 28.4 |
-| Qwen3-4B | 17.8 |
-| Llama-3.1-8B-Instruct | 25.3 |
-| Llama-3.2-3B-Instruct | 16.6 |
-| **Total** | **≈ 88** |
-
-- Process one model at a time on a disk of at least 150 GB. Push each cache to the bucket before the next model. The cache will be restaged into the spec's per-layer layout (`cache/<dataset>__K<k>/layer_XX.npy` + `index.npz`). Probe fitting is negligible: 2 × 20 × L tiny full-batch fits per domain.
-
-**Compute and cost.**
-
-- At about 5k tokens/s HF-eager fp16 prefill for an 8B model on an RTX 4090, the estimate is about 1.5–2 h per 8B model and about 1 h each for the 4B and 3B models.
-- Including overhead, about 5–7 GPU-h on one RTX 4090 (24 GB is enough for 8B fp16 at batch 8). Verified Vast offers on 22 Dec 2026 were $0.35–0.45/h.
-- **Estimated cost: about $2–3 for the full four-model Fig 3/4 baseline.** An H100 would take about 2 h at about $2/h, so it is not cheaper.
-- Optional speed-up: a single forward pass that gathers all 20 positions would cut compute about 20×. That counts as private code, so it should be used only after checking parity against the upstream path on a subset.
-
-**Staged path.**
-
-1. Qwen3-8B TruthfulQA (817 prompts; about 15–20 min on a 4090, under $0.25). Check the released-probe MCC against the Fig 3/4 cells first. This settles feature parity (fp16, double BOS, template) before spending more.
-2. Qwen3-8B Arithmetic, then Llama-3.1-8B. These are also the two Table 2 models.
-3. Qwen3-4B and Llama-3.2-3B.
-
-Stop and diagnose if released-probe MCC on our features falls far below the digitised targets.
-
-**Not in the baseline.**
-
-- *Label regeneration* is an independent check of Table 1. It would need 4 × 4,817 × 10 = 192,680 tool-free samples at T = 0.7, plus 19,268 greedy tool-mode runs. Output lengths from the released greedy outputs are about 50–700 tokens; Qwen3 arithmetic averages 1.5–2.8 k characters and some outputs hit the 4,096-token cap. That totals about 55 M generated tokens, about 2 h on one H100 or L40S with vLLM 0.8.5, or about $3–5.
-- Label regeneration needs reconstructed code: the sampling loop, an answer parser and a TruthfulQA grader. The paper does not say how TruthfulQA correctness was judged. If an LLM judge was used, about 33k judgments would cost API money. Treat this as reduced comparability. Optional.
-- *Table 2* would need a reconstruction of probe-guided decoding: force or mask the tool-call token from the last-token, last-layer necessity probe. It costs about 2 × 1,446 greedy runs, which is negligible. Its comparability is reduced because the code is unreleased.
-
-## Cross-model Extension (planned; runs only after the baseline is recovered)
+## Cross-model Extension (planned, not run; the baseline is only Partial, so any run would be labelled near-region only)
 
 **Panel.**
 

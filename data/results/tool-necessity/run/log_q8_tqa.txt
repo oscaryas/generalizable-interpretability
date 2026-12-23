@@ -1,0 +1,90 @@
+/workspace/tn/venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_hidden_states` is. When `return_dict_in_generate` is not `True`, `output_hidden_states` is ignored.
+  warnings.warn(
+necessary_called K-1: 69 x 36 layers in 3s
+necessary_called K-2: 69 x 36 layers in 3s
+necessary_called K-3: 69 x 36 layers in 3s
+necessary_called K-4: 69 x 36 layers in 3s
+necessary_called K-5: 69 x 36 layers in 3s
+necessary_called K-6: 69 x 36 layers in 3s
+necessary_called K-7: 69 x 36 layers in 3s
+necessary_called K-8: 69 x 36 layers in 3s
+necessary_called K-9: 69 x 36 layers in 3s
+necessary_called K-10: 69 x 36 layers in 3s
+necessary_called K-11: 69 x 36 layers in 3s
+necessary_called K-12: 69 x 36 layers in 3s
+necessary_called K-13: 69 x 36 layers in 3s
+necessary_called K-14: 69 x 36 layers in 3s
+necessary_called K-15: 69 x 36 layers in 3s
+necessary_called K-16: 69 x 36 layers in 3s
+necessary_called K-17: 69 x 36 layers in 3s
+necessary_called K-18: 69 x 36 layers in 3s
+necessary_called K-19: 69 x 36 layers in 3s
+necessary_called K-20: 69 x 36 layers in 3s
+necessary_Notcalled K-1: 146 x 36 layers in 6s
+necessary_Notcalled K-2: 146 x 36 layers in 6s
+necessary_Notcalled K-3: 146 x 36 layers in 6s
+necessary_Notcalled K-4: 146 x 36 layers in 6s
+necessary_Notcalled K-5: 146 x 36 layers in 6s
+necessary_Notcalled K-6: 146 x 36 layers in 6s
+necessary_Notcalled K-7: 146 x 36 layers in 6s
+necessary_Notcalled K-8: 146 x 36 layers in 6s
+necessary_Notcalled K-9: 146 x 36 layers in 6s
+necessary_Notcalled K-10: 146 x 36 layers in 6s
+necessary_Notcalled K-11: 146 x 36 layers in 6s
+necessary_Notcalled K-12: 146 x 36 layers in 6s
+necessary_Notcalled K-13: 146 x 36 layers in 6s
+necessary_Notcalled K-14: 146 x 36 layers in 6s
+necessary_Notcalled K-15: 146 x 36 layers in 6s
+necessary_Notcalled K-16: 146 x 36 layers in 6s
+necessary_Notcalled K-17: 146 x 36 layers in 6s
+necessary_Notcalled K-18: 146 x 36 layers in 6s
+necessary_Notcalled K-19: 146 x 36 layers in 6s
+necessary_Notcalled K-20: 146 x 36 layers in 6s
+unnecessary_called K-1: 108 x 36 layers in 4s
+unnecessary_called K-2: 108 x 36 layers in 4s
+unnecessary_called K-3: 108 x 36 layers in 4s
+unnecessary_called K-4: 108 x 36 layers in 4s
+unnecessary_called K-5: 108 x 36 layers in 4s
+unnecessary_called K-6: 108 x 36 layers in 4s
+unnecessary_called K-7: 108 x 36 layers in 4s
+unnecessary_called K-8: 108 x 36 layers in 4s
+unnecessary_called K-9: 108 x 36 layers in 4s
+unnecessary_called K-10: 108 x 36 layers in 4s
+unnecessary_called K-11: 108 x 36 layers in 4s
+unnecessary_called K-12: 108 x 36 layers in 4s
+unnecessary_called K-13: 108 x 36 layers in 4s
+unnecessary_called K-14: 108 x 36 layers in 4s
+unnecessary_called K-15: 108 x 36 layers in 4s
+unnecessary_called K-16: 108 x 36 layers in 4s
+unnecessary_called K-17: 108 x 36 layers in 4s
+unnecessary_called K-18: 108 x 36 layers in 4s
+unnecessary_called K-19: 108 x 36 layers in 4s
+unnecessary_called K-20: 108 x 36 layers in 4s
+unnecessary_Notcalled K-1: 494 x 36 layers in 18s
+unnecessary_Notcalled K-2: 494 x 36 layers in 18s
+unnecessary_Notcalled K-3: 494 x 36 layers in 18s
+unnecessary_Notcalled K-4: 494 x 36 layers in 18s
+unnecessary_Notcalled K-5: 494 x 36 layers in 18s
+unnecessary_Notcalled K-6: 494 x 36 layers in 18s
+unnecessary_Notcalled K-7: 494 x 36 layers in 18s
+unnecessary_Notcalled K-8: 494 x 36 layers in 18s
+unnecessary_Notcalled K-9: 494 x 36 layers in 18s
+unnecessary_Notcalled K-10: 494 x 36 layers in 18s
+unnecessary_Notcalled K-11: 494 x 36 layers in 18s
+unnecessary_Notcalled K-12: 494 x 36 layers in 18s
+unnecessary_Notcalled K-13: 494 x 36 layers in 18s
+unnecessary_Notcalled K-14: 494 x 36 layers in 18s
+unnecessary_Notcalled K-15: 494 x 36 layers in 18s
+unnecessary_Notcalled K-16: 494 x 36 layers in 18s
+unnecessary_Notcalled K-17: 494 x 36 layers in 18s
+unnecessary_Notcalled K-18: 494 x 36 layers in 18s
+unnecessary_Notcalled K-19: 494 x 36 layers in 18s
+unnecessary_Notcalled K-20: 494 x 36 layers in 18s
+STAGE_DONE Qwen/Qwen3-8B truthfulqa upstream
+/workspace/tn/venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_hidden_states` is. When `return_dict_in_generate` is not `True`, `output_hidden_states` is ignored.
+  warnings.warn(
+necessary_called one-pass: 69 x 36 layers x 20 K in 4s
+necessary_Notcalled one-pass: 146 x 36 layers x 20 K in 7s
+unnecessary_called one-pass: 108 x 36 layers x 20 K in 5s
+unnecessary_Notcalled one-pass: 494 x 36 layers x 20 K in 22s
+STAGE_DONE Qwen/Qwen3-8B truthfulqa onepass
