@@ -1,0 +1,11 @@
+model,dataset,released_labels_removable,released_labels_nonremovable,n_eval_implied_by_labels,n_eval_implied_by_scores_ctx,n_eval_implied_by_scores_noctx,consistent
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,1454,761,305,207,207,False
+DeepSeek-R1-Distill-Qwen-7B,math-500,1126,960,384,245,245,False
+DeepSeek-R1-Distill-Qwen-14B,math-500,960,870,348,96,96,False
+Olmo-3-7B-Think,math-500,3682,1107,443,639,639,False
+gpt-oss-20b,math-500,2154,1167,467,528,528,False
+DeepSeek-R1-Distill-Qwen-1.5B,harp-standard,10097,7169,2868,1756,1756,False
+DeepSeek-R1-Distill-Qwen-7B,harp-standard,11452,7014,2806,2254,2254,False
+DeepSeek-R1-Distill-Qwen-14B,harp-standard,16635,10397,4159,2817,2817,False
+Olmo-3-7B-Think,harp-standard,20709,8466,3387,3992,3992,False
+gpt-oss-20b,harp-standard,48568,16541,6617,9039,9039,False

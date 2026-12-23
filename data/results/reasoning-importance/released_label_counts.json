@@ -1,0 +1,10 @@
+{"DeepSeek-R1-Distill-Qwen-1.5B|math-500": [1454, 761],
+ "DeepSeek-R1-Distill-Qwen-7B|math-500": [1126, 960],
+ "DeepSeek-R1-Distill-Qwen-14B|math-500": [960, 870],
+ "Olmo-3-7B-Think|math-500": [3682, 1107],
+ "gpt-oss-20b|math-500": [2154, 1167],
+ "DeepSeek-R1-Distill-Qwen-1.5B|harp-standard": [10097, 7169],
+ "DeepSeek-R1-Distill-Qwen-7B|harp-standard": [11452, 7014],
+ "DeepSeek-R1-Distill-Qwen-14B|harp-standard": [16635, 10397],
+ "Olmo-3-7B-Think|harp-standard": [20709, 8466],
+ "gpt-oss-20b|harp-standard": [48568, 16541]}

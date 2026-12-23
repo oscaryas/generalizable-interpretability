@@ -145,6 +145,15 @@
       "slug": "emergent-response-planning",
       "status": "vendored",
       "commit": "f3c8dbf85a9324a8c180b2e4e4b243d6dcc740ed"
+    },
+    {
+      "title": "Reasoning Models Know What's Important, and Encode It in Their Activations",
+      "rank": null,
+      "focus": "probing",
+      "url": "https://github.com/technion-cs-nlp/reasoning-importance.git",
+      "slug": "reasoning-importance",
+      "status": "vendored",
+      "commit": "ceeb7201b55858476a21e9e63e145ba2916ab159"
     }
   ]
 }

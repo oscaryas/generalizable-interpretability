@@ -1,0 +1,61 @@
+model,dataset,config,seed,n_train,n_eval,best_eval_acc,best_epoch,last_epoch_eval_acc
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, Linear",42,1217,305,0.7442622950819672,18,0.740983606557377
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, Linear",43,1217,305,0.7639344262295082,9,0.7573770491803279
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, Linear",44,1217,305,0.7672131147540984,17,0.7573770491803279
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=128, L=2)",42,1217,305,0.7672131147540984,16,0.7540983606557377
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=128, L=2)",43,1217,305,0.7868852459016393,10,0.7836065573770492
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=128, L=2)",44,1217,305,0.819672131147541,12,0.8065573770491803
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=128, L=5)",42,1217,305,0.7639344262295082,8,0.7573770491803279
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=128, L=5)",43,1217,305,0.8065573770491803,17,0.780327868852459
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=128, L=5)",44,1217,305,0.8098360655737705,13,0.8
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=256, L=2)",42,1217,305,0.7704918032786885,12,0.7573770491803279
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=256, L=2)",43,1217,305,0.8229508196721311,6,0.7934426229508197
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=256, L=2)",44,1217,305,0.8229508196721311,10,0.8163934426229508
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=256, L=5)",42,1217,305,0.7704918032786885,7,0.740983606557377
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=256, L=5)",43,1217,305,0.819672131147541,7,0.8032786885245902
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, MLP (h=256, L=5)",44,1217,305,0.8131147540983606,11,0.8065573770491803
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-Linear",42,1217,305,0.780327868852459,23,0.7770491803278688
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-Linear",43,1217,305,0.8098360655737705,22,0.8
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-Linear",44,1217,305,0.8,14,0.7868852459016393
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=16)",42,1217,305,0.7836065573770492,15,0.7770491803278688
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=16)",43,1217,305,0.8327868852459016,14,0.8295081967213115
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=16)",44,1217,305,0.8098360655737705,8,0.7868852459016393
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=128)",42,1217,305,0.7901639344262295,11,0.7836065573770492
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=128)",43,1217,305,0.8262295081967214,9,0.8131147540983606
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=128)",44,1217,305,0.8098360655737705,7,0.8032786885245902
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=1024)",42,1217,305,0.780327868852459,4,0.7639344262295082
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=1024)",43,1217,305,0.8032786885245902,19,0.7967213114754098
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=1024)",44,1217,305,0.8229508196721311,10,0.8131147540983606
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=4096)",42,1217,305,0.7836065573770492,8,0.7770491803278688
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=4096)",43,1217,305,0.819672131147541,12,0.8032786885245902
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"Context, All Layers, LW-MLP (h=4096)",44,1217,305,0.8163934426229508,23,0.8131147540983606
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, Linear",42,1217,305,0.7147540983606557,12,0.7016393442622951
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, Linear",43,1217,305,0.740983606557377,23,0.7344262295081967
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, Linear",44,1217,305,0.7344262295081967,23,0.7344262295081967
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=128, L=2)",42,1217,305,0.7245901639344262,15,0.7049180327868853
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=128, L=2)",43,1217,305,0.7475409836065574,10,0.7377049180327869
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=128, L=2)",44,1217,305,0.7704918032786885,18,0.7442622950819672
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=128, L=5)",42,1217,305,0.7081967213114754,28,0.7049180327868853
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=128, L=5)",43,1217,305,0.7508196721311475,10,0.7114754098360656
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=128, L=5)",44,1217,305,0.7442622950819672,17,0.7311475409836066
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=256, L=2)",42,1217,305,0.7278688524590164,14,0.7245901639344262
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=256, L=2)",43,1217,305,0.7639344262295082,6,0.7081967213114754
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=256, L=2)",44,1217,305,0.7672131147540984,12,0.740983606557377
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=256, L=5)",42,1217,305,0.7049180327868853,4,0.6885245901639344
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=256, L=5)",43,1217,305,0.7475409836065574,21,0.7344262295081967
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=256, L=5)",44,1217,305,0.760655737704918,17,0.740983606557377
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-Linear",42,1217,305,0.7081967213114754,21,0.6950819672131148
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-Linear",43,1217,305,0.7081967213114754,10,0.6885245901639344
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-Linear",44,1217,305,0.740983606557377,12,0.7114754098360656
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=16)",42,1217,305,0.5016393442622951,1,0.5016393442622951
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=16)",43,1217,305,0.7475409836065574,28,0.7475409836065574
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=16)",44,1217,305,0.7475409836065574,22,0.740983606557377
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=128)",42,1217,305,0.7344262295081967,22,0.7213114754098361
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=128)",43,1217,305,0.7442622950819672,22,0.7344262295081967
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=128)",44,1217,305,0.7508196721311475,21,0.7213114754098361
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=1024)",42,1217,305,0.7278688524590164,17,0.7245901639344262
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=1024)",43,1217,305,0.7573770491803279,9,0.7344262295081967
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=1024)",44,1217,305,0.7540983606557377,17,0.7475409836065574
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=4096)",42,1217,305,0.7344262295081967,25,0.7213114754098361
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=4096)",43,1217,305,0.7540983606557377,13,0.7245901639344262
+DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=4096)",44,1217,305,0.7475409836065574,4,0.7344262295081967

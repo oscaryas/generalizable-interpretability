@@ -1,0 +1,41 @@
+paper,figure,model,dataset,setting,metric,x,value,err,value_type,source_file
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),GPT-OSS-20B,HARP,context; LW-MLP h=128; all layers,accuracy_pct,,80.0,0.2,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-1.5B,HARP,context; LW-MLP h=128; all layers,accuracy_pct,,80.6,1.1,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-7B,HARP,context; LW-MLP h=128; all layers,accuracy_pct,,82.5,0.2,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-14B,HARP,context; LW-MLP h=128; all layers,accuracy_pct,,82.5,0.3,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),Olmo-3-7B-Think,HARP,context; LW-MLP h=128; all layers,accuracy_pct,,81.6,0.6,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),GPT-OSS-20B,HARP,context; Linear; all layers,accuracy_pct,,73.0,0.6,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-1.5B,HARP,context; Linear; all layers,accuracy_pct,,75.6,1.0,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-7B,HARP,context; Linear; all layers,accuracy_pct,,77.8,1.0,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-14B,HARP,context; Linear; all layers,accuracy_pct,,77.6,0.3,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),Olmo-3-7B-Think,HARP,context; Linear; all layers,accuracy_pct,,75.0,0.6,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),GPT-OSS-20B,HARP,no context; LW-MLP h=128; all layers,accuracy_pct,,68.9,0.3,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-1.5B,HARP,no context; LW-MLP h=128; all layers,accuracy_pct,,56.7,0.9,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-7B,HARP,no context; LW-MLP h=128; all layers,accuracy_pct,,57.3,0.1,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-14B,HARP,no context; LW-MLP h=128; all layers,accuracy_pct,,72.7,0.5,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),Olmo-3-7B-Think,HARP,no context; LW-MLP h=128; all layers,accuracy_pct,,70.5,0.6,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),GPT-OSS-20B,MATH-500,context; LW-MLP h=128; all layers,accuracy_pct,,83.8,1.0,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-1.5B,MATH-500,context; LW-MLP h=128; all layers,accuracy_pct,,80.5,0.9,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-7B,MATH-500,context; LW-MLP h=128; all layers,accuracy_pct,,83.5,1.9,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-14B,MATH-500,context; LW-MLP h=128; all layers,accuracy_pct,,80.5,2.2,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),Olmo-3-7B-Think,MATH-500,context; LW-MLP h=128; all layers,accuracy_pct,,82.8,1.9,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),GPT-OSS-20B,MATH-500,context; Linear; all layers,accuracy_pct,,78.0,1.2,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-1.5B,MATH-500,context; Linear; all layers,accuracy_pct,,75.8,3.8,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-7B,MATH-500,context; Linear; all layers,accuracy_pct,,82.9,0.9,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-14B,MATH-500,context; Linear; all layers,accuracy_pct,,74.0,3.1,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),Olmo-3-7B-Think,MATH-500,context; Linear; all layers,accuracy_pct,,78.3,0.5,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),GPT-OSS-20B,MATH-500,no context; LW-MLP h=128; all layers,accuracy_pct,,75.6,2.0,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-1.5B,MATH-500,no context; LW-MLP h=128; all layers,accuracy_pct,,57.6,2.6,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-7B,MATH-500,no context; LW-MLP h=128; all layers,accuracy_pct,,60.3,1.1,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),DS-R1-Qwen-14B,MATH-500,no context; LW-MLP h=128; all layers,accuracy_pct,,61.5,1.5,table_exact,arxiv_version.tex
+reasoning-importance,Tables 2-3 (Fig 2 activation bars),Olmo-3-7B-Think,MATH-500,no context; LW-MLP h=128; all layers,accuracy_pct,,72.3,0.6,table_exact,arxiv_version.tex
+reasoning-importance,Table 8,GPT-OSS-20B,HARP,context; labels from random-greedy baseline,accuracy_pct,,82.6,,table_exact,arxiv_version.tex
+reasoning-importance,Table 8,DS-R1-Qwen-1.5B,HARP,context; labels from random-greedy baseline,accuracy_pct,,82.1,,table_exact,arxiv_version.tex
+reasoning-importance,Table 8,DS-R1-Qwen-7B,HARP,context; labels from random-greedy baseline,accuracy_pct,,81.4,,table_exact,arxiv_version.tex
+reasoning-importance,Table 8,DS-R1-Qwen-14B,HARP,context; labels from random-greedy baseline,accuracy_pct,,79.6,,table_exact,arxiv_version.tex
+reasoning-importance,Table 8,Olmo-3-7B-Think,HARP,context; labels from random-greedy baseline,accuracy_pct,,80.9,,table_exact,arxiv_version.tex
+reasoning-importance,Table 8,GPT-OSS-20B,MATH-500,context; labels from random-greedy baseline,accuracy_pct,,80.1,,table_exact,arxiv_version.tex
+reasoning-importance,Table 8,DS-R1-Qwen-1.5B,MATH-500,context; labels from random-greedy baseline,accuracy_pct,,78.1,,table_exact,arxiv_version.tex
+reasoning-importance,Table 8,DS-R1-Qwen-7B,MATH-500,context; labels from random-greedy baseline,accuracy_pct,,77.8,,table_exact,arxiv_version.tex
+reasoning-importance,Table 8,DS-R1-Qwen-14B,MATH-500,context; labels from random-greedy baseline,accuracy_pct,,74.9,,table_exact,arxiv_version.tex
+reasoning-importance,Table 8,Olmo-3-7B-Think,MATH-500,context; labels from random-greedy baseline,accuracy_pct,,77.1,,table_exact,arxiv_version.tex
