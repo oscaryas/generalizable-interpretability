@@ -1,0 +1,38 @@
+{
+  "model_name": "Olmo-3-7B-Think",
+  "model_path": "/root/.cache/huggingface/hub/models--allenai--Olmo-3-7B-Think/snapshots/7c991fde2671813ab41745054310f60a610b0fac",
+  "dataset": "math-500",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "n_items": 4789,
+  "n_prompts": 142,
+  "num_layers": 32,
+  "hidden_dim": 4096,
+  "ctx_shape": [
+    4789,
+    32,
+    4096
+  ],
+  "noctx_shape": [
+    4789,
+    32,
+    4096
+  ],
+  "seconds_ctx": 113.0,
+  "seconds_noctx": 30.8,
+  "feature_site": "residual stream hidden_states[1..L] (embeddings skipped), token-averaged over step tokens",
+  "torch": "2.16.0+cu132",
+  "transformers": "5.27.1",
+  "padding_side": "right",
+  "sha256": "7dc2a47d8dbc832aaebbd314c24a8f8e08eeabad5f2de203187cce7927e1d7bf",
+  "model_id": "allenai/Olmo-3-7B-Think",
+  "revision": "7c991fde2671813ab41745054310f60a610b0fac",
+  "source": "public",
+  "upstream_repo": "https://github.com/technion-cs-nlp/reasoning-importance",
+  "upstream_commit": "ceeb7201b55858476a21e9e63e145ba2916ab159",
+  "wrapper": "scripts/reasoning_importance/run_probe_baseline.py (calls upstream functions per prompt)",
+  "protocol": "teacher-forced released greedy chains and released step labels (results.tar.gz)",
+  "attention_implementation": "transformers default",
+  "seed": "n/a (deterministic forward)",
+  "diagnostic": false
+}

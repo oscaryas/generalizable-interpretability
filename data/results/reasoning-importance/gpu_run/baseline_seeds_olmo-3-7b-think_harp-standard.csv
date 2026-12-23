@@ -1,0 +1,10 @@
+model,dataset,config,seed,n_train,n_eval,best_eval_acc,best_epoch,last_epoch_eval_acc
+Olmo-3-7B-Think,harp-standard,"Context, All Layers, LW-MLP (h=128)",42,13545,3387,0.7912607026867434,14,0.7850605255388249
+Olmo-3-7B-Think,harp-standard,"Context, All Layers, LW-MLP (h=128)",43,13545,3387,0.793032181871863,19,0.7897844700324771
+Olmo-3-7B-Think,harp-standard,"Context, All Layers, LW-MLP (h=128)",44,13545,3387,0.7868320047239445,9,0.7853557720696782
+Olmo-3-7B-Think,harp-standard,"Context, All Layers, Linear",42,13545,3387,0.7584883377620313,29,0.7581930912311781
+Olmo-3-7B-Think,harp-standard,"Context, All Layers, Linear",43,13545,3387,0.7481547091821671,26,0.7475642161204605
+Olmo-3-7B-Think,harp-standard,"Context, All Layers, Linear",44,13545,3387,0.7511071744906997,20,0.7490404487747269
+Olmo-3-7B-Think,harp-standard,"No Context, All Layers, LW-MLP (h=128)",42,13545,3387,0.7047534691467375,24,0.704162976085031
+Olmo-3-7B-Think,harp-standard,"No Context, All Layers, LW-MLP (h=128)",43,13545,3387,0.7077059344552702,20,0.7071154413935636
+Olmo-3-7B-Think,harp-standard,"No Context, All Layers, LW-MLP (h=128)",44,13545,3387,0.7026867434307646,4,0.6944198405668733

@@ -1,0 +1,10 @@
+model,dataset,config,seed,n_train,n_eval,best_eval_acc,best_epoch,last_epoch_eval_acc
+gpt-oss-20b,math-500,"Context, All Layers, LW-MLP (h=128)",42,1867,467,0.7944325481798715,17,0.7858672376873662
+gpt-oss-20b,math-500,"Context, All Layers, LW-MLP (h=128)",43,1867,467,0.7237687366167024,24,0.715203426124197
+gpt-oss-20b,math-500,"Context, All Layers, LW-MLP (h=128)",44,1867,467,0.7922912205567452,4,0.7837259100642399
+gpt-oss-20b,math-500,"Context, All Layers, Linear",42,1867,467,0.7751605995717344,22,0.7708779443254818
+gpt-oss-20b,math-500,"Context, All Layers, Linear",43,1867,467,0.7558886509635975,20,0.7451820128479657
+gpt-oss-20b,math-500,"Context, All Layers, Linear",44,1867,467,0.7623126338329764,26,0.7580299785867237
+gpt-oss-20b,math-500,"No Context, All Layers, LW-MLP (h=128)",42,1867,467,0.7430406852248393,28,0.7430406852248393
+gpt-oss-20b,math-500,"No Context, All Layers, LW-MLP (h=128)",43,1867,467,0.6466809421841542,1,0.5010706638115632
+gpt-oss-20b,math-500,"No Context, All Layers, LW-MLP (h=128)",44,1867,467,0.721627408993576,5,0.7130620985010707

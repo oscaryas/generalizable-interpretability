@@ -1,0 +1,38 @@
+{
+  "model_name": "gpt-oss-20b",
+  "model_path": "/root/.cache/huggingface/hub/models--openai--gpt-oss-20b/snapshots/ef533c924d202f1bffdd43e1f0593ad7d42484d6",
+  "dataset": "math-500",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "n_items": 3321,
+  "n_prompts": 149,
+  "num_layers": 24,
+  "hidden_dim": 2880,
+  "ctx_shape": [
+    3321,
+    24,
+    2880
+  ],
+  "noctx_shape": [
+    3321,
+    24,
+    2880
+  ],
+  "seconds_ctx": 526.7,
+  "seconds_noctx": 445.6,
+  "feature_site": "residual stream hidden_states[1..L] (embeddings skipped), token-averaged over step tokens",
+  "torch": "2.16.0+cu132",
+  "transformers": "5.27.1",
+  "padding_side": "right",
+  "sha256": "21a8467a04eb6e65a37d5fdf4ac8ab2a55ed3c77006ef5cef9330c12e68b8b72",
+  "model_id": "openai/gpt-oss-20b",
+  "revision": "ef533c924d202f1bffdd43e1f0593ad7d42484d6",
+  "source": "public",
+  "upstream_repo": "https://github.com/technion-cs-nlp/reasoning-importance",
+  "upstream_commit": "ceeb7201b55858476a21e9e63e145ba2916ab159",
+  "wrapper": "scripts/reasoning_importance/run_probe_baseline.py (calls upstream functions per prompt)",
+  "protocol": "teacher-forced released greedy chains and released step labels (results.tar.gz)",
+  "attention_implementation": "transformers default",
+  "seed": "n/a (deterministic forward)",
+  "diagnostic": false
+}

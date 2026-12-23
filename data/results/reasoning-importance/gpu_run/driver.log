@@ -1,0 +1,70 @@
+03:34:30 downloaded DeepSeek-R1-Distill-Qwen-7B in 126s
+03:34:30 == DeepSeek-R1-Distill-Qwen-7B math-500
+03:35:52   exit 0 in 82s: extract --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-7b_math-500.log
+03:36:20   exit 0 in 28s: extract --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-7b_math-500.log
+03:36:34 downloaded Olmo-3-7B-Think in 124s
+03:38:28   exit 0 in 128s: train --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-7b_math-500.log
+03:39:37   exit 0 in 69s: train --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-7b_math-500.log
+03:39:37   bucket sync dry-run deepseek-r1-distill-qwen-7b/public/cache/math-500: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 837372605, "local_mtime": "2026-12-23T03:35:50.716184+00:00"}
+03:39:54   bucket sync deepseek-r1-distill-qwen-7b/public/cache/math-500: exit 0   .../math-500/embeddings.json: 100%|██████████| 1.37kB / 1.37kB
+03:39:54   bucket sync dry-run deepseek-r1-distill-qwen-7b/public/cache/math-500__noctx-leftpad: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 418703997, "local_mtime": "2026-12-23T03:36:19.171438+00:00"}
+03:40:00   bucket sync deepseek-r1-distill-qwen-7b/public/cache/math-500__noctx-leftpad: exit 0   ...x-leftpad/embeddings.json: 100%|██████████| 1.35kB / 1.35kB
+03:40:00 == DeepSeek-R1-Distill-Qwen-7B harp-standard
+03:47:22   exit 0 in 442s: extract --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-7b_harp-standard.log
+03:49:16   exit 0 in 114s: extract --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-7b_harp-standard.log
+04:03:58   exit 0 in 882s: train --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-7b_harp-standard.log
+04:12:17   exit 0 in 499s: train --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-7b_harp-standard.log
+04:12:18   bucket sync dry-run deepseek-r1-distill-qwen-7b/public/cache/harp-standard: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 7412717789, "local_mtime": "2026-12-23T03:47:17.016913+00:00"}
+04:14:39   bucket sync deepseek-r1-distill-qwen-7b/public/cache/harp-standard: exit 0   ...-standard/embeddings.json: 100%|██████████| 1.38kB / 1.38kB
+04:14:39   bucket sync dry-run deepseek-r1-distill-qwen-7b/public/cache/harp-standard__noctx-leftpad: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 3706517629, "local_mtime": "2026-12-23T03:49:13.439131+00:00"}
+04:15:10   bucket sync deepseek-r1-distill-qwen-7b/public/cache/harp-standard__noctx-leftpad: exit 0   ...x-leftpad/embeddings.json: 100%|██████████| 1.36kB / 1.36kB
+04:15:10 removed weights DeepSeek-R1-Distill-Qwen-7B
+04:15:10 == Olmo-3-7B-Think math-500
+04:15:39 downloaded DeepSeek-R1-Distill-Qwen-1.5B in 29s
+04:17:44   exit 0 in 154s: extract --run-dir /workspace/ri/run -> olmo-3-7b-think_math-500.log
+04:20:35   exit 0 in 171s: train --run-dir /workspace/ri/run -> olmo-3-7b-think_math-500.log
+04:20:35   bucket sync dry-run olmo-3-7b-think/public/cache/math-500: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 2510887421, "local_mtime": "2026-12-23T04:17:41.734971+00:00"}
+04:21:02   bucket sync olmo-3-7b-think/public/cache/math-500: exit 0   .../math-500/embeddings.json: 100%|██████████| 1.33kB / 1.33kB
+04:21:02 == Olmo-3-7B-Think harp-standard
+04:36:50   exit 0 in 948s: extract --run-dir /workspace/ri/run -> olmo-3-7b-think_harp-standard.log
+04:57:08   exit 0 in 1218s: train --run-dir /workspace/ri/run -> olmo-3-7b-think_harp-standard.log
+04:57:09   bucket sync dry-run olmo-3-7b-think/public/cache/harp-standard: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 15296556301, "local_mtime": "2026-12-23T04:36:40.010609+00:00"}
+04:59:09   bucket sync olmo-3-7b-think/public/cache/harp-standard: exit 0   ...-standard/embeddings.json: 100%|██████████| 1.34kB / 1.34kB
+04:59:09 removed weights Olmo-3-7B-Think
+04:59:09 == DeepSeek-R1-Distill-Qwen-1.5B harp-standard
+05:01:50   exit 0 in 161s: extract --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-1.5b_harp-standard.log
+05:02:38   exit 0 in 48s: extract --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-1.5b_harp-standard.log
+05:03:04 downloaded DeepSeek-R1-Distill-Qwen-14B in 234s
+05:13:31   exit 0 in 653s: train --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-1.5b_harp-standard.log
+05:19:01   exit 0 in 330s: train --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-1.5b_harp-standard.log
+05:19:01   bucket sync dry-run deepseek-r1-distill-qwen-1.5b/public/cache/harp-standard: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 2970597117, "local_mtime": "2026-12-23T05:01:47.724268+00:00"}
+05:19:32   bucket sync deepseek-r1-distill-qwen-1.5b/public/cache/harp-standard: exit 0   ...-standard/embeddings.json: 100%|██████████| 1.39kB / 1.39kB
+05:19:33   bucket sync dry-run deepseek-r1-distill-qwen-1.5b/public/cache/harp-standard__noctx-leftpad: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 1485444797, "local_mtime": "2026-12-23T05:02:36.900716+00:00"}
+05:19:52   bucket sync deepseek-r1-distill-qwen-1.5b/public/cache/harp-standard__noctx-leftpad: exit 0   ...x-leftpad/embeddings.json: 100%|██████████| 1.36kB / 1.36kB
+05:19:52 removed weights DeepSeek-R1-Distill-Qwen-1.5B
+05:19:52 == DeepSeek-R1-Distill-Qwen-14B math-500
+05:21:47 downloaded gpt-oss-20b in 115s
+05:21:49   exit 0 in 117s: extract --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-14b_math-500.log
+05:22:21   exit 0 in 32s: extract --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-14b_math-500.log
+05:26:10   exit 0 in 229s: train --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-14b_math-500.log
+05:28:09   exit 0 in 119s: train --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-14b_math-500.log
+05:28:09   bucket sync dry-run deepseek-r1-distill-qwen-14b/public/cache/math-500: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 1798995133, "local_mtime": "2026-12-23T05:21:46.778733+00:00"}
+05:28:38   bucket sync deepseek-r1-distill-qwen-14b/public/cache/math-500: exit 0   .../math-500/embeddings.json: 100%|██████████| 1.38kB / 1.38kB
+05:28:38   bucket sync dry-run deepseek-r1-distill-qwen-14b/public/cache/math-500__noctx-leftpad: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 899513469, "local_mtime": "2026-12-23T05:22:19.596257+00:00"}
+05:28:53   bucket sync deepseek-r1-distill-qwen-14b/public/cache/math-500__noctx-leftpad: exit 0   ...x-leftpad/embeddings.json: 100%|██████████| 1.35kB / 1.35kB
+05:28:53 == DeepSeek-R1-Distill-Qwen-14B harp-standard
+05:49:52   exit 0 in 1259s: extract --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-14b_harp-standard.log
+05:55:43   exit 0 in 351s: extract --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-14b_harp-standard.log
+06:37:37   exit 0 in 2513s: train --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-14b_harp-standard.log
+06:59:51   exit 0 in 1334s: train --run-dir /workspace/ri/run -> deepseek-r1-distill-qwen-14b_harp-standard.log
+06:59:51   bucket sync dry-run deepseek-r1-distill-qwen-14b/public/cache/harp-standard: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 26573975373, "local_mtime": "2026-12-23T05:49:35.043354+00:00"}
+07:04:46   bucket sync deepseek-r1-distill-qwen-14b/public/cache/harp-standard: exit 0   ...-standard/embeddings.json: 100%|██████████| 1.39kB / 1.39kB
+07:04:46   bucket sync dry-run deepseek-r1-distill-qwen-14b/public/cache/harp-standard__noctx-leftpad: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 13287206705, "local_mtime": "2026-12-23T05:55:34.431334+00:00"}
+07:05:24   bucket sync deepseek-r1-distill-qwen-14b/public/cache/harp-standard__noctx-leftpad: exit 0   ...x-leftpad/embeddings.json: 100%|██████████| 1.36kB / 1.36kB
+07:05:24 removed weights DeepSeek-R1-Distill-Qwen-14B
+07:05:24 == gpt-oss-20b math-500
+07:21:46   exit 0 in 982s: extract --run-dir /workspace/ri/run -> gpt-oss-20b_math-500.log
+07:23:57   exit 0 in 130s: train --run-dir /workspace/ri/run -> gpt-oss-20b_math-500.log
+07:23:57   bucket sync dry-run gpt-oss-20b/public/cache/math-500: exit 0 {"type": "operation", "action": "upload", "path": "embeddings.pt", "reason": "new file", "size": 918243133, "local_mtime": "2026-12-23T07:21:45.030758+00:00"}
+07:24:15   bucket sync gpt-oss-20b/public/cache/math-500: exit 0   .../math-500/embeddings.json: 100%|██████████| 1.32kB / 1.32kB
+07:24:15 == gpt-oss-20b harp-standard

@@ -1,0 +1,36 @@
+{
+  "model_name": "DeepSeek-R1-Distill-Qwen-14B",
+  "model_path": "/root/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-R1-Distill-Qwen-14B/snapshots/1df8507178afcc1bef68cd8c393f61a886323761",
+  "dataset": "harp-standard",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "n_items": 27032,
+  "n_prompts": 880,
+  "num_layers": 48,
+  "hidden_dim": 5120,
+  "ctx_shape": [
+    0
+  ],
+  "noctx_shape": [
+    27032,
+    48,
+    5120
+  ],
+  "seconds_ctx": 0.0,
+  "seconds_noctx": 326.1,
+  "feature_site": "residual stream hidden_states[1..L] (embeddings skipped), token-averaged over step tokens",
+  "torch": "2.16.0+cu132",
+  "transformers": "5.27.1",
+  "padding_side": "left",
+  "sha256": "91f2affd7d1c935c43bd10f60a268879a6509a984810600d127b32a751c8f296",
+  "model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+  "revision": "1df8507178afcc1bef68cd8c393f61a886323761",
+  "source": "public",
+  "upstream_repo": "https://github.com/technion-cs-nlp/reasoning-importance",
+  "upstream_commit": "ceeb7201b55858476a21e9e63e145ba2916ab159",
+  "wrapper": "scripts/reasoning_importance/run_probe_baseline.py (calls upstream functions per prompt)",
+  "protocol": "teacher-forced released greedy chains and released step labels (results.tar.gz)",
+  "attention_implementation": "transformers default",
+  "seed": "n/a (deterministic forward)",
+  "diagnostic": true
+}

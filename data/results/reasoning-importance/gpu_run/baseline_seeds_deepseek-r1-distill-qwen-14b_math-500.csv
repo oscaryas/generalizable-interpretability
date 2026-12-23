@@ -1,0 +1,10 @@
+model,dataset,config,seed,n_train,n_eval,best_eval_acc,best_epoch,last_epoch_eval_acc
+DeepSeek-R1-Distill-Qwen-14B,math-500,"Context, All Layers, LW-MLP (h=128)",42,1392,348,0.7988505747126436,6,0.7988505747126436
+DeepSeek-R1-Distill-Qwen-14B,math-500,"Context, All Layers, LW-MLP (h=128)",43,1392,348,0.8045977011494253,16,0.8045977011494253
+DeepSeek-R1-Distill-Qwen-14B,math-500,"Context, All Layers, LW-MLP (h=128)",44,1392,348,0.8218390804597702,14,0.8074712643678161
+DeepSeek-R1-Distill-Qwen-14B,math-500,"Context, All Layers, Linear",42,1392,348,0.7787356321839081,24,0.7758620689655172
+DeepSeek-R1-Distill-Qwen-14B,math-500,"Context, All Layers, Linear",43,1392,348,0.7902298850574713,21,0.7844827586206896
+DeepSeek-R1-Distill-Qwen-14B,math-500,"Context, All Layers, Linear",44,1392,348,0.7959770114942529,22,0.7931034482758621
+DeepSeek-R1-Distill-Qwen-14B,math-500,"No Context, All Layers, LW-MLP (h=128)",42,1392,348,0.6954022988505747,17,0.6925287356321839
+DeepSeek-R1-Distill-Qwen-14B,math-500,"No Context, All Layers, LW-MLP (h=128)",43,1392,348,0.7758620689655172,13,0.7413793103448276
+DeepSeek-R1-Distill-Qwen-14B,math-500,"No Context, All Layers, LW-MLP (h=128)",44,1392,348,0.7614942528735632,8,0.7413793103448276
