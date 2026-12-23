@@ -1,0 +1,2 @@
+model,dataset,probe,num_layers,best_val_layer,best_val_acc,test_at_best_val,test_max,test_max_layer,test_last,verbalization_acc,verbalization_n
+Qwen3-0.6B,int_sci_compare,last_token,28,16,0.95,0.8625,0.95,22,0.95,0.875,16

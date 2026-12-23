@@ -1,0 +1,68 @@
+== upstream tree sha256 (src/*.py)
+df8eb40d55186d96aed69c262fe0fccdc299aa40aadb9d6f4298673fdc8193f7  external/llms-know-more-numbers/src/construct_data.py
+a0172a2ab9f932998465e86c8f7cebbaba6110b1677b1cdaf80887168578989c  external/llms-know-more-numbers/src/finetune.py
+8ca6055d39a0495d517dcda88a18ff35cb023df6a73de67468ff4fca49f66b07  external/llms-know-more-numbers/src/get_embeds.py
+ea2a7acd5031297abf2877a2db4e02555eaa4d29b6ae3238171f4c6142095af0  external/llms-know-more-numbers/src/get_embeds_arxiv.py
+fe2f617cb494d2ccd9d4e7108ce763214023fce69ee4e2dd25061c89800a1adc  external/llms-know-more-numbers/src/train_probe.py
+6a22c306622b7a0486c866952f52e0ad0355fa41c8b2d359a921460f8cef40ca  external/llms-know-more-numbers/src/train_probe_arxiv.py
+cb4befe57df4f4b54b40c28a97b0e21be69ac943a5ccad8c766366dc43118920  external/llms-know-more-numbers/src/verbalization.py
+== construct_data (full)
+2026-12-22 19:44:15,873 - INFO - Saved 1600 samples to data_full/dec_sci_compare/val.jsonl
+2026-12-22 19:44:15,878 - INFO - Saved 1600 samples to data_full/dec_sci_compare/test.jsonl
+2026-12-22 19:44:15,878 - INFO - Data generation completed!
+7236175decd34f36705f4708e333a5fbe7b9b4860892b930a0a900421612e807  data_full/dec_sci_compare/test.jsonl
+fd262043cc0b8076b31584ae779e387a5542baa0e85f7334e23d8b89b31e7937  data_full/dec_sci_compare/train.jsonl
+ab482095c906b5294e994f5c81815322db62407165565f46c6293a46d6ccc1c2  data_full/dec_sci_compare/val.jsonl
+3688742a69a1b629447cce611d56d3ae73a68a26484042c9700a768b9a24b7b2  data_full/int_sci_compare/test.jsonl
+8a995020ecd21dc23f3a3ac97880652c78c85573fa95b53305a1f89004092914  data_full/int_sci_compare/train.jsonl
+73f0a6703283d186243b4f4db4238712e0e6b523757693553e3b33b202d33d2e  data_full/int_sci_compare/val.jsonl
+== stride subsample
+int_sci_compare train 8000 -> 200
+int_sci_compare val 1600 -> 80
+int_sci_compare test 1600 -> 80
+dec_sci_compare train 8000 -> 200
+dec_sci_compare val 1600 -> 80
+dec_sci_compare test 1600 -> 80
+== get_embeds Qwen3-0.6B int_sci_compare/train
+2026-12-22 19:45:34,183 - INFO - Completed processing 200 samples
+== get_embeds Qwen3-0.6B int_sci_compare/val
+2026-12-22 19:46:08,314 - INFO - Completed processing 80 samples
+== get_embeds Qwen3-0.6B int_sci_compare/test
+2026-12-22 19:46:44,888 - INFO - Completed processing 80 samples
+== train_probe
+                                                                2026-12-22 19:46:49,098 - INFO - Saved regression probes to results/Qwen3-0.6B/int_sci_compare
+2026-12-22 19:46:49,101 - INFO - Saved regression results and predictions for val to results/Qwen3-0.6B/int_sci_compare
+                                                                2026-12-22 19:46:53,612 - INFO - Saved classification probes to results/Qwen3-0.6B/int_sci_compare
+2026-12-22 19:46:53,613 - INFO - Saved classification results and predictions for val to results/Qwen3-0.6B/int_sci_compare
+                                                                 2026-12-22 19:46:53,996 - INFO - Saved regression_diff probes to results/Qwen3-0.6B/int_sci_compare
+2026-12-22 19:46:53,999 - INFO - Saved regression_diff results and predictions for val to results/Qwen3-0.6B/int_sci_compare
+2026-12-22 19:46:54,201 - INFO - Saved regression results and predictions for test to results/Qwen3-0.6B/int_sci_compare
+2026-12-22 19:46:56,483 - INFO - Saved classification results and predictions for test to results/Qwen3-0.6B/int_sci_compare
+2026-12-22 19:46:56,614 - INFO - Saved regression_diff results and predictions for test to results/Qwen3-0.6B/int_sci_compare
+2026-12-22 19:46:57,653 - INFO - Saved regression results and predictions for test to results/Qwen3-0.6B/int_sci_compare
+2026-12-22 19:46:58,273 - INFO - Saved regression results and predictions for test to results/Qwen3-0.6B/int_sci_compare
+2026-12-22 19:46:58,814 - INFO - All operations completed. Results in results/Qwen3-0.6B/int_sci_compare
+== verbalization (one-shot, 16 rows)
+2026-12-22 19:47:56,157 - INFO - Total samples: 16
+2026-12-22 19:47:56,157 - INFO - Overall accuracy: 0.875
+2026-12-22 19:47:56,157 - INFO - Errors: 0
+== Table 1 / Fig 4 summary
+{"model": "Qwen3-0.6B", "dataset": "int_sci_compare", "probe": "last_token", "num_layers": 28, "best_val_layer": 16, "best_val_acc": 0.95, "test_at_best_val": 0.8625, "test_max": 0.95, "test_max_layer": 22, "test_last": 0.95, "verbalization_acc": 0.875, "verbalization_n": 16}
+      221.53 real       599.56 user        57.22 sys
+          2483830784  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1242275  page reclaims
+              355080  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                 108  messages sent
+                 270  messages received
+                   4  signals received
+               26149  voluntary context switches
+             2948290  involuntary context switches
+            46349614  instructions retired
+            29649914  cycles elapsed
+             1376568  peak memory footprint
