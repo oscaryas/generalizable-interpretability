@@ -1,0 +1,39 @@
+{
+  "study": "reasoning-importance",
+  "date": "2026-12-22",
+  "upstream": {
+    "repo": "https://github.com/technion-cs-nlp/reasoning-importance",
+    "commit": "ceeb7201b55858476a21e9e63e145ba2916ab159",
+    "file_hashes": "upstream_file_sha256.txt (run copy verified unmodified)",
+    "results_tarball_sha256": "914216c8ec86410cc3d47fb38a9db997b6b4cd441fd5996253d3556dea848e5f",
+    "results_overlay": "DeepSeek-R1-Distill-Qwen-1.5B/math-500_generations_seed=42.json symlinked as math-500_generations_difficulty=1_seed=42.json"
+  },
+  "baseline_cell": {
+    "model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+    "revision": "ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562",
+    "dataset": "math-500 (released greedy chains, released pruning results; labels rebuilt with removability_utils.extract_removable_nonremovable_entry_keys, tau_suff=tau_atnb=0.8, prefix 10-200)",
+    "labels": {"removable": 1454, "nonremovable": 761, "prompts": 105, "n_train": 1217, "n_eval": 305},
+    "feature_site": "hidden_states[1..28] (embeddings skipped), mean over the step's tokens; context = full post-removal chain, batch 1; no context = step alone, batch 32, max_length 512",
+    "dtype": "bfloat16",
+    "device": "Apple M5 GPU (torch MPS) for extraction; CPU for probe training",
+    "probe_settings": "AdamW lr 3e-4 wd 1e-4, batch 32, cosine T_max=30, 30 epochs, BCEWithLogits(pos_weight), best eval accuracy over epochs",
+    "seeds": [42, 43, 44],
+    "metric": "best eval accuracy over 30 epochs (epoch chosen on the eval split), mean and population sd over seeds",
+    "embeddings_sha256": {
+      "right_padding (ctx + noctx)": "114db9e212de9912989a305ff4fab58675cac27827c22433b1eebef5d2ceb45e",
+      "left_padding diagnostic (noctx)": "4e63abd93d100d7e5d9d3ba28932e77a3d0dffc3f96995c588728a07441dc96c"
+    },
+    "env": {"python": "3.11", "torch": "2.16.0", "transformers": "5.27.1", "scikit-learn": "1.9.1", "numpy": "2.4.6", "accelerate": "1.16.0"},
+    "entry_point": "scripts/reasoning_importance/run_probe_baseline.py (extract, train)"
+  },
+  "files": {
+    "baseline_targets.csv": "paper values (copied from candidate-targets)",
+    "released_scores_vs_paper.csv": "released-artifact diagnostic, 200 cells",
+    "released_label_counts.json": "label counts from upstream --only-statistics on released results",
+    "label_vs_score_consistency.csv": "eval-set sizes implied by released labels vs released scores",
+    "baseline_seeds_DS-1.5_math-500.csv": "per-seed rerun",
+    "baseline_replication_DS-1.5_math-500.csv": "paper / released / rerun / deltas",
+    "diagnostic_leftpad_noctx_seeds_DS-1.5_math-500.csv": "per-seed left-padding diagnostic",
+    "diagnostic_leftpad_noctx_DS-1.5_math-500.csv": "left-padding diagnostic summary"
+  }
+}

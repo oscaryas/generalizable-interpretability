@@ -154,6 +154,15 @@
       "slug": "tool-necessity",
       "status": "vendored",
       "commit": "d521b3b0f86c12b10248a81c3d47cd79f85515c1"
+    },
+    {
+      "title": "Reasoning Models Know What's Important, and Encode It in Their Activations",
+      "rank": null,
+      "focus": "probing",
+      "url": "https://github.com/technion-cs-nlp/reasoning-importance.git",
+      "slug": "reasoning-importance",
+      "status": "vendored",
+      "commit": "ceeb7201b55858476a21e9e63e145ba2916ab159"
     }
   ]
 }
