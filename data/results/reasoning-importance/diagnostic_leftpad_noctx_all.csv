@@ -1,0 +1,21 @@
+group,model,dataset,config,metric,n_seeds,n_eval,replication_mean,replication_std,paper_mean,paper_std,released_file_mean,delta_vs_paper,delta_vs_released_file
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,harp-standard,"No Context, All Layers, LW-MLP (h=128)",best_eval_accuracy_pct,3,2868,58.34,0.86,56.7,0.9,56.72,1.64,1.62
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,harp-standard,"No Context, All Layers, Linear",best_eval_accuracy_pct,3,2868,58.47,0.8,56.7,0.8,56.739,1.77,1.73
+Baseline,DeepSeek-R1-Distill-Qwen-14B,harp-standard,"No Context, All Layers, LW-MLP (h=128)",best_eval_accuracy_pct,3,4159,55.34,2.89,72.7,0.5,72.678,-17.36,-17.34
+Baseline,DeepSeek-R1-Distill-Qwen-14B,harp-standard,"No Context, All Layers, Linear",best_eval_accuracy_pct,3,4159,57.19,0.57,71.0,0.7,71.021,-13.81,-13.83
+Baseline,DeepSeek-R1-Distill-Qwen-14B,math-500,"No Context, All Layers, LW-MLP (h=128)",best_eval_accuracy_pct,3,348,56.99,5.06,61.5,1.5,61.458,-4.51,-4.47
+Baseline,DeepSeek-R1-Distill-Qwen-14B,math-500,"No Context, All Layers, Linear",best_eval_accuracy_pct,3,348,59.2,0.7,58.0,2.7,57.986,1.2,1.21
+Baseline,DeepSeek-R1-Distill-Qwen-7B,harp-standard,"No Context, All Layers, LW-MLP (h=128)",best_eval_accuracy_pct,3,2806,58.87,0.18,57.3,0.1,57.306,1.57,1.57
+Baseline,DeepSeek-R1-Distill-Qwen-7B,harp-standard,"No Context, All Layers, Linear",best_eval_accuracy_pct,3,2806,58.78,0.37,57.6,1.1,57.572,1.18,1.21
+Baseline,DeepSeek-R1-Distill-Qwen-7B,math-500,"No Context, All Layers, LW-MLP (h=128)",best_eval_accuracy_pct,3,384,58.42,4.94,60.3,1.1,60.272,-1.88,-1.85
+Baseline,DeepSeek-R1-Distill-Qwen-7B,math-500,"No Context, All Layers, Linear",best_eval_accuracy_pct,3,384,60.76,1.49,58.5,2.1,58.503,2.26,2.26
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, Linear",best_eval_accuracy_pct,3,305,60.22,1.97,58.5,2.1,58.454,1.72,1.76
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=128, L=2)",best_eval_accuracy_pct,3,305,61.09,1.11,60.5,1.5,60.548,0.59,0.54
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=128, L=5)",best_eval_accuracy_pct,3,305,60.66,1.49,60.5,2.4,60.548,0.16,0.11
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=256, L=2)",best_eval_accuracy_pct,3,305,60.87,1.27,59.4,0.8,59.42,1.47,1.45
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, MLP (h=256, L=5)",best_eval_accuracy_pct,3,305,60.98,1.39,59.4,1.6,59.42,1.58,1.56
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-Linear",best_eval_accuracy_pct,3,305,60.87,1.47,59.7,2.6,59.742,1.17,1.13
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=16)",best_eval_accuracy_pct,3,305,54.1,5.56,59.4,1.0,59.42,-5.3,-5.32
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=128)",best_eval_accuracy_pct,3,305,60.87,1.72,57.6,2.6,57.649,3.27,3.23
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=1024)",best_eval_accuracy_pct,3,305,60.77,1.32,59.3,1.9,59.259,1.47,1.51
+Baseline,DeepSeek-R1-Distill-Qwen-1.5B,math-500,"No Context, All Layers, LW-MLP (h=4096)",best_eval_accuracy_pct,3,305,60.77,1.55,59.4,1.0,59.42,1.37,1.35

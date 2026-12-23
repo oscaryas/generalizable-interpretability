@@ -70,7 +70,9 @@ def cmd_extract(a):
     trc, gu = import_upstream(a.run_dir)
     rem, non = load_items(trc, a.model_name, a.dataset)
     items = rem + non
-    model, tok = gu.load_model(a.model_path, dtype=torch.bfloat16, device_map=a.device)
+    # Same dtype rule as upstream run_analysis: bf16, except gpt-oss which keeps its checkpoint dtype.
+    dtype = torch.bfloat16 if "gpt" not in a.model_path.lower() else None
+    model, tok = gu.load_model(a.model_path, dtype=dtype, device_map=a.device)
     if a.padding_side:
         # Diagnostic only: transformers 4.x loads the DS-R1-Distill tokenizers as LlamaTokenizerFast,
         # which pads LEFT; transformers 5 pads right. Upstream slices [:seq_len] (assumes right padding).
@@ -116,7 +118,7 @@ def cmd_extract(a):
     torch.save({"keys": keys, "ctx": ctx_t, "noctx": noctx_t, "num_layers": L, "hidden_dim": D},
                os.path.join(a.out, "embeddings.pt"))
     meta = dict(model_name=a.model_name, model_path=a.model_path, dataset=a.dataset, device=a.device,
-                dtype="bfloat16", n_items=len(keys), n_prompts=len(prompts), num_layers=L, hidden_dim=D,
+                dtype=str(next(model.parameters()).dtype), n_items=len(keys), n_prompts=len(prompts), num_layers=L, hidden_dim=D,
                 ctx_shape=list(ctx_t.shape), noctx_shape=list(noctx_t.shape),
                 seconds_ctx=round(t_ctx, 1), seconds_noctx=round(t_noctx, 1),
                 feature_site="residual stream hidden_states[1..L] (embeddings skipped), token-averaged over step tokens",

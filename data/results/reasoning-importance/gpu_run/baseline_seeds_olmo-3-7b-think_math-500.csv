@@ -1,0 +1,10 @@
+model,dataset,config,seed,n_train,n_eval,best_eval_acc,best_epoch,last_epoch_eval_acc
+Olmo-3-7B-Think,math-500,"Context, All Layers, LW-MLP (h=128)",42,1771,443,0.801354401805869,5,0.7945823927765236
+Olmo-3-7B-Think,math-500,"Context, All Layers, LW-MLP (h=128)",43,1771,443,0.8081264108352144,4,0.8036117381489842
+Olmo-3-7B-Think,math-500,"Context, All Layers, LW-MLP (h=128)",44,1771,443,0.8216704288939052,8,0.8103837471783296
+Olmo-3-7B-Think,math-500,"Context, All Layers, Linear",42,1771,443,0.7652370203160271,25,0.7629796839729119
+Olmo-3-7B-Think,math-500,"Context, All Layers, Linear",43,1771,443,0.7787810383747178,25,0.7787810383747178
+Olmo-3-7B-Think,math-500,"Context, All Layers, Linear",44,1771,443,0.7674943566591422,17,0.7607223476297968
+Olmo-3-7B-Think,math-500,"No Context, All Layers, LW-MLP (h=128)",42,1771,443,0.7516930022573364,2,0.7223476297968398
+Olmo-3-7B-Think,math-500,"No Context, All Layers, LW-MLP (h=128)",43,1771,443,0.7291196388261851,16,0.7133182844243793
+Olmo-3-7B-Think,math-500,"No Context, All Layers, LW-MLP (h=128)",44,1771,443,0.744920993227991,12,0.7291196388261851

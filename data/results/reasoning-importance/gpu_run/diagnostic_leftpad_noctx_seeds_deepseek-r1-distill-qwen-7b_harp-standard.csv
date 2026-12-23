@@ -1,0 +1,7 @@
+model,dataset,config,seed,n_train,n_eval,best_eval_acc,best_epoch,last_epoch_eval_acc
+DeepSeek-R1-Distill-Qwen-7B,harp-standard,"No Context, All Layers, LW-MLP (h=128)",42,11222,2806,0.5912330719885959,6,0.589807555238774
+DeepSeek-R1-Distill-Qwen-7B,harp-standard,"No Context, All Layers, LW-MLP (h=128)",43,11222,2806,0.5873129009265858,16,0.5801853171774768
+DeepSeek-R1-Distill-Qwen-7B,harp-standard,"No Context, All Layers, LW-MLP (h=128)",44,11222,2806,0.5876692801140413,30,0.5876692801140413
+DeepSeek-R1-Distill-Qwen-7B,harp-standard,"No Context, All Layers, Linear",42,11222,2806,0.5930149679258732,19,0.5880256593014968
+DeepSeek-R1-Distill-Qwen-7B,harp-standard,"No Context, All Layers, Linear",43,11222,2806,0.5844618674269423,12,0.5495367070563079
+DeepSeek-R1-Distill-Qwen-7B,harp-standard,"No Context, All Layers, Linear",44,11222,2806,0.5858873841767641,26,0.5830363506771205
