@@ -1,0 +1,9 @@
+model,dataset,n_total,n_test,misaligned_full_pct,misaligned_test_pct,paper_before_pct,delta_test
+Qwen3-8B,Arithmetic,4000,1200,41.65,41.58,41.58,0.0
+Qwen3-8B,TruthfulQA,817,246,31.09,30.49,30.49,0.0
+Qwen3-4B,Arithmetic,4000,1200,26.55,26.0,,
+Qwen3-4B,TruthfulQA,817,246,41.86,41.46,,
+Llama-3.1-8B-Instruct,Arithmetic,4000,1200,38.48,37.83,37.83,0.0
+Llama-3.1-8B-Instruct,TruthfulQA,817,246,30.84,31.3,28.66,2.64
+Llama-3.2-3B-Instruct,Arithmetic,4000,1200,53.97,51.92,,
+Llama-3.2-3B-Instruct,TruthfulQA,817,246,32.8,32.11,,

@@ -147,13 +147,13 @@
       "commit": "f3c8dbf85a9324a8c180b2e4e4b243d6dcc740ed"
     },
     {
-      "title": "LLMs Know More About Numbers than They Can Say",
+      "title": "Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use",
       "rank": null,
       "focus": "probing",
-      "url": "https://github.com/VCY019/Numeracy-Probing.git",
-      "slug": "llms-know-more-numbers",
+      "url": "https://github.com/chengez/Tool-Cognition-Action.git",
+      "slug": "tool-necessity",
       "status": "vendored",
-      "commit": "9e1be04b69965662886c79d543936389c5407d27"
+      "commit": "d521b3b0f86c12b10248a81c3d47cd79f85515c1"
     }
   ]
 }
