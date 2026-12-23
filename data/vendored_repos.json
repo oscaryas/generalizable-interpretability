@@ -147,6 +147,15 @@
       "commit": "f3c8dbf85a9324a8c180b2e4e4b243d6dcc740ed"
     },
     {
+      "title": "LLMs Know More About Numbers than They Can Say",
+      "rank": null,
+      "focus": "probing",
+      "url": "https://github.com/VCY019/Numeracy-Probing.git",
+      "slug": "llms-know-more-numbers",
+      "status": "vendored",
+      "commit": "9e1be04b69965662886c79d543936389c5407d27"
+    },
+    {
       "title": "Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use",
       "rank": null,
       "focus": "probing",
@@ -163,6 +172,15 @@
       "slug": "reasoning-importance",
       "status": "vendored",
       "commit": "ceeb7201b55858476a21e9e63e145ba2916ab159"
+    },
+    {
+      "title": "Language Models Encode the Value of Numbers Linearly",
+      "rank": null,
+      "focus": "probing",
+      "url": "https://github.com/solitaryzero/NumProbe.git",
+      "slug": "numbers-linear",
+      "status": "vendored",
+      "commit": "58d665128a73981d97dca0c9108441a5dce9e8cc"
     }
   ]
 }
