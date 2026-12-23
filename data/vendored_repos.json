@@ -145,6 +145,15 @@
       "slug": "emergent-response-planning",
       "status": "vendored",
       "commit": "f3c8dbf85a9324a8c180b2e4e4b243d6dcc740ed"
+    },
+    {
+      "title": "Language Models Encode the Value of Numbers Linearly",
+      "rank": null,
+      "focus": "probing",
+      "url": "https://github.com/solitaryzero/NumProbe.git",
+      "slug": "numbers-linear",
+      "status": "vendored",
+      "commit": "58d665128a73981d97dca0c9108441a5dce9e8cc"
     }
   ]
 }
