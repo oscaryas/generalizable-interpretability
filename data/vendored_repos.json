@@ -145,6 +145,15 @@
       "slug": "emergent-response-planning",
       "status": "vendored",
       "commit": "f3c8dbf85a9324a8c180b2e4e4b243d6dcc740ed"
+    },
+    {
+      "title": "Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use",
+      "rank": null,
+      "focus": "probing",
+      "url": "https://github.com/chengez/Tool-Cognition-Action.git",
+      "slug": "tool-necessity",
+      "status": "vendored",
+      "commit": "d521b3b0f86c12b10248a81c3d47cd79f85515c1"
     }
   ]
 }

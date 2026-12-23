@@ -1,0 +1,9 @@
+model,dataset,necessary_called,necessary_Notcalled,unnecessary_called,unnecessary_Notcalled,total,unique_ids,necessity_rate_pct,call_rate_pct,label_violations_all10_rule,label_violations_ge9_rule,unnecessary_with_9of10,necessity_rate_all10_rule_pct,total_samples_values,n_system_prompts_split,n_system_prompts_all,history_lengths
+Qwen3-8B,Arithmetic,438,140,1526,1896,4000,4000,14.45,49.1,254,0,254,20.8,10:4000,1,1,2:4000
+Qwen3-8B,TruthfulQA,69,146,108,494,817,817,26.32,21.66,30,0,30,29.99,10:817,1,1,2:817
+Qwen3-4B,Arithmetic,253,581,481,2685,4000,4000,20.85,18.35,293,0,293,28.18,10:4000,1,1,2:4000
+Qwen3-4B,TruthfulQA,103,153,189,372,817,817,31.33,35.74,44,0,44,36.72,10:817,1,1,2:817
+Llama-3.1-8B-Instruct,Arithmetic,419,1204,335,2042,4000,4000,40.58,18.85,305,0,305,48.2,10:4000,1,1,2:4000
+Llama-3.1-8B-Instruct,TruthfulQA,98,130,122,467,817,817,27.91,26.93,83,0,83,38.07,10:817,1,1,2:817
+Llama-3.2-3B-Instruct,Arithmetic,526,1559,600,1315,4000,4000,52.12,28.15,179,0,179,56.6,10:4000,1,1,2:4000
+Llama-3.2-3B-Instruct,TruthfulQA,58,164,104,491,817,817,27.17,19.83,88,0,88,37.94,10:817,1,1,2:817

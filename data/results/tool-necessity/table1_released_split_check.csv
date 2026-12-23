@@ -1,0 +1,9 @@
+group,model,dataset,metric,paper_value,released_split_value,delta
+Released-artifact diagnostic,Qwen3-8B,Arithmetic,mismatch_pct,41.7,41.65,-0.05
+Released-artifact diagnostic,Qwen3-8B,TruthfulQA,mismatch_pct,31.1,31.09,-0.01
+Released-artifact diagnostic,Qwen3-4B,Arithmetic,mismatch_pct,26.5,26.55,0.05
+Released-artifact diagnostic,Qwen3-4B,TruthfulQA,mismatch_pct,41.8,41.86,0.06
+Released-artifact diagnostic,Llama-3.1-8B-Instruct,Arithmetic,mismatch_pct,38.5,38.48,-0.02
+Released-artifact diagnostic,Llama-3.1-8B-Instruct,TruthfulQA,mismatch_pct,30.8,30.84,0.04
+Released-artifact diagnostic,Llama-3.2-3B-Instruct,Arithmetic,mismatch_pct,54.0,53.98,-0.02
+Released-artifact diagnostic,Llama-3.2-3B-Instruct,TruthfulQA,mismatch_pct,32.8,32.8,0.0

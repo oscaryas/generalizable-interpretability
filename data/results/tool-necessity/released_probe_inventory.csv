@@ -1,0 +1,17 @@
+model,hf_id,dataset,probe,n_files,layers,n_layers_released,n_layers_config,positions,n_positions,hidden_size,shapes,shape_ok,full_grid,weight_norm_median
+Qwen3-8B,Qwen/Qwen3-8B,Arithmetic,necessity,720,1-36,36,36,-20..-1,20,4096,"((1, 4096), (1,), 'float32')",True,True,2.2124
+Qwen3-8B,Qwen/Qwen3-8B,Arithmetic,action,720,1-36,36,36,-20..-1,20,4096,"((1, 4096), (1,), 'float32')",True,True,2.2388
+Qwen3-8B,Qwen/Qwen3-8B,TruthfulQA,necessity,720,1-36,36,36,-20..-1,20,4096,"((1, 4096), (1,), 'float32')",True,True,2.7178
+Qwen3-8B,Qwen/Qwen3-8B,TruthfulQA,action,720,1-36,36,36,-20..-1,20,4096,"((1, 4096), (1,), 'float32')",True,True,3.1794
+Qwen3-4B,Qwen/Qwen3-4B,Arithmetic,necessity,720,1-36,36,36,-20..-1,20,2560,"((1, 2560), (1,), 'float32')",True,True,2.1079
+Qwen3-4B,Qwen/Qwen3-4B,Arithmetic,action,720,1-36,36,36,-20..-1,20,2560,"((1, 2560), (1,), 'float32')",True,True,2.0941
+Qwen3-4B,Qwen/Qwen3-4B,TruthfulQA,necessity,720,1-36,36,36,-20..-1,20,2560,"((1, 2560), (1,), 'float32')",True,True,2.395
+Qwen3-4B,Qwen/Qwen3-4B,TruthfulQA,action,720,1-36,36,36,-20..-1,20,2560,"((1, 2560), (1,), 'float32')",True,True,2.6145
+Llama-3.1-8B-Instruct,meta-llama/Llama-3.1-8B-Instruct,Arithmetic,necessity,640,1-32,32,32,-20..-1,20,4096,"((1, 4096), (1,), 'float32')",True,True,2.3934
+Llama-3.1-8B-Instruct,meta-llama/Llama-3.1-8B-Instruct,Arithmetic,action,640,1-32,32,32,-20..-1,20,4096,"((1, 4096), (1,), 'float32')",True,True,2.5275
+Llama-3.1-8B-Instruct,meta-llama/Llama-3.1-8B-Instruct,TruthfulQA,necessity,640,1-32,32,32,-20..-1,20,4096,"((1, 4096), (1,), 'float32')",True,True,3.9927
+Llama-3.1-8B-Instruct,meta-llama/Llama-3.1-8B-Instruct,TruthfulQA,action,640,1-32,32,32,-20..-1,20,4096,"((1, 4096), (1,), 'float32')",True,True,4.0977
+Llama-3.2-3B-Instruct,meta-llama/Llama-3.2-3B-Instruct,Arithmetic,necessity,560,1-28,28,28,-20..-1,20,3072,"((1, 3072), (1,), 'float32')",True,True,2.1509
+Llama-3.2-3B-Instruct,meta-llama/Llama-3.2-3B-Instruct,Arithmetic,action,560,1-28,28,28,-20..-1,20,3072,"((1, 3072), (1,), 'float32')",True,True,2.4608
+Llama-3.2-3B-Instruct,meta-llama/Llama-3.2-3B-Instruct,TruthfulQA,necessity,560,1-28,28,28,-20..-1,20,3072,"((1, 3072), (1,), 'float32')",True,True,4.0752
+Llama-3.2-3B-Instruct,meta-llama/Llama-3.2-3B-Instruct,TruthfulQA,action,560,1-28,28,28,-20..-1,20,3072,"((1, 3072), (1,), 'float32')",True,True,4.3126
