@@ -1,0 +1,15 @@
+dataset,file,setting,n_answers,n_test,accuracy_pct,answer_matches_a_or_b_pct
+int_sci_compare,int_sci_compare_output_GPT-4.1-mini.txt,GPT-4.1-mini,1600,1600,92.12,99.94
+int_sci_compare,int_sci_compare_output_GPT-4.1-mini_2shot.txt,GPT-4.1-mini_2shot,1600,1600,96.62,99.88
+int_sci_compare,int_sci_compare_output_GPT-4.1-mini_3shot.txt,GPT-4.1-mini_3shot,1600,1600,96.31,99.94
+int_sci_compare,int_sci_compare_output_GPT-4.1-mini_4shot.txt,GPT-4.1-mini_4shot,1600,1600,96.62,99.94
+int_sci_compare,int_sci_compare_output_GPT-4.1-mini_5shot.txt,GPT-4.1-mini_5shot,1600,1600,96.38,99.88
+int_sci_compare,int_sci_compare_output_GPT-4.1.txt,GPT-4.1,1600,1600,94.19,99.88
+int_sci_compare,int_sci_compare_output_GPT-4.1_2shot.txt,GPT-4.1_2shot,1600,1600,95.56,100.0
+int_sci_compare,int_sci_compare_output_GPT-4.1_3shot.txt,GPT-4.1_3shot,1600,1600,95.56,99.94
+int_sci_compare,int_sci_compare_output_GPT-4.1_4shot.txt,GPT-4.1_4shot,1600,1600,96.19,100.0
+int_sci_compare,int_sci_compare_output_GPT-4.1_5shot.txt,GPT-4.1_5shot,1600,1600,97.0,99.88
+dec_sci_compare,dec_sci_compare_output_GPT-4.1-mini.txt,GPT-4.1-mini,1600,1600,94.69,99.88
+dec_sci_compare,dec_sci_compare_output_GPT-4.1-mini_alt.txt,GPT-4.1-mini_alt,1600,1600,93.12,99.75
+dec_sci_compare,dec_sci_compare_output_GPT-4.1.txt,GPT-4.1,1600,1600,95.25,99.94
+dec_sci_compare,dec_sci_compare_output_GPT-4.1_alt.txt,GPT-4.1_alt,1600,1600,96.38,100.0

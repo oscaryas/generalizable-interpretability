@@ -145,6 +145,15 @@
       "slug": "emergent-response-planning",
       "status": "vendored",
       "commit": "f3c8dbf85a9324a8c180b2e4e4b243d6dcc740ed"
+    },
+    {
+      "title": "LLMs Know More About Numbers than They Can Say",
+      "rank": null,
+      "focus": "probing",
+      "url": "https://github.com/VCY019/Numeracy-Probing.git",
+      "slug": "llms-know-more-numbers",
+      "status": "vendored",
+      "commit": "9e1be04b69965662886c79d543936389c5407d27"
     }
   ]
 }
