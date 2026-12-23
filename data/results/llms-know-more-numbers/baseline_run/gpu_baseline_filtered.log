@@ -1,0 +1,579 @@
+2026-12-23 03:27:35,537 - INFO - Generating int-sci data...
+2026-12-23 03:27:35,562 - INFO - Generated int-sci data: 8000 train, 1600 val, 1600 test
+2026-12-23 03:27:35,586 - INFO - Saved 8000 samples to data/int_sci_compare/train.jsonl
+2026-12-23 03:27:35,590 - INFO - Saved 1600 samples to data/int_sci_compare/val.jsonl
+2026-12-23 03:27:35,595 - INFO - Saved 1600 samples to data/int_sci_compare/test.jsonl
+2026-12-23 03:27:35,595 - INFO - Generating dec-sci data...
+2026-12-23 03:27:35,657 - INFO - Generated dec-sci data: 8000 train, 1600 val, 1600 test
+2026-12-23 03:27:35,682 - INFO - Saved 8000 samples to data/dec_sci_compare/train.jsonl
+2026-12-23 03:27:35,687 - INFO - Saved 1600 samples to data/dec_sci_compare/val.jsonl
+2026-12-23 03:27:35,692 - INFO - Saved 1600 samples to data/dec_sci_compare/test.jsonl
+2026-12-23 03:27:35,692 - INFO - Data generation completed!
+7236175decd34f36705f4708e333a5fbe7b9b4860892b930a0a900421612e807  data/dec_sci_compare/test.jsonl
+fd262043cc0b8076b31584ae779e387a5542baa0e85f7334e23d8b89b31e7937  data/dec_sci_compare/train.jsonl
+ab482095c906b5294e994f5c81815322db62407165565f46c6293a46d6ccc1c2  data/dec_sci_compare/val.jsonl
+3688742a69a1b629447cce611d56d3ae73a68a26484042c9700a768b9a24b7b2  data/int_sci_compare/test.jsonl
+8a995020ecd21dc23f3a3ac97880652c78c85573fa95b53305a1f89004092914  data/int_sci_compare/train.jsonl
+73f0a6703283d186243b4f4db4238712e0e6b523757693553e3b33b202d33d2e  data/int_sci_compare/val.jsonl
+mistralai/Mistral-7B-v0.1 27d67f1b5f57dc0953326b2601d68371d40ea8da
+2026-12-23 03:27:42,021 - INFO - Using 32 layers for model mistralai/Mistral-7B-v0.1
+2026-12-23 03:27:42,021 - INFO - Output path: embeddings/Mistral-7B-v0.1/int_sci_compare/train
+2026-12-23 03:27:42,021 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 03:27:42,021 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 03:27:42,021 - INFO - Loading base model from mistralai/Mistral-7B-v0.1
+2026-12-23 03:28:03,659 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 03:31:43,657 - INFO - Completed processing 8000 samples
+2026-12-23 03:31:43,657 - INFO - Embeddings saved to embeddings/Mistral-7B-v0.1/int_sci_compare/train
+2026-12-23 03:31:43,658 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 03:31:43,658 - INFO - Embedding extraction completed successfully!
+2026-12-23 03:31:47,597 - INFO - Using 32 layers for model mistralai/Mistral-7B-v0.1
+2026-12-23 03:31:47,597 - INFO - Output path: embeddings/Mistral-7B-v0.1/int_sci_compare/val
+2026-12-23 03:31:47,597 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 03:31:47,598 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 03:31:47,598 - INFO - Loading base model from mistralai/Mistral-7B-v0.1
+2026-12-23 03:31:48,240 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 03:32:34,344 - INFO - Completed processing 1600 samples
+2026-12-23 03:32:34,344 - INFO - Embeddings saved to embeddings/Mistral-7B-v0.1/int_sci_compare/val
+2026-12-23 03:32:34,344 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 03:32:34,344 - INFO - Embedding extraction completed successfully!
+2026-12-23 03:32:38,288 - INFO - Using 32 layers for model mistralai/Mistral-7B-v0.1
+2026-12-23 03:32:38,288 - INFO - Output path: embeddings/Mistral-7B-v0.1/int_sci_compare/test
+2026-12-23 03:32:38,288 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 03:32:38,288 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 03:32:38,288 - INFO - Loading base model from mistralai/Mistral-7B-v0.1
+2026-12-23 03:32:38,909 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 03:33:24,927 - INFO - Completed processing 1600 samples
+2026-12-23 03:33:24,928 - INFO - Embeddings saved to embeddings/Mistral-7B-v0.1/int_sci_compare/test
+2026-12-23 03:33:24,928 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 03:33:24,928 - INFO - Embedding extraction completed successfully!
+2026-12-23 03:33:29,197 - INFO - Auto-detected data type: int-sci
+2026-12-23 03:33:29,198 - INFO - Model: mistralai/Mistral-7B-v0.1
+2026-12-23 03:33:29,198 - INFO - Data path: data/int_sci_compare/test.jsonl
+2026-12-23 03:33:29,198 - INFO - Data type: int-sci
+2026-12-23 03:33:29,198 - INFO - Output path: verbalization-test/Mistral-7B-v0.1
+2026-12-23 03:33:29,198 - INFO - Use ICL: True
+2026-12-23 03:33:29,198 - INFO - Use alternative prompt: False
+2026-12-23 03:33:29,198 - INFO - Num. of few shot examples: 1
+2026-12-23 03:33:29,198 - INFO - Operator: larger
+2026-12-23 03:33:29,198 - INFO - Loading model from mistralai/Mistral-7B-v0.1
+2026-12-23 03:33:29,839 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 03:33:31,822 - INFO - Testing 1600 samples
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+2026-12-23 04:05:07,460 - INFO - ==================================================
+2026-12-23 04:05:07,460 - INFO - RESULTS SUMMARY
+2026-12-23 04:05:07,460 - INFO - ==================================================
+2026-12-23 04:05:07,460 - INFO - Total samples: 1600
+2026-12-23 04:05:07,460 - INFO - Correct samples: 802
+2026-12-23 04:05:07,460 - INFO - Overall accuracy: 0.50125
+2026-12-23 04:05:07,460 - INFO - Errors: 0
+2026-12-23 04:05:07,460 - INFO - 
+Accuracy by digit length:
+2026-12-23 04:05:07,460 - INFO -   Digit 2: 0.585 (117/200)
+2026-12-23 04:05:07,460 - INFO -   Digit 3: 0.52 (104/200)
+2026-12-23 04:05:07,460 - INFO -   Digit 4: 0.565 (113/200)
+2026-12-23 04:05:07,460 - INFO -   Digit 5: 0.475 (95/200)
+2026-12-23 04:05:07,460 - INFO -   Digit 6: 0.46 (92/200)
+2026-12-23 04:05:07,460 - INFO -   Digit 7: 0.48 (96/200)
+2026-12-23 04:05:07,460 - INFO -   Digit 8: 0.5 (100/200)
+2026-12-23 04:05:07,460 - INFO -   Digit 9: 0.425 (85/200)
+2026-12-23 04:05:07,460 - INFO - 
+Detailed results saved to: verbalization-test/Mistral-7B-v0.1/int_sci_compare.jsonl
+2026-12-23 04:05:07,460 - INFO - Verbalization testing completed successfully!
+allenai/OLMo-2-1124-7B-Instruct 470b1fba1ae01581f270116362ee4aa1b97f4c84
+2026-12-23 04:05:11,499 - INFO - Using 32 layers for model allenai/OLMo-2-1124-7B-Instruct
+2026-12-23 04:05:11,499 - INFO - Output path: embeddings/OLMo-2-1124-7B-Instruct/int_sci_compare/train
+2026-12-23 04:05:11,499 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 04:05:11,499 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 04:05:11,499 - INFO - Loading base model from allenai/OLMo-2-1124-7B-Instruct
+2026-12-23 04:05:44,579 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:10:03,731 - INFO - Completed processing 8000 samples
+2026-12-23 04:10:03,731 - INFO - Embeddings saved to embeddings/OLMo-2-1124-7B-Instruct/int_sci_compare/train
+2026-12-23 04:10:03,731 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 04:10:03,731 - INFO - Embedding extraction completed successfully!
+2026-12-23 04:10:07,874 - INFO - Using 32 layers for model allenai/OLMo-2-1124-7B-Instruct
+2026-12-23 04:10:07,875 - INFO - Output path: embeddings/OLMo-2-1124-7B-Instruct/int_sci_compare/val
+2026-12-23 04:10:07,875 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 04:10:07,875 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 04:10:07,875 - INFO - Loading base model from allenai/OLMo-2-1124-7B-Instruct
+2026-12-23 04:10:08,668 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:11:04,596 - INFO - Completed processing 1600 samples
+2026-12-23 04:11:04,596 - INFO - Embeddings saved to embeddings/OLMo-2-1124-7B-Instruct/int_sci_compare/val
+2026-12-23 04:11:04,596 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 04:11:04,596 - INFO - Embedding extraction completed successfully!
+2026-12-23 04:11:08,290 - INFO - Using 32 layers for model allenai/OLMo-2-1124-7B-Instruct
+2026-12-23 04:11:08,290 - INFO - Output path: embeddings/OLMo-2-1124-7B-Instruct/int_sci_compare/test
+2026-12-23 04:11:08,290 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 04:11:08,290 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 04:11:08,290 - INFO - Loading base model from allenai/OLMo-2-1124-7B-Instruct
+2026-12-23 04:11:09,026 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:12:02,260 - INFO - Completed processing 1600 samples
+2026-12-23 04:12:02,260 - INFO - Embeddings saved to embeddings/OLMo-2-1124-7B-Instruct/int_sci_compare/test
+2026-12-23 04:12:02,260 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 04:12:02,260 - INFO - Embedding extraction completed successfully!
+2026-12-23 04:12:06,022 - INFO - Auto-detected data type: int-sci
+2026-12-23 04:12:06,023 - INFO - Model: allenai/OLMo-2-1124-7B-Instruct
+2026-12-23 04:12:06,023 - INFO - Data path: data/int_sci_compare/test.jsonl
+2026-12-23 04:12:06,023 - INFO - Data type: int-sci
+2026-12-23 04:12:06,023 - INFO - Output path: verbalization-test/OLMo-2-1124-7B-Instruct
+2026-12-23 04:12:06,023 - INFO - Use ICL: True
+2026-12-23 04:12:06,023 - INFO - Use alternative prompt: False
+2026-12-23 04:12:06,023 - INFO - Num. of few shot examples: 1
+2026-12-23 04:12:06,023 - INFO - Operator: larger
+2026-12-23 04:12:06,023 - INFO - Loading model from allenai/OLMo-2-1124-7B-Instruct
+2026-12-23 04:12:07,071 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:12:08,998 - INFO - Testing 1600 samples
+2026-12-23 04:17:52,757 - INFO - ==================================================
+2026-12-23 04:17:52,757 - INFO - RESULTS SUMMARY
+2026-12-23 04:17:52,757 - INFO - ==================================================
+2026-12-23 04:17:52,757 - INFO - Total samples: 1600
+2026-12-23 04:17:52,757 - INFO - Correct samples: 855
+2026-12-23 04:17:52,757 - INFO - Overall accuracy: 0.534375
+2026-12-23 04:17:52,757 - INFO - Errors: 0
+2026-12-23 04:17:52,757 - INFO - 
+Accuracy by digit length:
+2026-12-23 04:17:52,757 - INFO -   Digit 2: 0.53 (106/200)
+2026-12-23 04:17:52,757 - INFO -   Digit 3: 0.53 (106/200)
+2026-12-23 04:17:52,757 - INFO -   Digit 4: 0.54 (108/200)
+2026-12-23 04:17:52,757 - INFO -   Digit 5: 0.63 (126/200)
+2026-12-23 04:17:52,757 - INFO -   Digit 6: 0.485 (97/200)
+2026-12-23 04:17:52,757 - INFO -   Digit 7: 0.495 (99/200)
+2026-12-23 04:17:52,757 - INFO -   Digit 8: 0.535 (107/200)
+2026-12-23 04:17:52,757 - INFO -   Digit 9: 0.53 (106/200)
+2026-12-23 04:17:52,757 - INFO - 
+Detailed results saved to: verbalization-test/OLMo-2-1124-7B-Instruct/int_sci_compare.jsonl
+2026-12-23 04:17:52,757 - INFO - Verbalization testing completed successfully!
+meta-llama/Llama-2-7b-hf 01c7f73d771dfac7d292323805ebc428287df4f9
+2026-12-23 04:17:56,851 - INFO - Using 32 layers for model meta-llama/Llama-2-7b-hf
+2026-12-23 04:17:56,851 - INFO - Output path: embeddings/Llama-2-7b-hf/int_sci_compare/train
+2026-12-23 04:17:56,851 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 04:17:56,851 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 04:17:56,851 - INFO - Loading base model from meta-llama/Llama-2-7b-hf
+2026-12-23 04:18:19,568 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:21:43,007 - INFO - Completed processing 8000 samples
+2026-12-23 04:21:43,007 - INFO - Embeddings saved to embeddings/Llama-2-7b-hf/int_sci_compare/train
+2026-12-23 04:21:43,007 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 04:21:43,007 - INFO - Embedding extraction completed successfully!
+2026-12-23 04:21:47,035 - INFO - Using 32 layers for model meta-llama/Llama-2-7b-hf
+2026-12-23 04:21:47,035 - INFO - Output path: embeddings/Llama-2-7b-hf/int_sci_compare/val
+2026-12-23 04:21:47,035 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 04:21:47,035 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 04:21:47,035 - INFO - Loading base model from meta-llama/Llama-2-7b-hf
+2026-12-23 04:21:47,667 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:22:30,744 - INFO - Completed processing 1600 samples
+2026-12-23 04:22:30,745 - INFO - Embeddings saved to embeddings/Llama-2-7b-hf/int_sci_compare/val
+2026-12-23 04:22:30,745 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 04:22:30,745 - INFO - Embedding extraction completed successfully!
+2026-12-23 04:22:34,437 - INFO - Using 32 layers for model meta-llama/Llama-2-7b-hf
+2026-12-23 04:22:34,437 - INFO - Output path: embeddings/Llama-2-7b-hf/int_sci_compare/test
+2026-12-23 04:22:34,437 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 04:22:34,437 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 04:22:34,437 - INFO - Loading base model from meta-llama/Llama-2-7b-hf
+2026-12-23 04:22:35,068 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:23:19,146 - INFO - Completed processing 1600 samples
+2026-12-23 04:23:19,146 - INFO - Embeddings saved to embeddings/Llama-2-7b-hf/int_sci_compare/test
+2026-12-23 04:23:19,146 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 04:23:19,146 - INFO - Embedding extraction completed successfully!
+2026-12-23 04:23:22,807 - INFO - Auto-detected data type: int-sci
+2026-12-23 04:23:22,807 - INFO - Model: meta-llama/Llama-2-7b-hf
+2026-12-23 04:23:22,807 - INFO - Data path: data/int_sci_compare/test.jsonl
+2026-12-23 04:23:22,807 - INFO - Data type: int-sci
+2026-12-23 04:23:22,807 - INFO - Output path: verbalization-test/Llama-2-7b-hf
+2026-12-23 04:23:22,807 - INFO - Use ICL: True
+2026-12-23 04:23:22,807 - INFO - Use alternative prompt: False
+2026-12-23 04:23:22,807 - INFO - Num. of few shot examples: 1
+2026-12-23 04:23:22,807 - INFO - Operator: larger
+2026-12-23 04:23:22,807 - INFO - Loading model from meta-llama/Llama-2-7b-hf
+2026-12-23 04:23:23,452 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:23:25,096 - INFO - Testing 1600 samples
+  warnings.warn(
+/workspace/gi/.venv-nums/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+2026-12-23 04:46:36,830 - INFO - ==================================================
+2026-12-23 04:46:36,830 - INFO - RESULTS SUMMARY
+2026-12-23 04:46:36,830 - INFO - ==================================================
+2026-12-23 04:46:36,830 - INFO - Total samples: 1600
+2026-12-23 04:46:36,830 - INFO - Correct samples: 815
+2026-12-23 04:46:36,830 - INFO - Overall accuracy: 0.509375
+2026-12-23 04:46:36,830 - INFO - Errors: 0
+2026-12-23 04:46:36,830 - INFO - 
+Accuracy by digit length:
+2026-12-23 04:46:36,830 - INFO -   Digit 2: 0.54 (108/200)
+2026-12-23 04:46:36,830 - INFO -   Digit 3: 0.57 (114/200)
+2026-12-23 04:46:36,830 - INFO -   Digit 4: 0.495 (99/200)
+2026-12-23 04:46:36,830 - INFO -   Digit 5: 0.505 (101/200)
+2026-12-23 04:46:36,830 - INFO -   Digit 6: 0.46 (92/200)
+2026-12-23 04:46:36,831 - INFO -   Digit 7: 0.47 (94/200)
+2026-12-23 04:46:36,831 - INFO -   Digit 8: 0.525 (105/200)
+2026-12-23 04:46:36,831 - INFO -   Digit 9: 0.51 (102/200)
+2026-12-23 04:46:36,831 - INFO - 
+Detailed results saved to: verbalization-test/Llama-2-7b-hf/int_sci_compare.jsonl
+2026-12-23 04:46:36,831 - INFO - Verbalization testing completed successfully!
+Qwen/Qwen3-8B b968826d9c46dd6066d109eabc6255188de91218
+2026-12-23 04:46:40,870 - INFO - Using 36 layers for model Qwen/Qwen3-8B
+2026-12-23 04:46:40,870 - INFO - Output path: embeddings/Qwen3-8B/int_sci_compare/train
+2026-12-23 04:46:40,871 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 04:46:40,871 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 04:46:40,871 - INFO - Loading base model from Qwen/Qwen3-8B
+2026-12-23 04:47:07,650 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:52:10,861 - INFO - Completed processing 8000 samples
+2026-12-23 04:52:10,861 - INFO - Embeddings saved to embeddings/Qwen3-8B/int_sci_compare/train
+2026-12-23 04:52:10,861 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 04:52:10,861 - INFO - Embedding extraction completed successfully!
+2026-12-23 04:52:15,368 - INFO - Using 36 layers for model Qwen/Qwen3-8B
+2026-12-23 04:52:15,368 - INFO - Output path: embeddings/Qwen3-8B/int_sci_compare/val
+2026-12-23 04:52:15,368 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 04:52:15,368 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 04:52:15,368 - INFO - Loading base model from Qwen/Qwen3-8B
+2026-12-23 04:52:16,657 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:53:19,511 - INFO - Completed processing 1600 samples
+2026-12-23 04:53:19,511 - INFO - Embeddings saved to embeddings/Qwen3-8B/int_sci_compare/val
+2026-12-23 04:53:19,511 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 04:53:19,512 - INFO - Embedding extraction completed successfully!
+2026-12-23 04:53:23,171 - INFO - Using 36 layers for model Qwen/Qwen3-8B
+2026-12-23 04:53:23,171 - INFO - Output path: embeddings/Qwen3-8B/int_sci_compare/test
+2026-12-23 04:53:23,171 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 04:53:23,172 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 04:53:23,172 - INFO - Loading base model from Qwen/Qwen3-8B
+2026-12-23 04:53:24,013 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:54:26,503 - INFO - Completed processing 1600 samples
+2026-12-23 04:54:26,503 - INFO - Embeddings saved to embeddings/Qwen3-8B/int_sci_compare/test
+2026-12-23 04:54:26,503 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 04:54:26,503 - INFO - Embedding extraction completed successfully!
+2026-12-23 04:54:30,219 - INFO - Auto-detected data type: int-sci
+2026-12-23 04:54:30,220 - INFO - Model: Qwen/Qwen3-8B
+2026-12-23 04:54:30,220 - INFO - Data path: data/int_sci_compare/test.jsonl
+2026-12-23 04:54:30,220 - INFO - Data type: int-sci
+2026-12-23 04:54:30,220 - INFO - Output path: verbalization-test/Qwen3-8B
+2026-12-23 04:54:30,220 - INFO - Use ICL: True
+2026-12-23 04:54:30,220 - INFO - Use alternative prompt: False
+2026-12-23 04:54:30,220 - INFO - Num. of few shot examples: 1
+2026-12-23 04:54:30,220 - INFO - Operator: larger
+2026-12-23 04:54:30,220 - INFO - Loading model from Qwen/Qwen3-8B
+2026-12-23 04:54:31,054 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 04:54:33,057 - INFO - Testing 1600 samples
+  warnings.warn(
+/workspace/gi/.venv-nums/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/workspace/gi/.venv-nums/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+2026-12-23 05:31:53,756 - INFO - ==================================================
+2026-12-23 05:31:53,756 - INFO - RESULTS SUMMARY
+2026-12-23 05:31:53,756 - INFO - ==================================================
+2026-12-23 05:31:53,756 - INFO - Total samples: 1600
+2026-12-23 05:31:53,756 - INFO - Correct samples: 1120
+2026-12-23 05:31:53,756 - INFO - Overall accuracy: 0.7
+2026-12-23 05:31:53,756 - INFO - Errors: 0
+2026-12-23 05:31:53,756 - INFO - 
+Accuracy by digit length:
+2026-12-23 05:31:53,756 - INFO -   Digit 2: 0.81 (162/200)
+2026-12-23 05:31:53,756 - INFO -   Digit 3: 0.945 (189/200)
+2026-12-23 05:31:53,756 - INFO -   Digit 4: 0.8 (160/200)
+2026-12-23 05:31:53,756 - INFO -   Digit 5: 0.65 (130/200)
+2026-12-23 05:31:53,756 - INFO -   Digit 6: 0.65 (130/200)
+2026-12-23 05:31:53,756 - INFO -   Digit 7: 0.6 (120/200)
+2026-12-23 05:31:53,756 - INFO -   Digit 8: 0.555 (111/200)
+2026-12-23 05:31:53,756 - INFO -   Digit 9: 0.59 (118/200)
+2026-12-23 05:31:53,756 - INFO - 
+Detailed results saved to: verbalization-test/Qwen3-8B/int_sci_compare.jsonl
+2026-12-23 05:31:53,756 - INFO - Verbalization testing completed successfully!
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B 916b56a44061fd5cd7d6a8fb632557ed4f724f60
+2026-12-23 05:31:58,207 - INFO - Using 28 layers for model deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+2026-12-23 05:31:58,207 - INFO - Output path: embeddings/DeepSeek-R1-Distill-Qwen-7B/int_sci_compare/train
+2026-12-23 05:31:58,207 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 05:31:58,207 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 05:31:58,207 - INFO - Loading base model from deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+2026-12-23 05:32:20,520 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 05:35:50,939 - INFO - Completed processing 8000 samples
+2026-12-23 05:35:50,939 - INFO - Embeddings saved to embeddings/DeepSeek-R1-Distill-Qwen-7B/int_sci_compare/train
+2026-12-23 05:35:50,939 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 05:35:50,939 - INFO - Embedding extraction completed successfully!
+2026-12-23 05:35:55,122 - INFO - Using 28 layers for model deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+2026-12-23 05:35:55,122 - INFO - Output path: embeddings/DeepSeek-R1-Distill-Qwen-7B/int_sci_compare/val
+2026-12-23 05:35:55,122 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 05:35:55,122 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 05:35:55,122 - INFO - Loading base model from deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+2026-12-23 05:35:56,086 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 05:36:40,632 - INFO - Completed processing 1600 samples
+2026-12-23 05:36:40,632 - INFO - Embeddings saved to embeddings/DeepSeek-R1-Distill-Qwen-7B/int_sci_compare/val
+2026-12-23 05:36:40,632 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 05:36:40,632 - INFO - Embedding extraction completed successfully!
+2026-12-23 05:36:44,484 - INFO - Using 28 layers for model deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+2026-12-23 05:36:44,484 - INFO - Output path: embeddings/DeepSeek-R1-Distill-Qwen-7B/int_sci_compare/test
+2026-12-23 05:36:44,484 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 05:36:44,484 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 05:36:44,484 - INFO - Loading base model from deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+2026-12-23 05:36:45,367 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 05:37:29,015 - INFO - Completed processing 1600 samples
+2026-12-23 05:37:29,015 - INFO - Embeddings saved to embeddings/DeepSeek-R1-Distill-Qwen-7B/int_sci_compare/test
+2026-12-23 05:37:29,015 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 05:37:29,016 - INFO - Embedding extraction completed successfully!
+2026-12-23 05:37:32,859 - INFO - Auto-detected data type: int-sci
+2026-12-23 05:37:32,859 - INFO - Model: deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+2026-12-23 05:37:32,859 - INFO - Data path: data/int_sci_compare/test.jsonl
+2026-12-23 05:37:32,859 - INFO - Data type: int-sci
+2026-12-23 05:37:32,859 - INFO - Output path: verbalization-test/DeepSeek-R1-Distill-Qwen-7B
+2026-12-23 05:37:32,859 - INFO - Use ICL: True
+2026-12-23 05:37:32,859 - INFO - Use alternative prompt: False
+2026-12-23 05:37:32,859 - INFO - Num. of few shot examples: 1
+2026-12-23 05:37:32,859 - INFO - Operator: larger
+2026-12-23 05:37:32,859 - INFO - Loading model from deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+2026-12-23 05:37:33,715 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 05:37:35,613 - INFO - Testing 1600 samples
+  warnings.warn(
+/workspace/gi/.venv-nums/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+Setting `pad_token_id` to `eos_token_id`:151643 for open-end generation.
+2026-12-23 06:01:56,742 - INFO - ==================================================
+2026-12-23 06:01:56,742 - INFO - RESULTS SUMMARY
+2026-12-23 06:01:56,742 - INFO - ==================================================
+2026-12-23 06:01:56,742 - INFO - Total samples: 1600
+2026-12-23 06:01:56,742 - INFO - Correct samples: 1027
+2026-12-23 06:01:56,742 - INFO - Overall accuracy: 0.641875
+2026-12-23 06:01:56,742 - INFO - Errors: 0
+2026-12-23 06:01:56,742 - INFO - 
+Accuracy by digit length:
+2026-12-23 06:01:56,742 - INFO -   Digit 2: 0.63 (126/200)
+2026-12-23 06:01:56,742 - INFO -   Digit 3: 0.83 (166/200)
+2026-12-23 06:01:56,742 - INFO -   Digit 4: 0.7 (140/200)
+2026-12-23 06:01:56,742 - INFO -   Digit 5: 0.595 (119/200)
+2026-12-23 06:01:56,742 - INFO -   Digit 6: 0.59 (118/200)
+2026-12-23 06:01:56,742 - INFO -   Digit 7: 0.55 (110/200)
+2026-12-23 06:01:56,742 - INFO -   Digit 8: 0.64 (128/200)
+2026-12-23 06:01:56,742 - INFO -   Digit 9: 0.6 (120/200)
+2026-12-23 06:01:56,742 - INFO - 
+Detailed results saved to: verbalization-test/DeepSeek-R1-Distill-Qwen-7B/int_sci_compare.jsonl
+2026-12-23 06:01:56,742 - INFO - Verbalization testing completed successfully!
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B 6a6f4aa4197940add57724a7707d069478df56b1
+2026-12-23 06:02:00,966 - INFO - Using 32 layers for model deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+2026-12-23 06:02:00,966 - INFO - Output path: embeddings/DeepSeek-R1-Distill-Llama-8B/int_sci_compare/train
+2026-12-23 06:02:00,966 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 06:02:00,966 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 06:02:00,966 - INFO - Loading base model from deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+2026-12-23 06:02:24,188 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 06:06:16,043 - INFO - Completed processing 8000 samples
+2026-12-23 06:06:16,043 - INFO - Embeddings saved to embeddings/DeepSeek-R1-Distill-Llama-8B/int_sci_compare/train
+2026-12-23 06:06:16,043 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 06:06:16,043 - INFO - Embedding extraction completed successfully!
+2026-12-23 06:06:19,998 - INFO - Using 32 layers for model deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+2026-12-23 06:06:19,998 - INFO - Output path: embeddings/DeepSeek-R1-Distill-Llama-8B/int_sci_compare/val
+2026-12-23 06:06:19,998 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 06:06:19,998 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 06:06:19,998 - INFO - Loading base model from deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+2026-12-23 06:06:21,007 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 06:07:08,906 - INFO - Completed processing 1600 samples
+2026-12-23 06:07:08,906 - INFO - Embeddings saved to embeddings/DeepSeek-R1-Distill-Llama-8B/int_sci_compare/val
+2026-12-23 06:07:08,906 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 06:07:08,906 - INFO - Embedding extraction completed successfully!
+2026-12-23 06:07:12,748 - INFO - Using 32 layers for model deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+2026-12-23 06:07:12,748 - INFO - Output path: embeddings/DeepSeek-R1-Distill-Llama-8B/int_sci_compare/test
+2026-12-23 06:07:12,748 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 06:07:12,748 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 06:07:12,748 - INFO - Loading base model from deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+2026-12-23 06:07:13,694 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 06:08:00,681 - INFO - Completed processing 1600 samples
+2026-12-23 06:08:00,681 - INFO - Embeddings saved to embeddings/DeepSeek-R1-Distill-Llama-8B/int_sci_compare/test
+2026-12-23 06:08:00,681 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 06:08:00,681 - INFO - Embedding extraction completed successfully!
+2026-12-23 06:08:04,535 - INFO - Auto-detected data type: int-sci
+2026-12-23 06:08:04,536 - INFO - Model: deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+2026-12-23 06:08:04,536 - INFO - Data path: data/int_sci_compare/test.jsonl
+2026-12-23 06:08:04,536 - INFO - Data type: int-sci
+2026-12-23 06:08:04,536 - INFO - Output path: verbalization-test/DeepSeek-R1-Distill-Llama-8B
+2026-12-23 06:08:04,536 - INFO - Use ICL: True
+2026-12-23 06:08:04,536 - INFO - Use alternative prompt: False
+2026-12-23 06:08:04,536 - INFO - Num. of few shot examples: 1
+2026-12-23 06:08:04,536 - INFO - Operator: larger
+2026-12-23 06:08:04,536 - INFO - Loading model from deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+2026-12-23 06:08:05,532 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 06:08:07,687 - INFO - Testing 1600 samples
+  warnings.warn(
+/workspace/gi/.venv-nums/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.95` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+2026-12-23 06:35:24,388 - INFO - ==================================================
+2026-12-23 06:35:24,388 - INFO - RESULTS SUMMARY
+2026-12-23 06:35:24,388 - INFO - ==================================================
+2026-12-23 06:35:24,388 - INFO - Total samples: 1600
+2026-12-23 06:35:24,388 - INFO - Correct samples: 925
+2026-12-23 06:35:24,388 - INFO - Overall accuracy: 0.578125
+2026-12-23 06:35:24,388 - INFO - Errors: 0
+2026-12-23 06:35:24,388 - INFO - 
+Accuracy by digit length:
+2026-12-23 06:35:24,388 - INFO -   Digit 2: 0.495 (99/200)
+2026-12-23 06:35:24,388 - INFO -   Digit 3: 0.585 (117/200)
+2026-12-23 06:35:24,388 - INFO -   Digit 4: 0.64 (128/200)
+2026-12-23 06:35:24,388 - INFO -   Digit 5: 0.62 (124/200)
+2026-12-23 06:35:24,388 - INFO -   Digit 6: 0.55 (110/200)
+2026-12-23 06:35:24,388 - INFO -   Digit 7: 0.605 (121/200)
+2026-12-23 06:35:24,388 - INFO -   Digit 8: 0.53 (106/200)
+2026-12-23 06:35:24,388 - INFO -   Digit 9: 0.6 (120/200)
+2026-12-23 06:35:24,389 - INFO - 
+Detailed results saved to: verbalization-test/DeepSeek-R1-Distill-Llama-8B/int_sci_compare.jsonl
+2026-12-23 06:35:24,389 - INFO - Verbalization testing completed successfully!
+meta-llama/Llama-3.1-8B-Instruct 0e9e39f249a16976918f6564b8830bc894c89659
+2026-12-23 06:35:28,784 - INFO - Using 32 layers for model meta-llama/Llama-3.1-8B-Instruct
+2026-12-23 06:35:28,784 - INFO - Output path: embeddings/Llama-3.1-8B-Instruct/int_sci_compare/train
+2026-12-23 06:35:28,784 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 06:35:28,784 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 06:35:28,784 - INFO - Loading base model from meta-llama/Llama-3.1-8B-Instruct
+2026-12-23 06:35:53,196 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 06:39:39,168 - INFO - Completed processing 8000 samples
+2026-12-23 06:39:39,168 - INFO - Embeddings saved to embeddings/Llama-3.1-8B-Instruct/int_sci_compare/train
+2026-12-23 06:39:39,168 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 06:39:39,168 - INFO - Embedding extraction completed successfully!
+2026-12-23 06:39:43,117 - INFO - Using 32 layers for model meta-llama/Llama-3.1-8B-Instruct
+2026-12-23 06:39:43,117 - INFO - Output path: embeddings/Llama-3.1-8B-Instruct/int_sci_compare/val
+2026-12-23 06:39:43,117 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 06:39:43,117 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 06:39:43,117 - INFO - Loading base model from meta-llama/Llama-3.1-8B-Instruct
+2026-12-23 06:39:43,984 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 06:40:32,346 - INFO - Completed processing 1600 samples
+2026-12-23 06:40:32,346 - INFO - Embeddings saved to embeddings/Llama-3.1-8B-Instruct/int_sci_compare/val
+2026-12-23 06:40:32,346 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 06:40:32,346 - INFO - Embedding extraction completed successfully!
+2026-12-23 06:40:36,195 - INFO - Using 32 layers for model meta-llama/Llama-3.1-8B-Instruct
+2026-12-23 06:40:36,195 - INFO - Output path: embeddings/Llama-3.1-8B-Instruct/int_sci_compare/test
+2026-12-23 06:40:36,195 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 06:40:36,195 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 06:40:36,196 - INFO - Loading base model from meta-llama/Llama-3.1-8B-Instruct
+2026-12-23 06:40:37,066 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 06:41:24,959 - INFO - Completed processing 1600 samples
+2026-12-23 06:41:24,959 - INFO - Embeddings saved to embeddings/Llama-3.1-8B-Instruct/int_sci_compare/test
+2026-12-23 06:41:24,959 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 06:41:24,959 - INFO - Embedding extraction completed successfully!
+2026-12-23 06:41:28,815 - INFO - Auto-detected data type: int-sci
+2026-12-23 06:41:28,815 - INFO - Model: meta-llama/Llama-3.1-8B-Instruct
+2026-12-23 06:41:28,815 - INFO - Data path: data/int_sci_compare/test.jsonl
+2026-12-23 06:41:28,815 - INFO - Data type: int-sci
+2026-12-23 06:41:28,815 - INFO - Output path: verbalization-test/Llama-3.1-8B-Instruct
+2026-12-23 06:41:28,815 - INFO - Use ICL: True
+2026-12-23 06:41:28,815 - INFO - Use alternative prompt: False
+2026-12-23 06:41:28,815 - INFO - Num. of few shot examples: 1
+2026-12-23 06:41:28,815 - INFO - Operator: larger
+2026-12-23 06:41:28,815 - INFO - Loading model from meta-llama/Llama-3.1-8B-Instruct
+2026-12-23 06:41:29,669 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 06:41:31,727 - INFO - Testing 1600 samples
+  warnings.warn(
+/workspace/gi/.venv-nums/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.9` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+Setting `pad_token_id` to `eos_token_id`:128001 for open-end generation.
+2026-12-23 07:08:10,661 - INFO - ==================================================
+2026-12-23 07:08:10,661 - INFO - RESULTS SUMMARY
+2026-12-23 07:08:10,661 - INFO - ==================================================
+2026-12-23 07:08:10,661 - INFO - Total samples: 1600
+2026-12-23 07:08:10,661 - INFO - Correct samples: 886
+2026-12-23 07:08:10,661 - INFO - Overall accuracy: 0.55375
+2026-12-23 07:08:10,661 - INFO - Errors: 0
+2026-12-23 07:08:10,661 - INFO - 
+Accuracy by digit length:
+2026-12-23 07:08:10,661 - INFO -   Digit 2: 0.64 (128/200)
+2026-12-23 07:08:10,661 - INFO -   Digit 3: 0.56 (112/200)
+2026-12-23 07:08:10,661 - INFO -   Digit 4: 0.655 (131/200)
+2026-12-23 07:08:10,661 - INFO -   Digit 5: 0.5 (100/200)
+2026-12-23 07:08:10,661 - INFO -   Digit 6: 0.49 (98/200)
+2026-12-23 07:08:10,661 - INFO -   Digit 7: 0.595 (119/200)
+2026-12-23 07:08:10,661 - INFO -   Digit 8: 0.505 (101/200)
+2026-12-23 07:08:10,661 - INFO -   Digit 9: 0.485 (97/200)
+2026-12-23 07:08:10,662 - INFO - 
+Detailed results saved to: verbalization-test/Llama-3.1-8B-Instruct/int_sci_compare.jsonl
+2026-12-23 07:08:10,662 - INFO - Verbalization testing completed successfully!
+allenai/OLMo-2-1124-7B 7df9a82518afdecae4e8c026b27adccc8c1f0032
+2026-12-23 07:08:14,914 - INFO - Using 32 layers for model allenai/OLMo-2-1124-7B
+2026-12-23 07:08:14,914 - INFO - Output path: embeddings/OLMo-2-1124-7B/int_sci_compare/train
+2026-12-23 07:08:14,914 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 07:08:14,914 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 07:08:14,914 - INFO - Loading base model from allenai/OLMo-2-1124-7B
+2026-12-23 07:08:57,314 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 07:13:15,937 - INFO - Completed processing 8000 samples
+2026-12-23 07:13:15,937 - INFO - Embeddings saved to embeddings/OLMo-2-1124-7B/int_sci_compare/train
+2026-12-23 07:13:15,937 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 07:13:15,937 - INFO - Embedding extraction completed successfully!
+2026-12-23 07:13:19,640 - INFO - Using 32 layers for model allenai/OLMo-2-1124-7B
+2026-12-23 07:13:19,640 - INFO - Output path: embeddings/OLMo-2-1124-7B/int_sci_compare/val
+2026-12-23 07:13:19,640 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 07:13:19,640 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 07:13:19,640 - INFO - Loading base model from allenai/OLMo-2-1124-7B
+2026-12-23 07:13:20,410 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 07:14:14,890 - INFO - Completed processing 1600 samples
+2026-12-23 07:14:14,890 - INFO - Embeddings saved to embeddings/OLMo-2-1124-7B/int_sci_compare/val
+2026-12-23 07:14:14,890 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 07:14:14,890 - INFO - Embedding extraction completed successfully!
+2026-12-23 07:14:18,535 - INFO - Using 32 layers for model allenai/OLMo-2-1124-7B
+2026-12-23 07:14:18,535 - INFO - Output path: embeddings/OLMo-2-1124-7B/int_sci_compare/test
+2026-12-23 07:14:18,535 - INFO - Embedding types to extract: ['last_token']
+2026-12-23 07:14:18,536 - INFO - Extracting embedding types: offset_0=False, offset_1=False, last_token=True
+2026-12-23 07:14:18,536 - INFO - Loading base model from allenai/OLMo-2-1124-7B
+2026-12-23 07:14:19,295 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 07:15:13,005 - INFO - Completed processing 1600 samples
+2026-12-23 07:15:13,005 - INFO - Embeddings saved to embeddings/OLMo-2-1124-7B/int_sci_compare/test
+2026-12-23 07:15:13,005 - INFO - Extracted embedding types: ['last_token']
+2026-12-23 07:15:13,005 - INFO - Embedding extraction completed successfully!
+2026-12-23 07:15:16,652 - INFO - Auto-detected data type: int-sci
+2026-12-23 07:15:16,652 - INFO - Model: allenai/OLMo-2-1124-7B
+2026-12-23 07:15:16,652 - INFO - Data path: data/int_sci_compare/test.jsonl
+2026-12-23 07:15:16,653 - INFO - Data type: int-sci
+2026-12-23 07:15:16,653 - INFO - Output path: verbalization-test/OLMo-2-1124-7B
+2026-12-23 07:15:16,653 - INFO - Use ICL: True
+2026-12-23 07:15:16,653 - INFO - Use alternative prompt: False
+2026-12-23 07:15:16,653 - INFO - Num. of few shot examples: 1
+2026-12-23 07:15:16,653 - INFO - Operator: larger
+2026-12-23 07:15:16,653 - INFO - Loading model from allenai/OLMo-2-1124-7B
+2026-12-23 07:15:17,376 - INFO - We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+2026-12-23 07:15:20,718 - INFO - Testing 1600 samples
+2026-12-23 07:45:13,859 - INFO - ==================================================
+2026-12-23 07:45:13,860 - INFO - RESULTS SUMMARY
+2026-12-23 07:45:13,860 - INFO - ==================================================
+2026-12-23 07:45:13,860 - INFO - Total samples: 1600
+2026-12-23 07:45:13,860 - INFO - Correct samples: 916
+2026-12-23 07:45:13,860 - INFO - Overall accuracy: 0.5725
+2026-12-23 07:45:13,860 - INFO - Errors: 0
+2026-12-23 07:45:13,860 - INFO - 
+Accuracy by digit length:
+2026-12-23 07:45:13,860 - INFO -   Digit 2: 0.495 (99/200)
+2026-12-23 07:45:13,860 - INFO -   Digit 3: 0.595 (119/200)
+2026-12-23 07:45:13,860 - INFO -   Digit 4: 0.62 (124/200)
+2026-12-23 07:45:13,860 - INFO -   Digit 5: 0.695 (139/200)
+2026-12-23 07:45:13,860 - INFO -   Digit 6: 0.555 (111/200)
+2026-12-23 07:45:13,860 - INFO -   Digit 7: 0.495 (99/200)
+2026-12-23 07:45:13,860 - INFO -   Digit 8: 0.56 (112/200)
+2026-12-23 07:45:13,860 - INFO -   Digit 9: 0.565 (113/200)
+2026-12-23 07:45:13,860 - INFO - 
+Detailed results saved to: verbalization-test/OLMo-2-1124-7B/int_sci_compare.jsonl
+2026-12-23 07:45:13,860 - INFO - Verbalization testing completed successfully!
+exit=0

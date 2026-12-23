@@ -1,0 +1,130 @@
+[
+    {
+        "train_acc": 0.530875,
+        "val_acc": 0.525625
+    },
+    {
+        "train_acc": 0.669625,
+        "val_acc": 0.67625
+    },
+    {
+        "train_acc": 0.75775,
+        "val_acc": 0.7225
+    },
+    {
+        "train_acc": 0.841375,
+        "val_acc": 0.814375
+    },
+    {
+        "train_acc": 0.873625,
+        "val_acc": 0.85
+    },
+    {
+        "train_acc": 0.892625,
+        "val_acc": 0.870625
+    },
+    {
+        "train_acc": 0.9485,
+        "val_acc": 0.9275
+    },
+    {
+        "train_acc": 0.952,
+        "val_acc": 0.933125
+    },
+    {
+        "train_acc": 0.9545,
+        "val_acc": 0.9375
+    },
+    {
+        "train_acc": 0.960625,
+        "val_acc": 0.94125
+    },
+    {
+        "train_acc": 0.964125,
+        "val_acc": 0.943125
+    },
+    {
+        "train_acc": 0.964625,
+        "val_acc": 0.941875
+    },
+    {
+        "train_acc": 0.96525,
+        "val_acc": 0.94875
+    },
+    {
+        "train_acc": 0.964,
+        "val_acc": 0.9475
+    },
+    {
+        "train_acc": 0.964875,
+        "val_acc": 0.945625
+    },
+    {
+        "train_acc": 0.9615,
+        "val_acc": 0.9375
+    },
+    {
+        "train_acc": 0.958625,
+        "val_acc": 0.939375
+    },
+    {
+        "train_acc": 0.956875,
+        "val_acc": 0.935
+    },
+    {
+        "train_acc": 0.958875,
+        "val_acc": 0.93125
+    },
+    {
+        "train_acc": 0.96125,
+        "val_acc": 0.933125
+    },
+    {
+        "train_acc": 0.963375,
+        "val_acc": 0.93875
+    },
+    {
+        "train_acc": 0.96675,
+        "val_acc": 0.94125
+    },
+    {
+        "train_acc": 0.96925,
+        "val_acc": 0.943125
+    },
+    {
+        "train_acc": 0.97125,
+        "val_acc": 0.948125
+    },
+    {
+        "train_acc": 0.9735,
+        "val_acc": 0.946875
+    },
+    {
+        "train_acc": 0.976625,
+        "val_acc": 0.9475
+    },
+    {
+        "train_acc": 0.980375,
+        "val_acc": 0.955
+    },
+    {
+        "train_acc": 0.984875,
+        "val_acc": 0.955625
+    },
+    {
+        "train_acc": 0.98875,
+        "val_acc": 0.95875
+    },
+    {
+        "train_acc": 0.990125,
+        "val_acc": 0.95875
+    },
+    {
+        "train_acc": 0.993,
+        "val_acc": 0.963125
+    },
+    {
+        "train_acc": 1.0,
+        "val_acc": 0.960625
+    }
+]

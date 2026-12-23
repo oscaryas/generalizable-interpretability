@@ -1,0 +1,8 @@
+mistralai/Mistral-7B-v0.1 27d67f1b5f57dc0953326b2601d68371d40ea8da
+allenai/OLMo-2-1124-7B-Instruct 470b1fba1ae01581f270116362ee4aa1b97f4c84
+meta-llama/Llama-2-7b-hf 01c7f73d771dfac7d292323805ebc428287df4f9
+Qwen/Qwen3-8B b968826d9c46dd6066d109eabc6255188de91218
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B 916b56a44061fd5cd7d6a8fb632557ed4f724f60
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B 6a6f4aa4197940add57724a7707d069478df56b1
+meta-llama/Llama-3.1-8B-Instruct 0e9e39f249a16976918f6564b8830bc894c89659
+allenai/OLMo-2-1124-7B 7df9a82518afdecae4e8c026b27adccc8c1f0032
